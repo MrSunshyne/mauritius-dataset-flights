@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-29T13:13:08.971Z",
+  "fetched": "2026-11-29T13:23:09.806Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1087,10 +1087,10 @@
         "Addis Ababa"
       ],
       "scheduled": "2026-11-29T16:20:00+04:00",
-      "estimated": "2026-11-29T17:02:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-11-29T17:15:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -1264,9 +1264,9 @@
       ],
       "scheduled": "2026-11-29T17:10:00+04:00",
       "estimated": null,
-      "actual": "2026-11-29T17:11:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-11-29T17:15:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1311,10 +1311,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-11-29T17:15:00+04:00",
-      "estimated": null,
+      "estimated": "2026-11-29T17:18:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -1442,8 +1442,8 @@
       "scheduled": "2026-11-29T17:50:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -1567,7 +1567,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1692,7 +1692,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "18",
       "airport": {
