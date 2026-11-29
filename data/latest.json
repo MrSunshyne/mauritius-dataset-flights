@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-29T07:13:11.317Z",
+  "fetched": "2026-11-29T07:23:08.624Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -661,10 +661,10 @@
         "Paris Orly"
       ],
       "scheduled": "2026-11-29T11:55:00+04:00",
-      "estimated": "2026-11-29T11:06:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-11-29T11:21:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04-05",
       "gate": null,
       "airport": {
