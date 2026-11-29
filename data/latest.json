@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-29T05:33:11.950Z",
+  "fetched": "2026-11-29T05:43:11.039Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -690,7 +690,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -886,7 +886,7 @@
         "Dubai"
       ],
       "scheduled": "2026-11-29T14:40:00+04:00",
-      "estimated": "2026-11-29T14:32:00+04:00",
+      "estimated": "2026-11-29T14:40:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
@@ -1063,10 +1063,10 @@
         "Kuala Lumpur"
       ],
       "scheduled": "2026-11-29T16:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-11-29T15:43:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -1287,7 +1287,7 @@
         "Perth"
       ],
       "scheduled": "2026-11-29T17:10:00+04:00",
-      "estimated": "2026-11-29T16:55:00+04:00",
+      "estimated": "2026-11-29T17:02:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
