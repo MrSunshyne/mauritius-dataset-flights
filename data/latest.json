@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-29T05:23:08.681Z",
+  "fetched": "2026-11-29T05:33:11.950Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -416,10 +416,10 @@
         "Bangalore"
       ],
       "scheduled": "2026-11-29T09:30:00+04:00",
-      "estimated": "2026-11-29T09:15:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-11-29T09:27:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -469,8 +469,8 @@
       "scheduled": "2026-11-29T10:00:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -1287,10 +1287,10 @@
         "Perth"
       ],
       "scheduled": "2026-11-29T17:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-11-29T16:55:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -1694,7 +1694,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "15",
+      "gate": "18",
       "airport": {
         "iata": "IST",
         "name": "Istanbul",
@@ -1768,7 +1768,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "18",
+      "gate": "15",
       "airport": {
         "iata": "ORY",
         "name": "Paris Orly",
