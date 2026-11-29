@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-29T14:13:11.874Z",
+  "fetched": "2026-11-29T14:23:11.418Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1464,9 +1464,9 @@
         "Rodrigues"
       ],
       "scheduled": "2026-11-29T17:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-11-29T19:10:00+04:00",
       "actual": null,
-      "status": "scheduled",
+      "status": "estimated",
       "statusText": "Check-in",
       "belt": null,
       "gate": "20",
@@ -1639,10 +1639,10 @@
         "Antananarivo"
       ],
       "scheduled": "2026-11-29T19:50:00+04:00",
-      "estimated": null,
+      "estimated": "2026-11-29T19:31:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -1789,10 +1789,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-11-29T21:50:00+04:00",
-      "estimated": null,
+      "estimated": "2026-11-29T23:00:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": "06",
       "gate": null,
       "airport": {
