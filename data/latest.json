@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-29T05:03:08.227Z",
+  "fetched": "2026-11-29T05:13:10.192Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -342,10 +342,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-11-29T08:50:00+04:00",
-      "estimated": "2026-11-29T08:56:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-11-29T09:08:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -393,10 +393,10 @@
       ],
       "scheduled": "2026-11-29T09:10:00+04:00",
       "estimated": null,
-      "actual": "2026-11-29T08:59:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
-      "belt": "02-03",
+      "actual": "2026-11-29T09:08:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
+      "belt": "03-04",
       "gate": null,
       "airport": {
         "iata": "DXB",
@@ -886,10 +886,10 @@
         "Dubai"
       ],
       "scheduled": "2026-11-29T14:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-11-29T14:32:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "03",
       "gate": null,
       "airport": {
