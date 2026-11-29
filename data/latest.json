@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-29T00:53:08.933Z",
+  "fetched": "2026-11-29T01:03:10.836Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -67,7 +67,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "20",
       "airport": {
