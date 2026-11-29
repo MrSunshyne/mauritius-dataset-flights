@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-28T23:53:08.230Z",
+  "fetched": "2026-11-29T00:03:08.709Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -40,7 +40,7 @@
         "Nairobi"
       ],
       "scheduled": "2026-11-29T03:55:00+04:00",
-      "estimated": "2026-11-29T03:40:00+04:00",
+      "estimated": "2026-11-29T03:48:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -1628,6 +1628,31 @@
         "name": "Johannesburg",
         "lat": -26.1401,
         "lon": 28.2468
+      }
+    },
+    {
+      "id": "d-WK079-2026-11-29",
+      "kind": "departure",
+      "number": "WK079",
+      "codeshares": [],
+      "airline": "Edelweiss Air",
+      "city": "Seychelles",
+      "stops": [
+        "Seychelles",
+        "Zurich"
+      ],
+      "scheduled": "2026-11-29T19:25:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "SEZ",
+        "name": "Mahé, Seychelles",
+        "lat": -4.6743,
+        "lon": 55.5218
       }
     },
     {
