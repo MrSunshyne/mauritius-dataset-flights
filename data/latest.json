@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-29T12:57:19.779Z",
+  "fetched": "2026-11-29T13:03:12.181Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1287,10 +1287,10 @@
         "Perth"
       ],
       "scheduled": "2026-11-29T17:10:00+04:00",
-      "estimated": "2026-11-29T17:02:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-11-29T16:57:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "05",
       "gate": null,
       "airport": {
