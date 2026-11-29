@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-29T13:03:12.181Z",
+  "fetched": "2026-11-29T13:13:08.971Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1087,7 +1087,7 @@
         "Addis Ababa"
       ],
       "scheduled": "2026-11-29T16:20:00+04:00",
-      "estimated": "2026-11-29T16:26:00+04:00",
+      "estimated": "2026-11-29T17:02:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -1263,10 +1263,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-11-29T17:10:00+04:00",
-      "estimated": "2026-11-29T17:19:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-11-29T17:11:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1288,9 +1288,9 @@
       ],
       "scheduled": "2026-11-29T17:10:00+04:00",
       "estimated": null,
-      "actual": "2026-11-29T16:57:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-11-29T17:05:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "05",
       "gate": null,
       "airport": {
