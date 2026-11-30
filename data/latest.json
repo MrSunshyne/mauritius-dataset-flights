@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-30T07:53:10.152Z",
+  "fetched": "2026-11-30T08:03:09.246Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -589,10 +589,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-11-30T11:45:00+04:00",
-      "estimated": null,
+      "estimated": "2026-11-30T12:00:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -613,10 +613,10 @@
         "Paris Orly"
       ],
       "scheduled": "2026-11-30T11:55:00+04:00",
-      "estimated": "2026-11-30T11:57:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-11-30T11:59:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -637,10 +637,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-11-30T11:55:00+04:00",
-      "estimated": "2026-11-30T12:03:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-11-30T12:00:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -665,8 +665,8 @@
       "scheduled": "2026-11-30T12:25:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "20",
       "airport": {
