@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-30T01:33:08.754Z",
+  "fetched": "2026-11-30T01:43:10.149Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -613,10 +613,10 @@
         "Paris Orly"
       ],
       "scheduled": "2026-11-30T11:55:00+04:00",
-      "estimated": "2026-11-30T11:57:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -711,10 +711,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-11-30T12:40:00+04:00",
-      "estimated": "2026-11-30T11:59:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "01-02",
       "gate": null,
       "airport": {
@@ -813,10 +813,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-11-30T13:45:00+04:00",
-      "estimated": "2026-11-30T13:07:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "04-05",
       "gate": null,
       "airport": {
