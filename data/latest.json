@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-30T11:03:09.491Z",
+  "fetched": "2026-11-30T11:13:11.898Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -916,10 +916,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-11-30T15:15:00+04:00",
-      "estimated": "2026-11-30T15:02:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-11-30T15:06:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -969,10 +969,10 @@
         "Jeddah"
       ],
       "scheduled": "2026-11-30T15:35:00+04:00",
-      "estimated": "2026-11-30T15:06:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-11-30T15:10:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01-02",
       "gate": null,
       "airport": {
@@ -1174,7 +1174,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "28",
+      "gate": "24",
       "airport": {
         "iata": "JNB",
         "name": "Johannesburg",
@@ -1375,7 +1375,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "24",
+      "gate": "28",
       "airport": {
         "iata": "JED",
         "name": "Jeddah",
@@ -1450,7 +1450,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -1476,7 +1476,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "17",
       "airport": {
