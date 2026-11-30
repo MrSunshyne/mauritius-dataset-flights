@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-30T06:23:08.943Z",
+  "fetched": "2026-11-30T06:33:11.542Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -467,7 +467,7 @@
         "Vienna"
       ],
       "scheduled": "2026-11-30T10:20:00+04:00",
-      "estimated": "2026-11-30T10:20:00+04:00",
+      "estimated": "2026-11-30T10:25:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
