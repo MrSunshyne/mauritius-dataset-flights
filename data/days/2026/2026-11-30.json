@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated": "2026-11-30T01:53:11.868Z",
+  "updated": "2026-11-30T02:03:18.842Z",
   "source": "https://mru.airport.aero",
   "flights": [
     {
@@ -14,11 +14,11 @@
         "Frankfurt"
       ],
       "scheduled": "2026-11-30T06:25:00+04:00",
-      "estimated": null,
+      "estimated": "2026-11-30T06:40:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
+      "status": "estimated",
+      "statusText": "Expected",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "FRA",
@@ -27,7 +27,7 @@
         "lon": 8.5584
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-MK844-2026-11-30",
@@ -40,10 +40,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-11-30T06:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-11-30T06:30:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -53,7 +53,7 @@
         "lon": 18.6043
       },
       "firstSeen": "2026-11-29T21:33:10.324Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-AI2241-2026-11-30",
@@ -79,7 +79,7 @@
         "lon": 72.8679
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-MK015-2026-11-30",
@@ -95,11 +95,11 @@
         "Paris CDG"
       ],
       "scheduled": "2026-11-30T07:15:00+04:00",
-      "estimated": null,
+      "estimated": "2026-11-30T06:39:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
+      "status": "estimated",
+      "statusText": "Expected",
+      "belt": "02-03",
       "gate": null,
       "airport": {
         "iata": "CDG",
@@ -108,7 +108,7 @@
         "lon": 2.5541
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-MK249-2026-11-30",
@@ -127,7 +127,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "06",
       "gate": null,
       "airport": {
         "iata": "RUN",
@@ -136,7 +136,7 @@
         "lon": 55.5189
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-MK053-2026-11-30",
@@ -149,11 +149,11 @@
         "London Gatwick"
       ],
       "scheduled": "2026-11-30T08:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-11-30T08:10:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
+      "status": "estimated",
+      "statusText": "Expected",
+      "belt": "02",
       "gate": null,
       "airport": {
         "iata": "LGW",
@@ -162,7 +162,7 @@
         "lon": -0.1857
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-6E1861-2026-11-30",
@@ -175,10 +175,10 @@
         "Bangalore"
       ],
       "scheduled": "2026-11-30T08:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-11-30T09:10:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -188,7 +188,7 @@
         "lon": 77.7063
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-AF470-2026-11-30",
@@ -203,11 +203,11 @@
         "Paris CDG"
       ],
       "scheduled": "2026-11-30T08:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-11-30T08:09:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
+      "status": "estimated",
+      "statusText": "Expected",
+      "belt": "04-05",
       "gate": null,
       "airport": {
         "iata": "CDG",
@@ -216,7 +216,7 @@
         "lon": 2.5541
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-OS061-2026-11-30",
@@ -229,11 +229,11 @@
         "Vienna"
       ],
       "scheduled": "2026-11-30T08:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-11-30T08:38:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
+      "status": "estimated",
+      "statusText": "Expected",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "VIE",
@@ -242,7 +242,7 @@
         "lon": 16.5697
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-EK701-2026-11-30",
@@ -257,10 +257,10 @@
         "Dubai"
       ],
       "scheduled": "2026-11-30T09:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-11-30T09:07:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -270,7 +270,7 @@
         "lon": 55.371
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-MK209-2026-11-30",
@@ -289,7 +289,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RUN",
@@ -298,7 +298,7 @@
         "lon": 55.5189
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-AZ772-2026-11-30",
@@ -311,10 +311,10 @@
         "Rome"
       ],
       "scheduled": "2026-11-30T11:25:00+04:00",
-      "estimated": null,
+      "estimated": "2026-11-30T11:54:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -324,7 +324,7 @@
         "lon": 12.252
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-MK119-2026-11-30",
@@ -341,7 +341,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "06",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -350,7 +350,7 @@
         "lon": 63.361
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-SS958-2026-11-30",
@@ -363,10 +363,10 @@
         "Paris Orly"
       ],
       "scheduled": "2026-11-30T11:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-11-30T11:57:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -376,7 +376,7 @@
         "lon": 2.359
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-UU104-2026-11-30",
@@ -393,7 +393,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "04",
       "gate": null,
       "airport": {
         "iata": "RUN",
@@ -402,7 +402,7 @@
         "lon": 55.5189
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-MK121-2026-11-30",
@@ -419,7 +419,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "06",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -428,7 +428,7 @@
         "lon": 63.361
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-TK176-2026-11-30",
@@ -441,10 +441,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-11-30T12:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-11-30T11:59:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "01-02",
       "gate": null,
       "airport": {
@@ -454,7 +454,7 @@
         "lon": 28.7321
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-MK219-2026-11-30",
@@ -473,7 +473,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "05",
       "gate": null,
       "airport": {
         "iata": "RUN",
@@ -482,7 +482,7 @@
         "lon": 55.5189
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-MK749-2026-11-30",
@@ -501,7 +501,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "03",
       "gate": null,
       "airport": {
         "iata": "BOM",
@@ -510,7 +510,7 @@
         "lon": 72.8679
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-AF418-2026-11-30",
@@ -525,10 +525,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-11-30T13:45:00+04:00",
-      "estimated": null,
+      "estimated": "2026-11-30T13:07:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -538,7 +538,7 @@
         "lon": 2.5541
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-4Y156-2026-11-30",
@@ -566,7 +566,7 @@
         "lon": 8.5584
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-EK709-2026-11-30",
@@ -585,7 +585,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "02-03",
       "gate": null,
       "airport": {
         "iata": "DXB",
@@ -594,7 +594,7 @@
         "lon": 55.371
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-FA850-2026-11-30",
@@ -611,7 +611,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "04",
       "gate": null,
       "airport": {
         "iata": "JNB",
@@ -620,7 +620,7 @@
         "lon": 28.2468
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-SV481-2026-11-30",
@@ -639,7 +639,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "01-02",
       "gate": null,
       "airport": {
         "iata": "JED",
@@ -648,7 +648,7 @@
         "lon": 39.1574
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-MK125-2026-11-30",
@@ -665,7 +665,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "06",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -674,7 +674,7 @@
         "lon": 63.361
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-SA190-2026-11-30",
@@ -693,7 +693,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "04",
       "gate": null,
       "airport": {
         "iata": "JNB",
@@ -702,7 +702,7 @@
         "lon": 28.2468
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-HM049-2026-11-30",
@@ -719,7 +719,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "05",
       "gate": null,
       "airport": {
         "iata": "SEZ",
@@ -728,7 +728,7 @@
         "lon": 55.5218
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-MK131-2026-11-30",
@@ -747,7 +747,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "06",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -756,7 +756,7 @@
         "lon": 63.361
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-EK703-2026-11-30",
@@ -775,7 +775,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "02-03",
       "gate": null,
       "airport": {
         "iata": "DXB",
@@ -784,7 +784,7 @@
         "lon": 55.371
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-MK135-2026-11-30",
@@ -801,7 +801,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "06",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -810,7 +810,7 @@
         "lon": 63.361
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-KQ270-2026-11-30",
@@ -829,7 +829,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "NBO",
@@ -838,7 +838,7 @@
         "lon": 36.9282
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-MK239-2026-11-30",
@@ -858,7 +858,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "05",
       "gate": null,
       "airport": {
         "iata": "RUN",
@@ -867,7 +867,7 @@
         "lon": 55.5189
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-MK852-2026-11-30",
@@ -886,7 +886,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "02-03",
       "gate": null,
       "airport": {
         "iata": "JNB",
@@ -895,7 +895,7 @@
         "lon": 28.2468
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-MK289-2026-11-30",
@@ -912,7 +912,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "04",
       "gate": null,
       "airport": {
         "iata": "TNR",
@@ -921,7 +921,7 @@
         "lon": 47.4788
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-MK139-2026-11-30",
@@ -940,7 +940,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "06",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -949,7 +949,7 @@
         "lon": 63.361
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-MK141-2026-11-30",
@@ -968,7 +968,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "06",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -977,7 +977,7 @@
         "lon": 63.361
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-MK145-2026-11-30",
@@ -996,7 +996,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "06",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -1005,7 +1005,7 @@
         "lon": 63.361
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "a-MK151-2026-11-30",
@@ -1022,7 +1022,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -1031,7 +1031,7 @@
         "lon": 63.361
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-MK118-2026-11-30",
@@ -1047,9 +1047,9 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
-      "gate": null,
+      "gate": "20",
       "airport": {
         "iata": "RRG",
         "name": "Rodrigues",
@@ -1057,7 +1057,7 @@
         "lon": 63.361
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-MK120-2026-11-30",
@@ -1075,9 +1075,9 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
-      "gate": null,
+      "gate": "20",
       "airport": {
         "iata": "RRG",
         "name": "Rodrigues",
@@ -1085,7 +1085,7 @@
         "lon": 63.361
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-DE2315-2026-11-30",
@@ -1101,9 +1101,9 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
-      "gate": null,
+      "gate": "19",
       "airport": {
         "iata": "FRA",
         "name": "Frankfurt",
@@ -1111,7 +1111,7 @@
         "lon": 8.5584
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-MK208-2026-11-30",
@@ -1130,9 +1130,9 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
-      "gate": null,
+      "gate": "25",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
@@ -1140,7 +1140,7 @@
         "lon": 55.5189
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-MK851-2026-11-30",
@@ -1158,9 +1158,9 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
-      "gate": null,
+      "gate": "22",
       "airport": {
         "iata": "JNB",
         "name": "Johannesburg",
@@ -1168,7 +1168,7 @@
         "lon": 28.2468
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-AI2242-2026-11-30",
@@ -1186,7 +1186,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "15",
       "airport": {
         "iata": "BOM",
         "name": "Mumbai",
@@ -1194,7 +1194,7 @@
         "lon": 72.8679
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-6E1862-2026-11-30",
@@ -1207,12 +1207,12 @@
         "Bangalore"
       ],
       "scheduled": "2026-11-30T09:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-11-30T10:10:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": null,
-      "gate": null,
+      "gate": "24",
       "airport": {
         "iata": "BLR",
         "name": "Bangalore",
@@ -1220,7 +1220,7 @@
         "lon": 77.7063
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-MK218-2026-11-30",
@@ -1241,7 +1241,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "17",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
@@ -1249,7 +1249,7 @@
         "lon": 55.5189
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-OS062-2026-11-30",
@@ -1267,7 +1267,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "19",
       "airport": {
         "iata": "VIE",
         "name": "Vienna",
@@ -1275,7 +1275,7 @@
         "lon": 16.5697
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-AF473-2026-11-30",
@@ -1293,7 +1293,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "28",
       "airport": {
         "iata": "CDG",
         "name": "Paris CDG",
@@ -1301,7 +1301,7 @@
         "lon": 2.5541
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-MK124-2026-11-30",
@@ -1319,7 +1319,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "20",
       "airport": {
         "iata": "RRG",
         "name": "Rodrigues",
@@ -1327,7 +1327,7 @@
         "lon": 63.361
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-MK130-2026-11-30",
@@ -1347,7 +1347,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "20",
       "airport": {
         "iata": "RRG",
         "name": "Rodrigues",
@@ -1355,7 +1355,7 @@
         "lon": 63.361
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-MK134-2026-11-30",
@@ -1373,7 +1373,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "20",
       "airport": {
         "iata": "RRG",
         "name": "Rodrigues",
@@ -1381,7 +1381,7 @@
         "lon": 63.361
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-MK288-2026-11-30",
@@ -1402,7 +1402,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "19",
       "airport": {
         "iata": "TNR",
         "name": "Antananarivo",
@@ -1410,7 +1410,7 @@
         "lon": 47.4788
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-MK238-2026-11-30",
@@ -1431,7 +1431,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "25",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
@@ -1439,7 +1439,7 @@
         "lon": 55.5189
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-FA851-2026-11-30",
@@ -1457,7 +1457,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "19",
       "airport": {
         "iata": "JNB",
         "name": "Johannesburg",
@@ -1465,7 +1465,7 @@
         "lon": 28.2468
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-EK702-2026-11-30",
@@ -1493,7 +1493,7 @@
         "lon": 55.371
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-MK138-2026-11-30",
@@ -1511,7 +1511,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "20",
       "airport": {
         "iata": "RRG",
         "name": "Rodrigues",
@@ -1519,7 +1519,7 @@
         "lon": 63.361
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-SA191-2026-11-30",
@@ -1539,7 +1539,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "28",
       "airport": {
         "iata": "JNB",
         "name": "Johannesburg",
@@ -1547,7 +1547,7 @@
         "lon": 28.2468
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-HM048-2026-11-30",
@@ -1565,7 +1565,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "17",
       "airport": {
         "iata": "SEZ",
         "name": "Mahé, Seychelles",
@@ -1573,7 +1573,7 @@
         "lon": 55.5218
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-MK140-2026-11-30",
@@ -1591,7 +1591,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "20",
       "airport": {
         "iata": "RRG",
         "name": "Rodrigues",
@@ -1599,7 +1599,7 @@
         "lon": 63.361
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-UU105-2026-11-30",
@@ -1617,7 +1617,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "15",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
@@ -1625,7 +1625,7 @@
         "lon": 55.5189
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-SV482-2026-11-30",
@@ -1645,7 +1645,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "24",
       "airport": {
         "iata": "JED",
         "name": "Jeddah",
@@ -1653,7 +1653,7 @@
         "lon": 39.1574
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-MK144-2026-11-30",
@@ -1671,7 +1671,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "20",
       "airport": {
         "iata": "RRG",
         "name": "Rodrigues",
@@ -1679,7 +1679,7 @@
         "lon": 63.361
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-SS633-2026-11-30",
@@ -1707,7 +1707,7 @@
         "lon": 55.5189
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-4Y157-2026-11-30",
@@ -1728,7 +1728,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "26",
       "airport": {
         "iata": "SEZ",
         "name": "Mahé, Seychelles",
@@ -1736,7 +1736,7 @@
         "lon": 55.5218
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-EK710-2026-11-30",
@@ -1756,7 +1756,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "17",
       "airport": {
         "iata": "DXB",
         "name": "Dubai",
@@ -1764,7 +1764,7 @@
         "lon": 55.371
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-KQ271-2026-11-30",
@@ -1784,7 +1784,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "15",
       "airport": {
         "iata": "NBO",
         "name": "Nairobi",
@@ -1792,7 +1792,7 @@
         "lon": 36.9282
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-MK150-2026-11-30",
@@ -1810,7 +1810,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "20",
       "airport": {
         "iata": "RRG",
         "name": "Rodrigues",
@@ -1818,7 +1818,7 @@
         "lon": 63.361
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-TK177-2026-11-30",
@@ -1844,7 +1844,7 @@
         "lon": 28.7321
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-AF417-2026-11-30",
@@ -1870,7 +1870,7 @@
         "lon": 2.5541
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-MK014-2026-11-30",
@@ -1891,7 +1891,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "26",
       "airport": {
         "iata": "CDG",
         "name": "Paris CDG",
@@ -1899,7 +1899,7 @@
         "lon": 2.5541
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-MK248-2026-11-30",
@@ -1919,7 +1919,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "25",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
@@ -1927,7 +1927,7 @@
         "lon": 55.5189
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-AZ773-2026-11-30",
@@ -1945,7 +1945,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "15",
       "airport": {
         "iata": "FCO",
         "name": "Rome",
@@ -1953,7 +1953,7 @@
         "lon": 12.252
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-MK440-2026-11-30",
@@ -1971,7 +1971,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "17",
       "airport": {
         "iata": "PER",
         "name": "Perth",
@@ -1979,7 +1979,7 @@
         "lon": 115.967
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-EK704-2026-11-30",
@@ -1999,7 +1999,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "22-23",
       "airport": {
         "iata": "DXB",
         "name": "Dubai",
@@ -2007,7 +2007,7 @@
         "lon": 55.371
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-MK646-2026-11-30",
@@ -2028,7 +2028,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "19",
       "airport": {
         "iata": "KUL",
         "name": "Kuala Lumpur",
@@ -2036,7 +2036,7 @@
         "lon": 101.71
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     },
     {
       "id": "d-MK746-2026-11-30",
@@ -2054,7 +2054,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "24",
       "airport": {
         "iata": "MAA",
         "name": "Chennai",
@@ -2062,7 +2062,7 @@
         "lon": 80.1693
       },
       "firstSeen": "2026-11-29T20:03:08.527Z",
-      "lastSeen": "2026-11-30T01:53:11.868Z"
+      "lastSeen": "2026-11-30T02:03:18.842Z"
     }
   ]
 }
