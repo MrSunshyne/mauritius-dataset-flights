@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-30T08:13:11.158Z",
+  "fetched": "2026-11-30T08:23:19.281Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -541,10 +541,10 @@
         "Rome"
       ],
       "scheduled": "2026-11-30T11:25:00+04:00",
-      "estimated": "2026-11-30T11:54:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-11-30T12:20:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -688,9 +688,9 @@
       ],
       "scheduled": "2026-11-30T12:30:00+04:00",
       "estimated": null,
-      "actual": "2026-11-30T12:08:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-11-30T12:11:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -711,10 +711,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-11-30T12:40:00+04:00",
-      "estimated": "2026-11-30T11:59:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-11-30T12:20:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01-02",
       "gate": null,
       "airport": {
