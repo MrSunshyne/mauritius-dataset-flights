@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-30T14:43:10.561Z",
+  "fetched": "2026-11-30T14:53:09.543Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1473,10 +1473,10 @@
         "Dubai"
       ],
       "scheduled": "2026-11-30T18:30:00+04:00",
-      "estimated": "2026-11-30T18:37:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-11-30T18:48:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "18",
       "airport": {
@@ -1499,10 +1499,10 @@
         "Nairobi"
       ],
       "scheduled": "2026-11-30T18:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-11-30T18:47:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "15",
       "airport": {
@@ -1525,8 +1525,8 @@
       "scheduled": "2026-11-30T19:00:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "gate-closed",
+      "statusText": "Closed",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1549,10 +1549,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-11-30T19:10:00+04:00",
-      "estimated": "2026-11-30T18:57:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-11-30T18:51:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "02-03",
       "gate": null,
       "airport": {
