@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-01T18:23:10.367Z",
+  "fetched": "2026-12-01T18:33:12.876Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1545,7 +1545,7 @@
       ],
       "scheduled": "2026-12-01T22:05:00+04:00",
       "estimated": null,
-      "actual": "2026-12-01T22:14:00+04:00",
+      "actual": "2026-12-01T22:21:00+04:00",
       "status": "departed",
       "statusText": "Take Off",
       "belt": null,
@@ -1570,7 +1570,7 @@
         "Dubai"
       ],
       "scheduled": "2026-12-01T22:30:00+04:00",
-      "estimated": "2026-12-01T22:15:00+04:00",
+      "estimated": "2026-12-01T22:22:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
