@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-01T04:03:09.572Z",
+  "fetched": "2026-12-01T04:13:09.433Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -216,9 +216,9 @@
       ],
       "scheduled": "2026-12-01T08:29:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-01T08:04:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -294,8 +294,8 @@
       "scheduled": "2026-12-01T08:40:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -344,8 +344,8 @@
       "scheduled": "2026-12-01T09:00:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -416,10 +416,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-01T09:50:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-01T09:46:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -641,10 +641,10 @@
         "Chennai"
       ],
       "scheduled": "2026-12-01T12:45:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-01T13:01:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "04",
       "gate": null,
       "airport": {
