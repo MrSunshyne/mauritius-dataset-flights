@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-01T16:33:11.098Z",
+  "fetched": "2026-12-01T16:43:10.621Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1415,7 +1415,7 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-01T20:30:00+04:00",
-      "estimated": "2026-12-01T20:18:00+04:00",
+      "estimated": "2026-12-01T20:30:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
