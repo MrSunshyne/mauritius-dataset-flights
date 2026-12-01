@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-01T22:13:14.440Z",
+  "fetched": "2026-12-01T22:23:09.722Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -965,7 +965,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "03-04",
       "gate": null,
       "airport": {
         "iata": "CDG",
@@ -1794,13 +1794,13 @@
       "stops": [
         "Paris CDG"
       ],
-      "scheduled": "2026-12-02T20:45:00+04:00",
+      "scheduled": "2026-12-02T20:40:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "28",
       "airport": {
         "iata": "CDG",
         "name": "Paris CDG",
