@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-01T13:33:10.231Z",
+  "fetched": "2026-12-01T13:43:09.978Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1092,10 +1092,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-01T17:10:00+04:00",
-      "estimated": "2026-12-01T17:38:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-01T17:35:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -1241,10 +1241,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-01T17:50:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-01T17:37:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1267,8 +1267,8 @@
       "scheduled": "2026-12-01T17:55:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1317,8 +1317,8 @@
       "scheduled": "2026-12-01T18:30:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "15",
       "airport": {
@@ -1369,7 +1369,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "03",
+      "belt": "02-03",
       "gate": null,
       "airport": {
         "iata": "JNB",
@@ -1497,7 +1497,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -1547,7 +1547,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "28",
       "airport": {
