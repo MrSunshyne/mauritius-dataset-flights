@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-02T10:43:11.236Z",
+  "fetched": "2026-12-02T10:53:10.350Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -890,9 +890,9 @@
       ],
       "scheduled": "2026-12-02T14:10:00+04:00",
       "estimated": null,
-      "actual": "2026-12-02T14:34:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-02T14:41:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -969,7 +969,7 @@
       ],
       "scheduled": "2026-12-02T14:40:00+04:00",
       "estimated": null,
-      "actual": "2026-12-02T14:33:00+04:00",
+      "actual": "2026-12-02T14:29:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
       "belt": "02",
@@ -1045,10 +1045,10 @@
         "Jeddah"
       ],
       "scheduled": "2026-12-02T15:35:00+04:00",
-      "estimated": "2026-12-02T15:01:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-02T14:48:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1095,10 +1095,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-02T15:45:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-02T15:31:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -1148,7 +1148,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "26",
+      "gate": "19",
       "airport": {
         "iata": "ADD",
         "name": "Addis Ababa",
@@ -1295,7 +1295,7 @@
         "Dubai"
       ],
       "scheduled": "2026-12-02T17:10:00+04:00",
-      "estimated": "2026-12-02T17:04:00+04:00",
+      "estimated": "2026-12-02T17:01:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
@@ -1348,7 +1348,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "24",
+      "gate": "26",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
