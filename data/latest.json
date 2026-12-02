@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-02T12:23:09.161Z",
+  "fetched": "2026-12-02T12:33:23.815Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1195,7 +1195,7 @@
         "Dubai"
       ],
       "scheduled": "2026-12-02T16:25:00+04:00",
-      "estimated": "2026-12-02T16:17:00+04:00",
+      "estimated": "2026-12-02T16:21:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -1245,10 +1245,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-02T16:35:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-02T16:28:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "16",
       "airport": {
