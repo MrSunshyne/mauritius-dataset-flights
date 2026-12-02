@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-02T17:03:11.412Z",
+  "fetched": "2026-12-02T17:13:10.172Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1725,7 +1725,7 @@
         "London Gatwick"
       ],
       "scheduled": "2026-12-02T20:55:00+04:00",
-      "estimated": "2026-12-02T20:57:00+04:00",
+      "estimated": "2026-12-02T21:02:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -1777,10 +1777,10 @@
         "Delhi"
       ],
       "scheduled": "2026-12-02T21:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-02T21:09:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "26",
       "airport": {
