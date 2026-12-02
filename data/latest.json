@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-01T23:53:09.088Z",
+  "fetched": "2026-12-02T00:03:09.586Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -115,10 +115,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-02T06:40:00+04:00",
-      "estimated": "2026-12-02T06:39:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "02",
       "gate": null,
       "airport": {
@@ -230,9 +230,7 @@
       "id": "a-WK070-2026-12-02",
       "kind": "arrival",
       "number": "WK070",
-      "codeshares": [
-        "LX8070"
-      ],
+      "codeshares": [],
       "airline": "Edelweiss Air",
       "city": "Zurich",
       "stops": [
