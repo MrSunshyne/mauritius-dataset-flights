@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-02T03:23:11.003Z",
+  "fetched": "2026-12-02T03:33:19.600Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -97,7 +97,7 @@
       "actual": "2026-12-02T06:57:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
-      "belt": "04",
+      "belt": "03-04",
       "gate": null,
       "airport": {
         "iata": "CDG",
@@ -147,7 +147,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "02",
+      "belt": "06",
       "gate": null,
       "airport": {
         "iata": "RUN",
@@ -171,7 +171,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "03",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "ZRH",
@@ -195,7 +195,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "06",
+      "belt": "02",
       "gate": null,
       "airport": {
         "iata": "BLR",
@@ -332,6 +332,30 @@
       }
     },
     {
+      "id": "d-MK048-2026-12-02",
+      "kind": "departure",
+      "number": "MK048",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "Geneva",
+      "stops": [
+        "Geneva"
+      ],
+      "scheduled": "2026-12-02T08:50:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "Check-in",
+      "belt": null,
+      "gate": "16",
+      "airport": {
+        "iata": "GVA",
+        "name": "Geneva",
+        "lat": 46.2381,
+        "lon": 6.109
+      }
+    },
+    {
       "id": "d-MK851-2026-12-02",
       "kind": "departure",
       "number": "MK851",
@@ -405,30 +429,6 @@
         "name": "Dubai",
         "lat": 25.2498,
         "lon": 55.371
-      }
-    },
-    {
-      "id": "d-MK048-2026-12-02",
-      "kind": "departure",
-      "number": "MK048",
-      "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "Geneva",
-      "stops": [
-        "Geneva"
-      ],
-      "scheduled": "2026-12-02T09:20:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
-      "belt": null,
-      "gate": "16",
-      "airport": {
-        "iata": "GVA",
-        "name": "Geneva",
-        "lat": 46.2381,
-        "lon": 6.109
       }
     },
     {
@@ -839,10 +839,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-02T13:20:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-02T12:55:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "05",
       "gate": null,
       "airport": {
