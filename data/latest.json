@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-02T12:53:10.903Z",
+  "fetched": "2026-12-02T13:03:11.388Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1169,10 +1169,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-02T16:20:00+04:00",
-      "estimated": "2026-12-02T16:56:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-02T16:53:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1556,7 +1556,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "26",
+      "gate": "19",
       "airport": {
         "iata": "NBO",
         "name": "Nairobi",
@@ -1680,7 +1680,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "17",
       "airport": {
