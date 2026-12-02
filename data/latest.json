@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-02T04:13:10.446Z",
+  "fetched": "2026-12-02T04:23:09.997Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -191,10 +191,10 @@
         "Bangalore"
       ],
       "scheduled": "2026-12-02T08:30:00+04:00",
-      "estimated": "2026-12-02T08:15:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-02T08:15:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "02",
       "gate": null,
       "airport": {
@@ -217,10 +217,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-02T08:30:00+04:00",
-      "estimated": "2026-12-02T08:14:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-02T08:19:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -296,8 +296,8 @@
       "scheduled": "2026-12-02T08:40:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "gate-closed",
+      "statusText": "Closed",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -471,9 +471,9 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
-      "gate": "17",
+      "gate": "19",
       "airport": {
         "iata": "BLR",
         "name": "Bangalore",
