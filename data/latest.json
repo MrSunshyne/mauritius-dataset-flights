@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-02T14:03:13.454Z",
+  "fetched": "2026-12-02T14:13:10.201Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1473,9 +1473,9 @@
       ],
       "scheduled": "2026-12-02T17:55:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-02T18:05:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -1499,10 +1499,10 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-02T18:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-02T18:07:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "17",
       "airport": {
@@ -1605,7 +1605,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "03",
+      "belt": "02-03",
       "gate": null,
       "airport": {
         "iata": "JNB",
@@ -1657,7 +1657,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -1755,7 +1755,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -1807,7 +1807,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -1937,7 +1937,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
