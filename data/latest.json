@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-02T20:43:11.110Z",
+  "fetched": "2026-12-02T20:53:12.045Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -91,11 +91,11 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-03T06:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-03T06:50:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
+      "status": "estimated",
+      "statusText": "Expected",
+      "belt": "05",
       "gate": null,
       "airport": {
         "iata": "BOM",
@@ -634,11 +634,11 @@
         "Paris Orly"
       ],
       "scheduled": "2026-12-03T11:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-03T11:20:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
+      "status": "estimated",
+      "statusText": "Expected",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "ORY",
@@ -1581,7 +1581,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "19",
       "airport": {
         "iata": "ORY",
         "name": "Paris Orly",
