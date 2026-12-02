@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-02T08:03:09.813Z",
+  "fetched": "2026-12-02T08:13:09.959Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -617,10 +617,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-02T11:40:00+04:00",
-      "estimated": "2026-12-02T11:54:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-02T12:06:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -666,9 +666,9 @@
       ],
       "scheduled": "2026-12-02T12:05:00+04:00",
       "estimated": null,
-      "actual": "2026-12-02T11:55:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-02T12:00:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -1477,7 +1477,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "24",
+      "gate": "17",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
