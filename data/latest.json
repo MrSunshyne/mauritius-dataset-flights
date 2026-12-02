@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-02T01:03:10.449Z",
+  "fetched": "2026-12-02T01:13:09.592Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1477,6 +1477,32 @@
       }
     },
     {
+      "id": "d-SV482-2026-12-02",
+      "kind": "departure",
+      "number": "SV482",
+      "codeshares": [
+        "MK786"
+      ],
+      "airline": "Saudi Arabian Airline",
+      "city": "Jeddah",
+      "stops": [
+        "Jeddah"
+      ],
+      "scheduled": "2026-12-02T17:35:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "JED",
+        "name": "Jeddah",
+        "lat": 21.6802,
+        "lon": 39.1574
+      }
+    },
+    {
       "id": "a-MK239-2026-12-02",
       "kind": "arrival",
       "number": "MK239",
@@ -1501,32 +1527,6 @@
         "name": "St Denis, Réunion",
         "lat": -20.8901,
         "lon": 55.5189
-      }
-    },
-    {
-      "id": "d-SV482-2026-12-02",
-      "kind": "departure",
-      "number": "SV482",
-      "codeshares": [
-        "MK786"
-      ],
-      "airline": "Saudi Arabian Airline",
-      "city": "Jeddah",
-      "stops": [
-        "Jeddah"
-      ],
-      "scheduled": "2026-12-02T17:45:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "JED",
-        "name": "Jeddah",
-        "lat": 21.6802,
-        "lon": 39.1574
       }
     },
     {
@@ -1807,6 +1807,30 @@
       }
     },
     {
+      "id": "d-BA2064-2026-12-02",
+      "kind": "departure",
+      "number": "BA2064",
+      "codeshares": [],
+      "airline": "British Airways",
+      "city": "London Gatwick",
+      "stops": [
+        "London Gatwick"
+      ],
+      "scheduled": "2026-12-02T20:55:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "LGW",
+        "name": "London Gatwick",
+        "lat": 51.1487,
+        "lon": -0.1857
+      }
+    },
+    {
       "id": "a-MK141-2026-12-02",
       "kind": "arrival",
       "number": "MK141",
@@ -1856,30 +1880,6 @@
         "name": "Delhi",
         "lat": 28.5556,
         "lon": 77.0952
-      }
-    },
-    {
-      "id": "d-BA2064-2026-12-02",
-      "kind": "departure",
-      "number": "BA2064",
-      "codeshares": [],
-      "airline": "British Airways",
-      "city": "London Gatwick",
-      "stops": [
-        "London Gatwick"
-      ],
-      "scheduled": "2026-12-02T21:15:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "LGW",
-        "name": "London Gatwick",
-        "lat": 51.1487,
-        "lon": -0.1857
       }
     },
     {
