@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-03T23:33:18.461Z",
+  "fetched": "2026-12-03T23:43:10.377Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -542,10 +542,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-04T09:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-04T09:24:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -906,11 +906,11 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-04T12:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-04T11:59:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
+      "status": "estimated",
+      "statusText": "Expected",
+      "belt": "02-03",
       "gate": null,
       "airport": {
         "iata": "IST",
@@ -1305,7 +1305,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "22-23",
       "airport": {
         "iata": "DXB",
         "name": "Dubai",
@@ -1758,7 +1758,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "16",
       "airport": {
         "iata": "IST",
         "name": "Istanbul",
