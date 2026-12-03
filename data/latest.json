@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-03T06:33:12.567Z",
+  "fetched": "2026-12-03T06:43:10.257Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -238,7 +238,7 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-03T08:15:00+04:00",
-      "estimated": "2026-12-03T10:26:00+04:00",
+      "estimated": "2026-12-03T10:35:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -492,9 +492,9 @@
       ],
       "scheduled": "2026-12-03T10:20:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-03T10:41:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -521,8 +521,8 @@
       "scheduled": "2026-12-03T10:25:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "18",
       "airport": {
@@ -545,10 +545,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-03T10:35:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-03T10:35:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "28",
       "airport": {
