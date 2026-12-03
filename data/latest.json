@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-03T04:33:08.653Z",
+  "fetched": "2026-12-03T04:43:11.302Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -190,10 +190,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-03T08:00:00+04:00",
-      "estimated": "2026-12-03T08:21:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-03T08:33:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -314,10 +314,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-03T08:35:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-03T08:38:00+04:00",
       "actual": null,
-      "status": "gate-closed",
-      "statusText": "Closed",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -338,10 +338,10 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-03T08:40:00+04:00",
-      "estimated": "2026-12-03T08:25:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-03T08:41:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "22",
       "airport": {
@@ -366,9 +366,9 @@
       ],
       "scheduled": "2026-12-03T08:40:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "actual": "2026-12-03T08:37:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -417,10 +417,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-03T09:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-03T08:36:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "24",
       "airport": {
