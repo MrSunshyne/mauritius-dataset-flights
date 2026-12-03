@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-03T06:43:10.257Z",
+  "fetched": "2026-12-03T06:53:12.639Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -238,10 +238,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-03T08:15:00+04:00",
-      "estimated": "2026-12-03T10:35:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-03T10:36:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -519,7 +519,7 @@
         "Perth"
       ],
       "scheduled": "2026-12-03T10:25:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-03T11:15:00+04:00",
       "actual": null,
       "status": "boarding",
       "statusText": "Boarding",
@@ -572,9 +572,9 @@
       ],
       "scheduled": "2026-12-03T11:00:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-03T10:51:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "03",
       "gate": null,
       "airport": {
