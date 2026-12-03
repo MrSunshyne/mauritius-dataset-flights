@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-03T14:03:10.394Z",
+  "fetched": "2026-12-03T14:13:09.607Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1370,10 +1370,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-03T17:15:00+04:00",
-      "estimated": "2026-12-03T17:54:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-03T18:08:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -1394,10 +1394,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-03T17:40:00+04:00",
-      "estimated": "2026-12-03T17:50:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-03T18:01:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -1422,9 +1422,9 @@
       ],
       "scheduled": "2026-12-03T17:45:00+04:00",
       "estimated": null,
-      "actual": "2026-12-03T17:55:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-03T18:00:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
