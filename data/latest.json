@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-03T01:13:20.369Z",
+  "fetched": "2026-12-03T01:23:09.715Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -535,7 +535,7 @@
       "stops": [
         "Paris CDG"
       ],
-      "scheduled": "2026-12-03T10:40:00+04:00",
+      "scheduled": "2026-12-03T10:35:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
@@ -1215,32 +1215,6 @@
       }
     },
     {
-      "id": "d-SA191-2026-12-03",
-      "kind": "departure",
-      "number": "SA191",
-      "codeshares": [
-        "MK949"
-      ],
-      "airline": "South African Airways",
-      "city": "Johannesburg",
-      "stops": [
-        "Johannesburg"
-      ],
-      "scheduled": "2026-12-03T16:35:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "JNB",
-        "name": "Johannesburg",
-        "lat": -26.1401,
-        "lon": 28.2468
-      }
-    },
-    {
       "id": "d-MK748-2026-12-03",
       "kind": "departure",
       "number": "MK748",
@@ -1262,6 +1236,32 @@
         "name": "Mumbai",
         "lat": 19.0887,
         "lon": 72.8679
+      }
+    },
+    {
+      "id": "d-SA191-2026-12-03",
+      "kind": "departure",
+      "number": "SA191",
+      "codeshares": [
+        "MK949"
+      ],
+      "airline": "South African Airways",
+      "city": "Johannesburg",
+      "stops": [
+        "Johannesburg"
+      ],
+      "scheduled": "2026-12-03T16:45:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "JNB",
+        "name": "Johannesburg",
+        "lat": -26.1401,
+        "lon": 28.2468
       }
     },
     {
