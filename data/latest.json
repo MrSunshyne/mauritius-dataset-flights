@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-03T13:13:11.146Z",
+  "fetched": "2026-12-03T13:23:13.796Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1246,10 +1246,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-03T16:45:00+04:00",
-      "estimated": "2026-12-03T16:49:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-03T17:00:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1297,9 +1297,9 @@
       ],
       "scheduled": "2026-12-03T17:05:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "actual": "2026-12-03T17:20:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1323,9 +1323,9 @@
       ],
       "scheduled": "2026-12-03T17:10:00+04:00",
       "estimated": null,
-      "actual": "2026-12-03T17:07:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-03T17:16:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -1396,8 +1396,8 @@
       "scheduled": "2026-12-03T17:40:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
       "gate": "28",
       "airport": {
