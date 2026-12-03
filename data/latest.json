@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-03T22:13:23.768Z",
+  "fetched": "2026-12-03T22:23:10.381Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -992,22 +992,22 @@
       "number": "SS632",
       "codeshares": [],
       "airline": "Corsair International",
-      "city": "St Denis Reunion",
+      "city": "Toulouse",
       "stops": [
-        "St Denis Reunion"
+        "Toulouse"
       ],
       "scheduled": "2026-12-04T14:10:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "05",
       "gate": null,
       "airport": {
-        "iata": "RUN",
-        "name": "St Denis, Réunion",
-        "lat": -20.8901,
-        "lon": 55.5189
+        "iata": "TLS",
+        "name": "Toulouse",
+        "lat": 43.6291,
+        "lon": 1.3638
       }
     },
     {
@@ -1832,7 +1832,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "28",
       "airport": {
         "iata": "ORY",
         "name": "Paris Orly",
