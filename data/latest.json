@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-03T05:53:12.368Z",
+  "fetched": "2026-12-03T06:03:25.141Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -524,7 +524,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "17",
+      "gate": "18",
       "airport": {
         "iata": "PER",
         "name": "Perth",
@@ -547,8 +547,8 @@
       "scheduled": "2026-12-03T10:35:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -718,10 +718,10 @@
         "Seychelles"
       ],
       "scheduled": "2026-12-03T12:05:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-03T11:58:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "05",
       "gate": null,
       "airport": {
