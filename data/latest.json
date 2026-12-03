@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-03T04:23:10.375Z",
+  "fetched": "2026-12-03T04:33:08.653Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -288,10 +288,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-03T08:30:00+04:00",
-      "estimated": "2026-12-03T08:18:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-03T08:31:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -338,7 +338,7 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-03T08:40:00+04:00",
-      "estimated": "2026-12-03T08:19:00+04:00",
+      "estimated": "2026-12-03T08:25:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -395,8 +395,8 @@
       "scheduled": "2026-12-03T08:50:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -547,8 +547,8 @@
       "scheduled": "2026-12-03T10:35:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "gate-closed",
+      "statusText": "Closed",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -918,10 +918,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-03T14:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-03T14:13:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "02-03",
       "gate": null,
       "airport": {
