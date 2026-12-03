@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-03T13:03:13.522Z",
+  "fetched": "2026-12-03T13:13:11.146Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1196,10 +1196,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-03T16:25:00+04:00",
-      "estimated": "2026-12-03T17:07:00+04:00",
-      "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "estimated": null,
+      "actual": "2026-12-03T17:06:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1322,10 +1322,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-03T17:10:00+04:00",
-      "estimated": "2026-12-03T17:03:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-03T17:07:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -1396,8 +1396,8 @@
       "scheduled": "2026-12-03T17:40:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "28",
       "airport": {
