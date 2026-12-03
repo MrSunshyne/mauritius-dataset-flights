@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-03T18:03:13.479Z",
+  "fetched": "2026-12-03T18:13:11.268Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1727,10 +1727,10 @@
         "London Gatwick"
       ],
       "scheduled": "2026-12-03T22:05:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-03T22:07:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -1829,8 +1829,8 @@
       "scheduled": "2026-12-03T23:10:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "19",
       "airport": {
