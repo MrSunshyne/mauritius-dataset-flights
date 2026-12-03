@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-03T19:13:15.910Z",
+  "fetched": "2026-12-03T19:23:10.540Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1804,9 +1804,9 @@
       ],
       "scheduled": "2026-12-03T22:55:00+04:00",
       "estimated": null,
-      "actual": "2026-12-03T23:09:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-03T23:14:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -1853,7 +1853,7 @@
         "Kuala Lumpur"
       ],
       "scheduled": "2026-12-03T23:10:00+04:00",
-      "estimated": "2026-12-03T22:53:00+04:00",
+      "estimated": "2026-12-03T23:19:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
