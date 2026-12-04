@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-04T04:43:09.555Z",
+  "fetched": "2026-12-04T04:53:10.484Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -297,7 +297,7 @@
       "actual": "2026-12-04T08:14:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
-      "belt": "02",
+      "belt": "03",
       "gate": null,
       "airport": {
         "iata": "ZRH",
@@ -1036,7 +1036,7 @@
         "Jeddah"
       ],
       "scheduled": "2026-12-04T15:35:00+04:00",
-      "estimated": "2026-12-04T15:30:00+04:00",
+      "estimated": "2026-12-04T15:03:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
