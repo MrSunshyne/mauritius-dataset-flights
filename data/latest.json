@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-04T17:33:10.153Z",
+  "fetched": "2026-12-04T17:43:09.665Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1739,10 +1739,10 @@
         "Paris Orly"
       ],
       "scheduled": "2026-12-04T21:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-04T21:35:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -1820,8 +1820,8 @@
       "scheduled": "2026-12-04T22:00:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "25",
       "airport": {
