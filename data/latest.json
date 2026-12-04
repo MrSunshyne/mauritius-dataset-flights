@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-04T10:43:10.573Z",
+  "fetched": "2026-12-04T10:53:10.072Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -909,10 +909,10 @@
         "Toulouse"
       ],
       "scheduled": "2026-12-04T14:10:00+04:00",
-      "estimated": "2026-12-04T14:40:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-04T14:42:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -1040,7 +1040,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "05",
+      "belt": "05-06",
       "gate": null,
       "airport": {
         "iata": "JED",
@@ -1186,10 +1186,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-04T16:20:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-04T16:23:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1468,7 +1468,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "28",
       "airport": {
