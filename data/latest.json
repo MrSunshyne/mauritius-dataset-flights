@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-04T08:03:08.552Z",
+  "fetched": "2026-12-04T08:13:20.417Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -762,9 +762,9 @@
       ],
       "scheduled": "2026-12-04T11:45:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "actual": "2026-12-04T12:07:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1086,10 +1086,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-04T15:45:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-04T15:34:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1113,7 +1113,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "28",
       "airport": {
