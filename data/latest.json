@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-04T06:43:10.480Z",
+  "fetched": "2026-12-04T06:53:08.353Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -615,10 +615,10 @@
         "Vienna"
       ],
       "scheduled": "2026-12-04T10:20:00+04:00",
-      "estimated": "2026-12-04T11:00:00+04:00",
+      "estimated": "2026-12-04T10:47:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -641,10 +641,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-04T10:35:00+04:00",
-      "estimated": "2026-12-04T10:35:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-04T10:50:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -811,10 +811,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-04T12:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-04T12:17:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1312,10 +1312,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-04T17:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-04T16:40:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "02-03",
       "gate": null,
       "airport": {
