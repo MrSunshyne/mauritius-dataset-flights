@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-04T07:03:11.320Z",
+  "fetched": "2026-12-04T07:13:08.862Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -615,10 +615,10 @@
         "Vienna"
       ],
       "scheduled": "2026-12-04T10:20:00+04:00",
-      "estimated": "2026-12-04T10:55:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-04T11:04:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -689,10 +689,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-04T10:55:00+04:00",
-      "estimated": "2026-12-04T11:10:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-04T11:09:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -888,7 +888,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
