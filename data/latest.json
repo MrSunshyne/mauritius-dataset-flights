@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-04T00:53:32.450Z",
+  "fetched": "2026-12-04T01:03:51.344Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -95,7 +95,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -103,33 +103,6 @@
         "name": "Rodrigues",
         "lat": -19.7577,
         "lon": 63.361
-      }
-    },
-    {
-      "id": "a-MK015-2026-12-04",
-      "kind": "arrival",
-      "number": "MK015",
-      "codeshares": [
-        "AF7964",
-        "KL3848"
-      ],
-      "airline": "Air Mauritius",
-      "city": "Paris CDG",
-      "stops": [
-        "Paris CDG"
-      ],
-      "scheduled": "2026-12-04T06:35:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "CDG",
-        "name": "Paris CDG",
-        "lat": 49.009,
-        "lon": 2.5541
       }
     },
     {
@@ -197,7 +170,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -205,6 +178,33 @@
         "name": "Rodrigues",
         "lat": -19.7577,
         "lon": 63.361
+      }
+    },
+    {
+      "id": "a-MK015-2026-12-04",
+      "kind": "arrival",
+      "number": "MK015",
+      "codeshares": [
+        "AF7964",
+        "KL3848"
+      ],
+      "airline": "Air Mauritius",
+      "city": "Paris CDG",
+      "stops": [
+        "Paris CDG"
+      ],
+      "scheduled": "2026-12-04T07:15:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "CDG",
+        "name": "Paris CDG",
+        "lat": 49.009,
+        "lon": 2.5541
       }
     },
     {
@@ -293,7 +293,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -445,7 +445,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -477,6 +477,30 @@
         "name": "Vienna",
         "lat": 48.1103,
         "lon": 16.5697
+      }
+    },
+    {
+      "id": "d-MK048-2026-12-04",
+      "kind": "departure",
+      "number": "MK048",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "Geneva",
+      "stops": [
+        "Geneva"
+      ],
+      "scheduled": "2026-12-04T08:50:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "GVA",
+        "name": "Geneva",
+        "lat": 46.2381,
+        "lon": 6.109
       }
     },
     {
@@ -556,30 +580,6 @@
       }
     },
     {
-      "id": "d-MK048-2026-12-04",
-      "kind": "departure",
-      "number": "MK048",
-      "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "Geneva",
-      "stops": [
-        "Geneva"
-      ],
-      "scheduled": "2026-12-04T09:20:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "GVA",
-        "name": "Geneva",
-        "lat": 46.2381,
-        "lon": 6.109
-      }
-    },
-    {
       "id": "d-WK071-2026-12-04",
       "kind": "departure",
       "number": "WK071",
@@ -627,30 +627,6 @@
         "name": "Bangalore",
         "lat": 13.1979,
         "lon": 77.7063
-      }
-    },
-    {
-      "id": "a-MK059-2026-12-04",
-      "kind": "arrival",
-      "number": "MK059",
-      "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "Geneva",
-      "stops": [
-        "Geneva"
-      ],
-      "scheduled": "2026-12-04T09:50:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "GVA",
-        "name": "Geneva",
-        "lat": 46.2381,
-        "lon": 6.109
       }
     },
     {
@@ -1488,6 +1464,32 @@
       }
     },
     {
+      "id": "d-SV482-2026-12-04",
+      "kind": "departure",
+      "number": "SV482",
+      "codeshares": [
+        "MK786"
+      ],
+      "airline": "Saudi Arabian Airline",
+      "city": "Jeddah",
+      "stops": [
+        "Jeddah"
+      ],
+      "scheduled": "2026-12-04T17:35:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "JED",
+        "name": "Jeddah",
+        "lat": 21.6802,
+        "lon": 39.1574
+      }
+    },
+    {
       "id": "a-MK239-2026-12-04",
       "kind": "arrival",
       "number": "MK239",
@@ -1512,32 +1514,6 @@
         "name": "St Denis, Réunion",
         "lat": -20.8901,
         "lon": 55.5189
-      }
-    },
-    {
-      "id": "d-SV482-2026-12-04",
-      "kind": "departure",
-      "number": "SV482",
-      "codeshares": [
-        "MK786"
-      ],
-      "airline": "Saudi Arabian Airline",
-      "city": "Jeddah",
-      "stops": [
-        "Jeddah"
-      ],
-      "scheduled": "2026-12-04T17:45:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "JED",
-        "name": "Jeddah",
-        "lat": 21.6802,
-        "lon": 39.1574
       }
     },
     {
@@ -1867,6 +1843,33 @@
       }
     },
     {
+      "id": "d-MK014-2026-12-04",
+      "kind": "departure",
+      "number": "MK014",
+      "codeshares": [
+        "AF7965",
+        "KL3849"
+      ],
+      "airline": "Air Mauritius",
+      "city": "Paris CDG",
+      "stops": [
+        "Paris CDG"
+      ],
+      "scheduled": "2026-12-04T22:00:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "CDG",
+        "name": "Paris CDG",
+        "lat": 49.009,
+        "lon": 2.5541
+      }
+    },
+    {
       "id": "d-MK248-2026-12-04",
       "kind": "departure",
       "number": "MK248",
@@ -1902,7 +1905,7 @@
       "stops": [
         "London Gatwick"
       ],
-      "scheduled": "2026-12-04T22:25:00+04:00",
+      "scheduled": "2026-12-04T22:05:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
@@ -1940,33 +1943,6 @@
         "name": "Dubai",
         "lat": 25.2498,
         "lon": 55.371
-      }
-    },
-    {
-      "id": "d-MK014-2026-12-04",
-      "kind": "departure",
-      "number": "MK014",
-      "codeshares": [
-        "AF7965",
-        "KL3849"
-      ],
-      "airline": "Air Mauritius",
-      "city": "Paris CDG",
-      "stops": [
-        "Paris CDG"
-      ],
-      "scheduled": "2026-12-04T22:35:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "CDG",
-        "name": "Paris CDG",
-        "lat": 49.009,
-        "lon": 2.5541
       }
     },
     {
