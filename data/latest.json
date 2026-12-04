@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-04T16:33:10.144Z",
+  "fetched": "2026-12-04T16:43:09.182Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1565,10 +1565,10 @@
         "Nairobi"
       ],
       "scheduled": "2026-12-04T18:30:00+04:00",
-      "estimated": "2026-12-04T19:55:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-04T20:06:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "18",
       "airport": {
@@ -1665,10 +1665,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-04T20:30:00+04:00",
-      "estimated": null,
-      "actual": "2026-12-04T20:06:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "estimated": "2026-12-04T20:31:00+04:00",
+      "actual": null,
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -1765,10 +1765,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-04T21:50:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-04T22:12:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "01",
       "gate": null,
       "airport": {
