@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-04T06:03:08.835Z",
+  "fetched": "2026-12-04T06:13:10.446Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -591,10 +591,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-04T09:50:00+04:00",
-      "estimated": "2026-12-04T09:58:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-04T10:06:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -615,10 +615,10 @@
         "Vienna"
       ],
       "scheduled": "2026-12-04T10:20:00+04:00",
-      "estimated": "2026-12-04T11:00:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Check-in",
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -643,8 +643,8 @@
       "scheduled": "2026-12-04T10:35:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -737,10 +737,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-04T11:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-04T11:45:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
