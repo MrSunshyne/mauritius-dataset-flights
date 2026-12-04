@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-04T14:53:11.607Z",
+  "fetched": "2026-12-04T15:03:09.759Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1387,9 +1387,9 @@
       ],
       "scheduled": "2026-12-04T17:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-04T18:50:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-04T18:58:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -1570,7 +1570,7 @@
       "status": "estimated",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "17",
+      "gate": "18",
       "airport": {
         "iata": "NBO",
         "name": "Nairobi",
@@ -1821,7 +1821,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "25",
       "airport": {
