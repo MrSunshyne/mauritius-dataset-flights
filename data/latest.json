@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-04T01:13:16.580Z",
+  "fetched": "2026-12-04T01:23:09.096Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -678,6 +678,30 @@
       }
     },
     {
+      "id": "d-AF473-2026-12-04",
+      "kind": "departure",
+      "number": "AF473",
+      "codeshares": [],
+      "airline": "Air France",
+      "city": "Paris CDG",
+      "stops": [
+        "Paris CDG"
+      ],
+      "scheduled": "2026-12-04T10:35:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "CDG",
+        "name": "Paris CDG",
+        "lat": 49.009,
+        "lon": 2.5541
+      }
+    },
+    {
       "id": "d-MK218-2026-12-04",
       "kind": "departure",
       "number": "MK218",
@@ -699,30 +723,6 @@
         "name": "St Denis, Réunion",
         "lat": -20.8901,
         "lon": 55.5189
-      }
-    },
-    {
-      "id": "d-AF473-2026-12-04",
-      "kind": "departure",
-      "number": "AF473",
-      "codeshares": [],
-      "airline": "Air France",
-      "city": "Paris CDG",
-      "stops": [
-        "Paris CDG"
-      ],
-      "scheduled": "2026-12-04T10:40:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "CDG",
-        "name": "Paris CDG",
-        "lat": 49.009,
-        "lon": 2.5541
       }
     },
     {
@@ -1325,7 +1325,7 @@
       "stops": [
         "Johannesburg"
       ],
-      "scheduled": "2026-12-04T16:35:00+04:00",
+      "scheduled": "2026-12-04T16:45:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
