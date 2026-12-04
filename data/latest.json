@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-03T23:53:18.972Z",
+  "fetched": "2026-12-04T00:03:11.591Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -2015,6 +2015,30 @@
         "name": "Johannesburg",
         "lat": -26.1401,
         "lon": 28.2468
+      }
+    },
+    {
+      "id": "d-SS1959-2026-12-04",
+      "kind": "departure",
+      "number": "SS1959",
+      "codeshares": [],
+      "airline": "Corsair International",
+      "city": "Paris Orly",
+      "stops": [
+        "Paris Orly"
+      ],
+      "scheduled": "2026-12-04T23:55:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "ORY",
+        "name": "Paris Orly",
+        "lat": 48.7295,
+        "lon": 2.359
       }
     }
   ]
