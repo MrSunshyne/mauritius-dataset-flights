@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-04T02:33:10.382Z",
+  "fetched": "2026-12-04T02:43:11.091Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -167,10 +167,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-04T07:15:00+04:00",
-      "estimated": "2026-12-04T06:43:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-04T06:41:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "03-04",
       "gate": null,
       "airport": {
@@ -193,10 +193,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-04T07:20:00+04:00",
-      "estimated": "2026-12-04T06:05:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-04T06:37:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "05-06",
       "gate": null,
       "airport": {
