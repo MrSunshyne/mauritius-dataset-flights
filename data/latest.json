@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-04T10:13:17.805Z",
+  "fetched": "2026-12-04T10:23:10.123Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1060,10 +1060,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-04T15:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-04T15:57:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1386,10 +1386,10 @@
         "Nairobi"
       ],
       "scheduled": "2026-12-04T17:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-04T18:45:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -1565,10 +1565,10 @@
         "Nairobi"
       ],
       "scheduled": "2026-12-04T18:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-04T19:45:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": null,
       "gate": "19",
       "airport": {
