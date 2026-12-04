@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-04T05:13:17.247Z",
+  "fetched": "2026-12-04T05:23:12.982Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -417,10 +417,10 @@
         "Vienna"
       ],
       "scheduled": "2026-12-04T08:40:00+04:00",
-      "estimated": "2026-12-04T09:18:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-04T09:19:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -441,10 +441,10 @@
         "Geneva"
       ],
       "scheduled": "2026-12-04T08:50:00+04:00",
-      "estimated": "2026-12-04T09:00:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-04T09:18:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -467,10 +467,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-04T08:50:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-04T09:21:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "22",
       "airport": {
@@ -491,10 +491,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-04T09:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-04T09:14:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -615,7 +615,7 @@
         "Vienna"
       ],
       "scheduled": "2026-12-04T10:20:00+04:00",
-      "estimated": "2026-12-04T10:50:00+04:00",
+      "estimated": "2026-12-04T11:00:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Check-in",
