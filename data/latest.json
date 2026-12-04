@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-04T10:23:10.123Z",
+  "fetched": "2026-12-04T10:33:17.595Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -909,10 +909,10 @@
         "Toulouse"
       ],
       "scheduled": "2026-12-04T14:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-04T14:40:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -933,10 +933,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-04T14:30:00+04:00",
-      "estimated": "2026-12-04T14:24:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-04T14:23:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -959,10 +959,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-04T14:40:00+04:00",
-      "estimated": "2026-12-04T14:31:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-04T14:30:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -983,10 +983,10 @@
         "Addis Ababa"
       ],
       "scheduled": "2026-12-04T15:20:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-04T15:09:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "01",
       "gate": null,
       "airport": {
