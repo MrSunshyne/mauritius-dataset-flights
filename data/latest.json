@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-04T12:23:10.288Z",
+  "fetched": "2026-12-04T12:33:10.734Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1140,7 +1140,7 @@
       "actual": "2026-12-04T16:11:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
-      "belt": "03",
+      "belt": "05",
       "gate": null,
       "airport": {
         "iata": "KUL",
@@ -1160,10 +1160,10 @@
         "Addis Ababa"
       ],
       "scheduled": "2026-12-04T16:20:00+04:00",
-      "estimated": "2026-12-04T16:16:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-04T16:29:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "24",
       "airport": {
