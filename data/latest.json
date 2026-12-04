@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-04T22:23:11.579Z",
+  "fetched": "2026-12-04T22:33:08.598Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -818,6 +818,30 @@
       }
     },
     {
+      "id": "a-AF418-2026-12-05",
+      "kind": "arrival",
+      "number": "AF418",
+      "codeshares": [],
+      "airline": "Air France",
+      "city": "Paris CDG",
+      "stops": [
+        "Paris CDG"
+      ],
+      "scheduled": "2026-12-05T13:45:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": "04",
+      "gate": null,
+      "airport": {
+        "iata": "CDG",
+        "name": "Paris CDG",
+        "lat": 49.009,
+        "lon": 2.5541
+      }
+    },
+    {
       "id": "d-MK288-2026-12-05",
       "kind": "departure",
       "number": "MK288",
@@ -1532,7 +1556,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "28",
       "airport": {
         "iata": "CDG",
         "name": "Paris CDG",
