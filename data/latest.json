@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-04T11:03:09.273Z",
+  "fetched": "2026-12-04T11:13:09.717Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -983,10 +983,10 @@
         "Addis Ababa"
       ],
       "scheduled": "2026-12-04T15:20:00+04:00",
-      "estimated": "2026-12-04T15:09:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-04T15:06:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -1010,9 +1010,9 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-04T15:25:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-04T16:00:00+04:00",
       "actual": null,
-      "status": "scheduled",
+      "status": "estimated",
       "statusText": "Check-in",
       "belt": null,
       "gate": "25",
@@ -1037,9 +1037,9 @@
       ],
       "scheduled": "2026-12-04T15:35:00+04:00",
       "estimated": null,
-      "actual": "2026-12-04T14:58:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-04T15:03:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "05-06",
       "gate": null,
       "airport": {
