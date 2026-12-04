@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-04T04:33:11.814Z",
+  "fetched": "2026-12-04T04:43:09.555Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -168,7 +168,7 @@
       ],
       "scheduled": "2026-12-04T07:15:00+04:00",
       "estimated": null,
-      "actual": "2026-12-04T07:13:00+04:00",
+      "actual": "2026-12-04T07:17:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
       "belt": "03-04",
@@ -319,8 +319,8 @@
       "scheduled": "2026-12-04T08:15:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -394,9 +394,9 @@
       ],
       "scheduled": "2026-12-04T08:35:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "gate-closed",
-      "statusText": "Closed",
+      "actual": "2026-12-04T08:35:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -443,8 +443,8 @@
       "scheduled": "2026-12-04T08:50:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -569,8 +569,8 @@
       "scheduled": "2026-12-04T09:30:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "17",
       "airport": {
@@ -959,10 +959,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-04T14:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-04T14:31:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -1036,10 +1036,10 @@
         "Jeddah"
       ],
       "scheduled": "2026-12-04T15:35:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-04T15:30:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "05",
       "gate": null,
       "airport": {
