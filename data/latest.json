@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-04T21:33:08.563Z",
+  "fetched": "2026-12-04T21:43:09.951Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -44,7 +44,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "FRA",
@@ -584,10 +584,10 @@
         "Rome"
       ],
       "scheduled": "2026-12-05T11:25:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-05T12:07:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "02",
       "gate": null,
       "airport": {
