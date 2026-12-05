@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-05T12:13:08.782Z",
+  "fetched": "2026-12-05T12:23:08.757Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1032,10 +1032,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-05T16:15:00+04:00",
-      "estimated": "2026-12-05T16:10:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-05T16:19:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "28",
       "airport": {
