@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-05T11:13:09.149Z",
+  "fetched": "2026-12-05T11:23:09.634Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -782,7 +782,7 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-05T12:55:00+04:00",
-      "estimated": "2026-12-05T15:15:00+04:00",
+      "estimated": "2026-12-05T15:35:00+04:00",
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
@@ -1034,8 +1034,8 @@
       "scheduled": "2026-12-05T16:15:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -1156,7 +1156,7 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-05T16:35:00+04:00",
-      "estimated": "2026-12-05T18:15:00+04:00",
+      "estimated": "2026-12-05T17:55:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Check-in",
@@ -1408,7 +1408,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "16",
       "airport": {
