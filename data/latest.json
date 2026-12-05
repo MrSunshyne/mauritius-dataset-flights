@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-05T01:03:19.095Z",
+  "fetched": "2026-12-05T01:13:09.750Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -227,30 +227,6 @@
       }
     },
     {
-      "id": "d-TK1177-2026-12-05",
-      "kind": "departure",
-      "number": "TK1177",
-      "codeshares": [],
-      "airline": "Turkish Airlines",
-      "city": "Istanbul",
-      "stops": [
-        "Istanbul"
-      ],
-      "scheduled": "2026-12-05T08:00:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "IST",
-        "name": "Istanbul",
-        "lat": 41.2749,
-        "lon": 28.7321
-      }
-    },
-    {
       "id": "a-MK053-2026-12-05",
       "kind": "arrival",
       "number": "MK053",
@@ -272,6 +248,30 @@
         "name": "London Gatwick",
         "lat": 51.1487,
         "lon": -0.1857
+      }
+    },
+    {
+      "id": "d-TK1177-2026-12-05",
+      "kind": "departure",
+      "number": "TK1177",
+      "codeshares": [],
+      "airline": "Turkish Airlines",
+      "city": "Istanbul",
+      "stops": [
+        "Istanbul"
+      ],
+      "scheduled": "2026-12-05T08:10:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "IST",
+        "name": "Istanbul",
+        "lat": 41.2749,
+        "lon": 28.7321
       }
     },
     {
@@ -1179,7 +1179,7 @@
       "stops": [
         "Johannesburg"
       ],
-      "scheduled": "2026-12-05T16:35:00+04:00",
+      "scheduled": "2026-12-05T16:45:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
