@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-05T20:33:08.946Z",
+  "fetched": "2026-12-05T20:43:10.349Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -609,10 +609,10 @@
         "London Gatwick"
       ],
       "scheduled": "2026-12-06T11:35:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-06T12:29:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -837,7 +837,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "26",
       "airport": {
         "iata": "TNR",
         "name": "Antananarivo",
@@ -1638,7 +1638,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "05",
       "gate": null,
       "airport": {
         "iata": "TNR",
