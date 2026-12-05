@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-05T20:53:09.284Z",
+  "fetched": "2026-12-05T21:03:08.517Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -43,9 +43,9 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
-      "gate": null,
+      "gate": "24",
       "airport": {
         "iata": "NBO",
         "name": "Nairobi",
@@ -518,7 +518,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "15",
       "airport": {
         "iata": "VIE",
         "name": "Vienna",
@@ -1086,7 +1086,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "19",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
@@ -1513,7 +1513,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "19",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
