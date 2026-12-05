@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-05T16:13:10.456Z",
+  "fetched": "2026-12-05T16:23:17.321Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1481,7 +1481,7 @@
         "Antananarivo"
       ],
       "scheduled": "2026-12-05T19:50:00+04:00",
-      "estimated": "2026-12-05T21:20:00+04:00",
+      "estimated": "2026-12-05T21:34:00+04:00",
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
