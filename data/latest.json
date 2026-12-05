@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-05T05:13:09.765Z",
+  "fetched": "2026-12-05T05:23:07.913Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -285,10 +285,10 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-05T08:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-05T09:16:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "22",
       "airport": {
