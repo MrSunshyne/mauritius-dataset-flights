@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-05T17:33:19.931Z",
+  "fetched": "2026-12-05T17:43:08.862Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1481,10 +1481,10 @@
         "Antananarivo"
       ],
       "scheduled": "2026-12-05T19:50:00+04:00",
-      "estimated": "2026-12-05T21:34:00+04:00",
-      "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "estimated": null,
+      "actual": "2026-12-05T21:37:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1605,10 +1605,10 @@
         "Paris Orly"
       ],
       "scheduled": "2026-12-05T21:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-05T21:33:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -1758,8 +1758,8 @@
       "scheduled": "2026-12-05T22:20:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "15",
       "airport": {
@@ -1784,8 +1784,8 @@
       "scheduled": "2026-12-05T22:30:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "22-23",
       "airport": {
