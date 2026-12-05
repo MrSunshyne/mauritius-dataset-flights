@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-05T15:23:08.822Z",
+  "fetched": "2026-12-05T15:33:10.236Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1511,7 +1511,7 @@
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -1534,7 +1534,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1585,7 +1585,7 @@
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -1635,7 +1635,7 @@
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -1837,7 +1837,7 @@
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
