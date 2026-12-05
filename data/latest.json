@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-05T04:13:08.542Z",
+  "fetched": "2026-12-05T04:23:08.419Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -238,9 +238,9 @@
       ],
       "scheduled": "2026-12-05T08:10:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-05T08:18:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -261,10 +261,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-05T08:10:00+04:00",
-      "estimated": "2026-12-05T08:02:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-05T08:21:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -310,9 +310,9 @@
       ],
       "scheduled": "2026-12-05T08:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-05T08:03:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-05T08:12:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -336,9 +336,9 @@
       ],
       "scheduled": "2026-12-05T08:30:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-05T08:13:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -385,10 +385,10 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-05T08:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-05T08:20:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -438,7 +438,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -488,7 +488,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "24",
       "airport": {
