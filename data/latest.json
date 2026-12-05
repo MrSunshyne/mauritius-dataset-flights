@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-05T11:43:14.817Z",
+  "fetched": "2026-12-05T11:53:17.189Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -733,9 +733,9 @@
       ],
       "scheduled": "2026-12-05T12:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-05T15:34:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-05T15:38:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -936,8 +936,8 @@
       "scheduled": "2026-12-05T15:25:00+04:00",
       "estimated": "2026-12-05T16:00:00+04:00",
       "actual": null,
-      "status": "estimated",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -1663,7 +1663,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "26",
+      "gate": "19",
       "airport": {
         "iata": "CDG",
         "name": "Paris CDG",
@@ -1708,12 +1708,12 @@
         "London Gatwick"
       ],
       "scheduled": "2026-12-05T22:05:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-05T23:15:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": null,
-      "gate": "19",
+      "gate": "26",
       "airport": {
         "iata": "LGW",
         "name": "London Gatwick",
