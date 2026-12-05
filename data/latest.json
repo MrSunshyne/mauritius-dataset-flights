@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-05T12:23:08.757Z",
+  "fetched": "2026-12-05T12:33:14.367Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -934,10 +934,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-05T15:25:00+04:00",
-      "estimated": "2026-12-05T16:00:00+04:00",
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "estimated": null,
+      "actual": "2026-12-05T16:26:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -988,7 +988,7 @@
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
-      "belt": "03",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "JNB",
@@ -1083,9 +1083,9 @@
       ],
       "scheduled": "2026-12-05T16:20:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-05T16:31:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1108,10 +1108,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-05T16:25:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-05T16:31:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "22-23",
       "airport": {
@@ -1132,11 +1132,11 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-05T16:25:00+04:00",
-      "estimated": "2026-12-05T16:23:00+04:00",
-      "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
-      "belt": "01",
+      "estimated": null,
+      "actual": "2026-12-05T16:30:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
+      "belt": "02",
       "gate": null,
       "airport": {
         "iata": "CPT",
@@ -1208,8 +1208,8 @@
       "scheduled": "2026-12-05T16:55:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1507,7 +1507,7 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-05T20:30:00+04:00",
-      "estimated": "2026-12-05T20:25:00+04:00",
+      "estimated": "2026-12-05T22:05:00+04:00",
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
