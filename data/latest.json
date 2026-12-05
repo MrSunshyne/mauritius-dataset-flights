@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-05T19:23:08.371Z",
+  "fetched": "2026-12-05T19:33:16.200Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1708,7 +1708,7 @@
         "London Gatwick"
       ],
       "scheduled": "2026-12-05T22:05:00+04:00",
-      "estimated": "2026-12-05T23:15:00+04:00",
+      "estimated": "2026-12-05T23:23:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
