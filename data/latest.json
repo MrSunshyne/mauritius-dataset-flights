@@ -1,34 +1,10 @@
 {
-  "fetched": "2026-12-05T01:23:21.001Z",
+  "fetched": "2026-12-05T01:33:08.123Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
   ],
   "flights": [
-    {
-      "id": "a-TK1176-2026-12-05",
-      "kind": "arrival",
-      "number": "TK1176",
-      "codeshares": [],
-      "airline": "Turkish Airlines",
-      "city": "Istanbul",
-      "stops": [
-        "Istanbul"
-      ],
-      "scheduled": "2026-12-05T06:15:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "IST",
-        "name": "Istanbul",
-        "lat": 41.2749,
-        "lon": 28.7321
-      }
-    },
     {
       "id": "a-DE2314-2026-12-05",
       "kind": "arrival",
@@ -51,6 +27,30 @@
         "name": "Frankfurt",
         "lat": 50.0267,
         "lon": 8.5584
+      }
+    },
+    {
+      "id": "a-TK1176-2026-12-05",
+      "kind": "arrival",
+      "number": "TK1176",
+      "codeshares": [],
+      "airline": "Turkish Airlines",
+      "city": "Istanbul",
+      "stops": [
+        "Istanbul"
+      ],
+      "scheduled": "2026-12-05T06:25:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "IST",
+        "name": "Istanbul",
+        "lat": 41.2749,
+        "lon": 28.7321
       }
     },
     {
@@ -83,9 +83,9 @@
       "number": "4Y152",
       "codeshares": [],
       "airline": "Eurowings Discover",
-      "city": "Seychelles",
+      "city": "Frankfurt",
       "stops": [
-        "Seychelles"
+        "Frankfurt"
       ],
       "scheduled": "2026-12-05T06:45:00+04:00",
       "estimated": null,
@@ -95,10 +95,10 @@
       "belt": null,
       "gate": null,
       "airport": {
-        "iata": "SEZ",
-        "name": "Mahé, Seychelles",
-        "lat": -4.6743,
-        "lon": 55.5218
+        "iata": "FRA",
+        "name": "Frankfurt",
+        "lat": 50.0267,
+        "lon": 8.5584
       }
     },
     {
@@ -608,10 +608,10 @@
         "Rome"
       ],
       "scheduled": "2026-12-05T11:25:00+04:00",
-      "estimated": "2026-12-05T12:07:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "02",
       "gate": null,
       "airport": {
@@ -680,10 +680,10 @@
         "Paris Orly"
       ],
       "scheduled": "2026-12-05T11:55:00+04:00",
-      "estimated": "2026-12-05T11:59:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "03-04",
       "gate": null,
       "airport": {
@@ -754,10 +754,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-05T12:35:00+04:00",
-      "estimated": "2026-12-05T12:14:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "01-02",
       "gate": null,
       "airport": {
