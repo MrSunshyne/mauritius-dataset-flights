@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-05T16:43:10.916Z",
+  "fetched": "2026-12-05T16:53:09.876Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1280,7 +1280,7 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-05T17:10:00+04:00",
-      "estimated": "2026-12-05T21:00:00+04:00",
+      "estimated": "2026-12-05T22:24:00+04:00",
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
@@ -1531,10 +1531,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-05T20:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-05T20:48:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1555,10 +1555,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-05T20:45:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-05T20:49:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "28",
       "airport": {
