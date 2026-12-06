@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-06T01:03:10.077Z",
+  "fetched": "2026-12-06T01:13:08.768Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1232,7 +1232,7 @@
       "stops": [
         "Johannesburg"
       ],
-      "scheduled": "2026-12-06T16:35:00+04:00",
+      "scheduled": "2026-12-06T16:45:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
