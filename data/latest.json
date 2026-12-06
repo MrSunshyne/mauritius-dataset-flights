@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-06T15:33:10.961Z",
+  "fetched": "2026-12-06T15:43:13.951Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1617,10 +1617,10 @@
         "Seychelles"
       ],
       "scheduled": "2026-12-06T19:25:00+04:00",
-      "estimated": "2026-12-06T19:24:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-06T19:39:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "16",
       "airport": {
