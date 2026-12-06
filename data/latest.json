@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-06T10:23:10.532Z",
+  "fetched": "2026-12-06T10:33:18.443Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -839,10 +839,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-06T14:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-06T15:58:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -864,9 +864,9 @@
       ],
       "scheduled": "2026-12-06T14:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T14:21:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-06T14:28:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -890,9 +890,9 @@
       ],
       "scheduled": "2026-12-06T14:40:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T14:12:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-06T14:20:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -1318,7 +1318,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "04",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "PER",
