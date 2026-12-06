@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-06T07:13:17.406Z",
+  "fetched": "2026-12-06T07:23:08.180Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -664,10 +664,10 @@
         "Paris Orly"
       ],
       "scheduled": "2026-12-06T11:55:00+04:00",
-      "estimated": "2026-12-06T11:18:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-06T11:19:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "03-04",
       "gate": null,
       "airport": {
@@ -1266,10 +1266,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-06T17:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-06T17:04:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "02-03",
       "gate": null,
       "airport": {
