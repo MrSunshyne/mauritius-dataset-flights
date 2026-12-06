@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-06T20:13:12.036Z",
+  "fetched": "2026-12-06T20:23:18.185Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1518,11 +1518,11 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-07T19:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-07T22:55:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
+      "status": "delayed",
+      "statusText": "Delayed",
+      "belt": "03",
       "gate": null,
       "airport": {
         "iata": "JNB",
