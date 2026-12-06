@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-06T21:33:08.853Z",
+  "fetched": "2026-12-06T21:43:08.591Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -67,10 +67,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-07T06:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-07T06:30:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -91,7 +91,7 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-07T06:55:00+04:00",
-      "estimated": "2026-12-07T07:16:00+04:00",
+      "estimated": "2026-12-07T07:27:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
