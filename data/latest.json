@@ -1,136 +1,36 @@
 {
-  "fetched": "2026-12-06T19:53:08.890Z",
+  "fetched": "2026-12-06T20:03:09.330Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
   ],
   "flights": [
     {
-      "id": "a-KQ274-2026-12-06",
+      "id": "a-DE2314-2026-12-07",
       "kind": "arrival",
-      "number": "KQ274",
-      "codeshares": [
-        "MK963"
-      ],
-      "airline": "Kenya Airways",
-      "city": "Nairobi",
+      "number": "DE2314",
+      "codeshares": [],
+      "airline": "Condor",
+      "city": "Frankfurt",
       "stops": [
-        "Nairobi"
+        "Frankfurt"
       ],
-      "scheduled": "2026-12-06T02:55:00+04:00",
+      "scheduled": "2026-12-07T06:25:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T02:40:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "05",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
-        "iata": "NBO",
-        "name": "Nairobi",
-        "lat": -1.3189,
-        "lon": 36.9282
+        "iata": "FRA",
+        "name": "Frankfurt",
+        "lat": 50.0267,
+        "lon": 8.5584
       }
     },
     {
-      "id": "d-KQ275-2026-12-06",
-      "kind": "departure",
-      "number": "KQ275",
-      "codeshares": [
-        "MK962"
-      ],
-      "airline": "Kenya Airways",
-      "city": "Nairobi",
-      "stops": [
-        "Nairobi"
-      ],
-      "scheduled": "2026-12-06T03:55:00+04:00",
-      "estimated": null,
-      "actual": "2026-12-06T03:49:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
-      "belt": null,
-      "gate": "24",
-      "airport": {
-        "iata": "NBO",
-        "name": "Nairobi",
-        "lat": -1.3189,
-        "lon": 36.9282
-      }
-    },
-    {
-      "id": "d-MK114-2026-12-06",
-      "kind": "departure",
-      "number": "MK114",
-      "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "Rodrigues",
-      "stops": [
-        "Rodrigues"
-      ],
-      "scheduled": "2026-12-06T05:55:00+04:00",
-      "estimated": null,
-      "actual": "2026-12-06T06:01:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
-      "belt": null,
-      "gate": "20",
-      "airport": {
-        "iata": "RRG",
-        "name": "Rodrigues",
-        "lat": -19.7577,
-        "lon": 63.361
-      }
-    },
-    {
-      "id": "a-AI2241-2026-12-06",
-      "kind": "arrival",
-      "number": "AI2241",
-      "codeshares": [],
-      "airline": "Air India",
-      "city": "Mumbai",
-      "stops": [
-        "Mumbai"
-      ],
-      "scheduled": "2026-12-06T06:55:00+04:00",
-      "estimated": null,
-      "actual": "2026-12-06T07:19:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "04",
-      "gate": null,
-      "airport": {
-        "iata": "BOM",
-        "name": "Mumbai",
-        "lat": 19.0887,
-        "lon": 72.8679
-      }
-    },
-    {
-      "id": "d-MK116-2026-12-06",
-      "kind": "departure",
-      "number": "MK116",
-      "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "Rodrigues",
-      "stops": [
-        "Rodrigues"
-      ],
-      "scheduled": "2026-12-06T07:00:00+04:00",
-      "estimated": null,
-      "actual": "2026-12-06T07:06:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
-      "belt": null,
-      "gate": "20",
-      "airport": {
-        "iata": "RRG",
-        "name": "Rodrigues",
-        "lat": -19.7577,
-        "lon": 63.361
-      }
-    },
-    {
-      "id": "a-MK015-2026-12-06",
+      "id": "a-MK015-2026-12-07",
       "kind": "arrival",
       "number": "MK015",
       "codeshares": [
@@ -142,12 +42,12 @@
       "stops": [
         "Paris CDG"
       ],
-      "scheduled": "2026-12-06T07:15:00+04:00",
+      "scheduled": "2026-12-07T06:35:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "cancelled",
-      "statusText": "Cancelled",
-      "belt": "02",
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "CDG",
@@ -157,22 +57,46 @@
       }
     },
     {
-      "id": "d-MK118-2026-12-06",
+      "id": "a-AI2241-2026-12-07",
+      "kind": "arrival",
+      "number": "AI2241",
+      "codeshares": [],
+      "airline": "Air India",
+      "city": "Mumbai",
+      "stops": [
+        "Mumbai"
+      ],
+      "scheduled": "2026-12-07T06:55:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "BOM",
+        "name": "Mumbai",
+        "lat": 19.0887,
+        "lon": 72.8679
+      }
+    },
+    {
+      "id": "d-MK116-2026-12-07",
       "kind": "departure",
-      "number": "MK118",
+      "number": "MK116",
       "codeshares": [],
       "airline": "Air Mauritius",
       "city": "Rodrigues",
       "stops": [
         "Rodrigues"
       ],
-      "scheduled": "2026-12-06T07:45:00+04:00",
+      "scheduled": "2026-12-07T07:00:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T07:47:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "20",
+      "gate": null,
       "airport": {
         "iata": "RRG",
         "name": "Rodrigues",
@@ -181,7 +105,55 @@
       }
     },
     {
-      "id": "a-MK249-2026-12-06",
+      "id": "a-MK053-2026-12-07",
+      "kind": "arrival",
+      "number": "MK053",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "London Gatwick",
+      "stops": [
+        "London Gatwick"
+      ],
+      "scheduled": "2026-12-07T07:40:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "LGW",
+        "name": "London Gatwick",
+        "lat": 51.1487,
+        "lon": -0.1857
+      }
+    },
+    {
+      "id": "d-MK118-2026-12-07",
+      "kind": "departure",
+      "number": "MK118",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "Rodrigues",
+      "stops": [
+        "Rodrigues"
+      ],
+      "scheduled": "2026-12-07T07:45:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "RRG",
+        "name": "Rodrigues",
+        "lat": -19.7577,
+        "lon": 63.361
+      }
+    },
+    {
+      "id": "a-MK249-2026-12-07",
       "kind": "arrival",
       "number": "MK249",
       "codeshares": [
@@ -192,12 +164,12 @@
       "stops": [
         "St Denis Reunion"
       ],
-      "scheduled": "2026-12-06T07:50:00+04:00",
+      "scheduled": "2026-12-07T07:50:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T07:48:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "01",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "RUN",
@@ -207,31 +179,7 @@
       }
     },
     {
-      "id": "a-MK053-2026-12-06",
-      "kind": "arrival",
-      "number": "MK053",
-      "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "London Gatwick",
-      "stops": [
-        "London Gatwick"
-      ],
-      "scheduled": "2026-12-06T08:10:00+04:00",
-      "estimated": null,
-      "actual": "2026-12-06T08:18:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "02-03",
-      "gate": null,
-      "airport": {
-        "iata": "LGW",
-        "name": "London Gatwick",
-        "lat": 51.1487,
-        "lon": -0.1857
-      }
-    },
-    {
-      "id": "a-AF470-2026-12-06",
+      "id": "a-AF470-2026-12-07",
       "kind": "arrival",
       "number": "AF470",
       "codeshares": [
@@ -242,12 +190,12 @@
       "stops": [
         "Paris CDG"
       ],
-      "scheduled": "2026-12-06T08:20:00+04:00",
+      "scheduled": "2026-12-07T08:20:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T08:12:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "04-05",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "CDG",
@@ -257,7 +205,7 @@
       }
     },
     {
-      "id": "a-6E1861-2026-12-06",
+      "id": "a-6E1861-2026-12-07",
       "kind": "arrival",
       "number": "6E1861",
       "codeshares": [],
@@ -266,12 +214,12 @@
       "stops": [
         "Bangalore"
       ],
-      "scheduled": "2026-12-06T08:30:00+04:00",
+      "scheduled": "2026-12-07T08:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T08:27:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "06",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "BLR",
@@ -281,24 +229,22 @@
       }
     },
     {
-      "id": "d-MK120-2026-12-06",
+      "id": "d-MK120-2026-12-07",
       "kind": "departure",
       "number": "MK120",
-      "codeshares": [
-        "AF7044"
-      ],
+      "codeshares": [],
       "airline": "Air Mauritius",
       "city": "Rodrigues",
       "stops": [
         "Rodrigues"
       ],
-      "scheduled": "2026-12-06T08:35:00+04:00",
+      "scheduled": "2026-12-07T08:35:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T08:37:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "20",
+      "gate": null,
       "airport": {
         "iata": "RRG",
         "name": "Rodrigues",
@@ -307,7 +253,31 @@
       }
     },
     {
-      "id": "a-OS061-2026-12-06",
+      "id": "d-DE2315-2026-12-07",
+      "kind": "departure",
+      "number": "DE2315",
+      "codeshares": [],
+      "airline": "Condor",
+      "city": "Frankfurt",
+      "stops": [
+        "Frankfurt"
+      ],
+      "scheduled": "2026-12-07T08:40:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "FRA",
+        "name": "Frankfurt",
+        "lat": 50.0267,
+        "lon": 8.5584
+      }
+    },
+    {
+      "id": "a-OS061-2026-12-07",
       "kind": "arrival",
       "number": "OS061",
       "codeshares": [],
@@ -316,12 +286,12 @@
       "stops": [
         "Vienna"
       ],
-      "scheduled": "2026-12-06T08:40:00+04:00",
+      "scheduled": "2026-12-07T08:40:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T08:40:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "01",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "VIE",
@@ -331,7 +301,7 @@
       }
     },
     {
-      "id": "d-MK851-2026-12-06",
+      "id": "d-MK851-2026-12-07",
       "kind": "departure",
       "number": "MK851",
       "codeshares": [
@@ -342,13 +312,13 @@
       "stops": [
         "Johannesburg"
       ],
-      "scheduled": "2026-12-06T08:50:00+04:00",
+      "scheduled": "2026-12-07T08:50:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T10:20:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "26",
+      "gate": null,
       "airport": {
         "iata": "JNB",
         "name": "Johannesburg",
@@ -357,7 +327,7 @@
       }
     },
     {
-      "id": "d-AI2242-2026-12-06",
+      "id": "d-AI2242-2026-12-07",
       "kind": "departure",
       "number": "AI2242",
       "codeshares": [],
@@ -366,13 +336,13 @@
       "stops": [
         "Mumbai"
       ],
-      "scheduled": "2026-12-06T09:00:00+04:00",
+      "scheduled": "2026-12-07T09:00:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T09:14:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "17",
+      "gate": null,
       "airport": {
         "iata": "BOM",
         "name": "Mumbai",
@@ -381,7 +351,7 @@
       }
     },
     {
-      "id": "a-EK701-2026-12-06",
+      "id": "a-EK701-2026-12-07",
       "kind": "arrival",
       "number": "EK701",
       "codeshares": [
@@ -392,12 +362,12 @@
       "stops": [
         "Dubai"
       ],
-      "scheduled": "2026-12-06T09:10:00+04:00",
+      "scheduled": "2026-12-07T09:10:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T09:09:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "02-03",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "DXB",
@@ -407,7 +377,7 @@
       }
     },
     {
-      "id": "d-6E1862-2026-12-06",
+      "id": "d-6E1862-2026-12-07",
       "kind": "departure",
       "number": "6E1862",
       "codeshares": [],
@@ -416,13 +386,13 @@
       "stops": [
         "Bangalore"
       ],
-      "scheduled": "2026-12-06T09:30:00+04:00",
+      "scheduled": "2026-12-07T09:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T09:38:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "24",
+      "gate": null,
       "airport": {
         "iata": "BLR",
         "name": "Bangalore",
@@ -431,33 +401,7 @@
       }
     },
     {
-      "id": "a-MK115-2026-12-06",
-      "kind": "arrival",
-      "number": "MK115",
-      "codeshares": [
-        "AF7961"
-      ],
-      "airline": "Air Mauritius",
-      "city": "Rodrigues",
-      "stops": [
-        "Rodrigues"
-      ],
-      "scheduled": "2026-12-06T09:50:00+04:00",
-      "estimated": null,
-      "actual": "2026-12-06T09:40:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "06",
-      "gate": null,
-      "airport": {
-        "iata": "RRG",
-        "name": "Rodrigues",
-        "lat": -19.7577,
-        "lon": 63.361
-      }
-    },
-    {
-      "id": "d-MK218-2026-12-06",
+      "id": "d-MK218-2026-12-07",
       "kind": "departure",
       "number": "MK218",
       "codeshares": [
@@ -469,13 +413,13 @@
       "stops": [
         "St Denis Reunion"
       ],
-      "scheduled": "2026-12-06T10:00:00+04:00",
+      "scheduled": "2026-12-07T10:00:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "cancelled",
-      "statusText": "Cancelled",
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "26",
+      "gate": null,
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
@@ -484,7 +428,7 @@
       }
     },
     {
-      "id": "d-OS062-2026-12-06",
+      "id": "d-OS062-2026-12-07",
       "kind": "departure",
       "number": "OS062",
       "codeshares": [],
@@ -493,13 +437,13 @@
       "stops": [
         "Vienna"
       ],
-      "scheduled": "2026-12-06T10:20:00+04:00",
+      "scheduled": "2026-12-07T10:20:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T10:27:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "15",
+      "gate": null,
       "airport": {
         "iata": "VIE",
         "name": "Vienna",
@@ -508,48 +452,22 @@
       }
     },
     {
-      "id": "d-MK122-2026-12-06",
-      "kind": "departure",
-      "number": "MK122",
-      "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "Rodrigues",
-      "stops": [
-        "Rodrigues"
-      ],
-      "scheduled": "2026-12-06T10:35:00+04:00",
-      "estimated": null,
-      "actual": "2026-12-06T12:11:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
-      "belt": null,
-      "gate": "20",
-      "airport": {
-        "iata": "RRG",
-        "name": "Rodrigues",
-        "lat": -19.7577,
-        "lon": 63.361
-      }
-    },
-    {
-      "id": "d-AF473-2026-12-06",
+      "id": "d-AF473-2026-12-07",
       "kind": "departure",
       "number": "AF473",
-      "codeshares": [
-        "MK932"
-      ],
+      "codeshares": [],
       "airline": "Air France",
       "city": "Paris CDG",
       "stops": [
         "Paris CDG"
       ],
-      "scheduled": "2026-12-06T10:40:00+04:00",
+      "scheduled": "2026-12-07T10:40:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T11:00:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "28",
+      "gate": null,
       "airport": {
         "iata": "CDG",
         "name": "Paris CDG",
@@ -558,7 +476,7 @@
       }
     },
     {
-      "id": "a-MK117-2026-12-06",
+      "id": "a-MK117-2026-12-07",
       "kind": "arrival",
       "number": "MK117",
       "codeshares": [],
@@ -567,12 +485,12 @@
       "stops": [
         "Rodrigues"
       ],
-      "scheduled": "2026-12-06T10:55:00+04:00",
+      "scheduled": "2026-12-07T10:55:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T10:52:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "06",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -582,31 +500,31 @@
       }
     },
     {
-      "id": "a-BA2065-2026-12-06",
+      "id": "a-AZ772-2026-12-07",
       "kind": "arrival",
-      "number": "BA2065",
+      "number": "AZ772",
       "codeshares": [],
-      "airline": "British Airways",
-      "city": "London Gatwick",
+      "airline": "ITA Airways",
+      "city": "Rome",
       "stops": [
-        "London Gatwick"
+        "Rome"
       ],
-      "scheduled": "2026-12-06T11:35:00+04:00",
+      "scheduled": "2026-12-07T11:25:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T12:39:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "05",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
-        "iata": "LGW",
-        "name": "London Gatwick",
-        "lat": 51.1487,
-        "lon": -0.1857
+        "iata": "FCO",
+        "name": "Rome",
+        "lat": 41.8045,
+        "lon": 12.252
       }
     },
     {
-      "id": "a-MK119-2026-12-06",
+      "id": "a-MK119-2026-12-07",
       "kind": "arrival",
       "number": "MK119",
       "codeshares": [],
@@ -615,12 +533,12 @@
       "stops": [
         "Rodrigues"
       ],
-      "scheduled": "2026-12-06T11:40:00+04:00",
+      "scheduled": "2026-12-07T11:40:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T11:31:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "06",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -630,7 +548,7 @@
       }
     },
     {
-      "id": "d-MK124-2026-12-06",
+      "id": "d-MK124-2026-12-07",
       "kind": "departure",
       "number": "MK124",
       "codeshares": [],
@@ -639,13 +557,13 @@
       "stops": [
         "Rodrigues"
       ],
-      "scheduled": "2026-12-06T11:45:00+04:00",
+      "scheduled": "2026-12-07T11:45:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T13:14:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "20",
+      "gate": null,
       "airport": {
         "iata": "RRG",
         "name": "Rodrigues",
@@ -654,7 +572,7 @@
       }
     },
     {
-      "id": "a-SS958-2026-12-06",
+      "id": "a-SS958-2026-12-07",
       "kind": "arrival",
       "number": "SS958",
       "codeshares": [],
@@ -663,12 +581,12 @@
       "stops": [
         "Paris Orly"
       ],
-      "scheduled": "2026-12-06T11:55:00+04:00",
+      "scheduled": "2026-12-07T11:55:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T11:27:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "03-04",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "ORY",
@@ -678,7 +596,7 @@
       }
     },
     {
-      "id": "d-MK130-2026-12-06",
+      "id": "d-MK130-2026-12-07",
       "kind": "departure",
       "number": "MK130",
       "codeshares": [
@@ -689,36 +607,12 @@
       "stops": [
         "Rodrigues"
       ],
-      "scheduled": "2026-12-06T12:25:00+04:00",
+      "scheduled": "2026-12-07T12:25:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T13:32:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "20",
-      "airport": {
-        "iata": "RRG",
-        "name": "Rodrigues",
-        "lat": -19.7577,
-        "lon": 63.361
-      }
-    },
-    {
-      "id": "a-MK121-2026-12-06",
-      "kind": "arrival",
-      "number": "MK121",
-      "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "Rodrigues",
-      "stops": [
-        "Rodrigues"
-      ],
-      "scheduled": "2026-12-06T12:30:00+04:00",
-      "estimated": null,
-      "actual": "2026-12-06T12:25:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "06",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -728,7 +622,31 @@
       }
     },
     {
-      "id": "a-TK176-2026-12-06",
+      "id": "a-MK121-2026-12-07",
+      "kind": "arrival",
+      "number": "MK121",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "Rodrigues",
+      "stops": [
+        "Rodrigues"
+      ],
+      "scheduled": "2026-12-07T12:30:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "RRG",
+        "name": "Rodrigues",
+        "lat": -19.7577,
+        "lon": 63.361
+      }
+    },
+    {
+      "id": "a-TK176-2026-12-07",
       "kind": "arrival",
       "number": "TK176",
       "codeshares": [],
@@ -737,12 +655,12 @@
       "stops": [
         "Istanbul"
       ],
-      "scheduled": "2026-12-06T12:40:00+04:00",
+      "scheduled": "2026-12-07T12:40:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T12:48:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "01-02",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "IST",
@@ -752,7 +670,7 @@
       }
     },
     {
-      "id": "a-MK219-2026-12-06",
+      "id": "a-MK219-2026-12-07",
       "kind": "arrival",
       "number": "MK219",
       "codeshares": [
@@ -763,12 +681,12 @@
       "stops": [
         "St Denis Reunion"
       ],
-      "scheduled": "2026-12-06T12:55:00+04:00",
+      "scheduled": "2026-12-07T12:55:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "cancelled",
-      "statusText": "Cancelled",
-      "belt": "03",
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "RUN",
@@ -778,7 +696,7 @@
       }
     },
     {
-      "id": "d-MK134-2026-12-06",
+      "id": "d-MK134-2026-12-07",
       "kind": "departure",
       "number": "MK134",
       "codeshares": [],
@@ -787,13 +705,13 @@
       "stops": [
         "Rodrigues"
       ],
-      "scheduled": "2026-12-06T13:15:00+04:00",
+      "scheduled": "2026-12-07T13:15:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T13:55:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "20",
+      "gate": null,
       "airport": {
         "iata": "RRG",
         "name": "Rodrigues",
@@ -802,7 +720,59 @@
       }
     },
     {
-      "id": "d-MK288-2026-12-06",
+      "id": "a-MK749-2026-12-07",
+      "kind": "arrival",
+      "number": "MK749",
+      "codeshares": [
+        "AI6749"
+      ],
+      "airline": "Air Mauritius",
+      "city": "Mumbai",
+      "stops": [
+        "Mumbai"
+      ],
+      "scheduled": "2026-12-07T13:20:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "BOM",
+        "name": "Mumbai",
+        "lat": 19.0887,
+        "lon": 72.8679
+      }
+    },
+    {
+      "id": "a-AF418-2026-12-07",
+      "kind": "arrival",
+      "number": "AF418",
+      "codeshares": [
+        "MK935"
+      ],
+      "airline": "Air France",
+      "city": "Paris CDG",
+      "stops": [
+        "Paris CDG"
+      ],
+      "scheduled": "2026-12-07T13:45:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "CDG",
+        "name": "Paris CDG",
+        "lat": 49.009,
+        "lon": 2.5541
+      }
+    },
+    {
+      "id": "d-MK288-2026-12-07",
       "kind": "departure",
       "number": "MK288",
       "codeshares": [
@@ -814,13 +784,13 @@
       "stops": [
         "Antananarivo"
       ],
-      "scheduled": "2026-12-06T14:20:00+04:00",
+      "scheduled": "2026-12-07T14:20:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T18:52:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "19",
+      "gate": null,
       "airport": {
         "iata": "TNR",
         "name": "Antananarivo",
@@ -829,45 +799,21 @@
       }
     },
     {
-      "id": "a-MK123-2026-12-06",
+      "id": "a-UU104-2026-12-07",
       "kind": "arrival",
-      "number": "MK123",
-      "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "Rodrigues",
-      "stops": [
-        "Rodrigues"
-      ],
-      "scheduled": "2026-12-06T14:30:00+04:00",
-      "estimated": null,
-      "actual": "2026-12-06T16:00:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "06",
-      "gate": null,
-      "airport": {
-        "iata": "RRG",
-        "name": "Rodrigues",
-        "lat": -19.7577,
-        "lon": 63.361
-      }
-    },
-    {
-      "id": "a-UU106-2026-12-06",
-      "kind": "arrival",
-      "number": "UU106",
+      "number": "UU104",
       "codeshares": [],
       "airline": "Air Austral",
       "city": "St Denis Reunion",
       "stops": [
         "St Denis Reunion"
       ],
-      "scheduled": "2026-12-06T14:30:00+04:00",
+      "scheduled": "2026-12-07T14:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T14:28:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "05",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "RUN",
@@ -877,21 +823,23 @@
       }
     },
     {
-      "id": "a-WK078-2026-12-06",
+      "id": "a-4Y156-2026-12-07",
       "kind": "arrival",
-      "number": "WK078",
-      "codeshares": [],
-      "airline": "Edelweiss Air",
+      "number": "4Y156",
+      "codeshares": [
+        "LH4542"
+      ],
+      "airline": "Eurowings Discover",
       "city": "Seychelles",
       "stops": [
         "Seychelles"
       ],
-      "scheduled": "2026-12-06T14:30:00+04:00",
+      "scheduled": "2026-12-07T14:40:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T13:33:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "04",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "SEZ",
@@ -901,7 +849,7 @@
       }
     },
     {
-      "id": "a-EK709-2026-12-06",
+      "id": "a-EK709-2026-12-07",
       "kind": "arrival",
       "number": "EK709",
       "codeshares": [
@@ -912,12 +860,12 @@
       "stops": [
         "Dubai"
       ],
-      "scheduled": "2026-12-06T14:40:00+04:00",
+      "scheduled": "2026-12-07T14:40:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T14:20:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "02-03",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "DXB",
@@ -927,31 +875,31 @@
       }
     },
     {
-      "id": "a-ET887-2026-12-06",
+      "id": "a-FA850-2026-12-07",
       "kind": "arrival",
-      "number": "ET887",
+      "number": "FA850",
       "codeshares": [],
-      "airline": "Ethopian Airlines",
-      "city": "Addis Ababa",
+      "airline": "FlySafair",
+      "city": "Johannesburg",
       "stops": [
-        "Addis Ababa"
+        "Johannesburg"
       ],
-      "scheduled": "2026-12-06T15:20:00+04:00",
+      "scheduled": "2026-12-07T15:15:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T15:24:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "01",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
-        "iata": "ADD",
-        "name": "Addis Ababa",
-        "lat": 8.9779,
-        "lon": 38.7993
+        "iata": "JNB",
+        "name": "Johannesburg",
+        "lat": -26.1401,
+        "lon": 28.2468
       }
     },
     {
-      "id": "d-MK238-2026-12-06",
+      "id": "d-MK238-2026-12-07",
       "kind": "departure",
       "number": "MK238",
       "codeshares": [
@@ -963,13 +911,13 @@
       "stops": [
         "St Denis Reunion"
       ],
-      "scheduled": "2026-12-06T15:25:00+04:00",
+      "scheduled": "2026-12-07T15:25:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T16:54:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "25",
+      "gate": null,
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
@@ -978,7 +926,7 @@
       }
     },
     {
-      "id": "a-SV481-2026-12-06",
+      "id": "a-SV481-2026-12-07",
       "kind": "arrival",
       "number": "SV481",
       "codeshares": [
@@ -989,12 +937,12 @@
       "stops": [
         "Jeddah"
       ],
-      "scheduled": "2026-12-06T15:35:00+04:00",
+      "scheduled": "2026-12-07T15:35:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T16:26:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "04-05",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "JED",
@@ -1004,7 +952,7 @@
       }
     },
     {
-      "id": "a-MK125-2026-12-06",
+      "id": "a-MK125-2026-12-07",
       "kind": "arrival",
       "number": "MK125",
       "codeshares": [],
@@ -1013,12 +961,12 @@
       "stops": [
         "Rodrigues"
       ],
-      "scheduled": "2026-12-06T15:40:00+04:00",
+      "scheduled": "2026-12-07T15:40:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T17:09:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "06",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -1028,7 +976,7 @@
       }
     },
     {
-      "id": "a-SA190-2026-12-06",
+      "id": "a-SA190-2026-12-07",
       "kind": "arrival",
       "number": "SA190",
       "codeshares": [
@@ -1039,12 +987,12 @@
       "stops": [
         "Johannesburg"
       ],
-      "scheduled": "2026-12-06T15:45:00+04:00",
+      "scheduled": "2026-12-07T15:45:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T16:17:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "03",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "JNB",
@@ -1054,81 +1002,55 @@
       }
     },
     {
-      "id": "d-UU107-2026-12-06",
-      "kind": "departure",
-      "number": "UU107",
-      "codeshares": [],
-      "airline": "Air Austral",
-      "city": "St Denis Reunion",
-      "stops": [
-        "St Denis Reunion"
-      ],
-      "scheduled": "2026-12-06T15:45:00+04:00",
-      "estimated": null,
-      "actual": "2026-12-06T16:12:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
-      "belt": null,
-      "gate": "19",
-      "airport": {
-        "iata": "RUN",
-        "name": "St Denis, Réunion",
-        "lat": -20.8901,
-        "lon": 55.5189
-      }
-    },
-    {
-      "id": "a-MK647-2026-12-06",
+      "id": "a-HM049-2026-12-07",
       "kind": "arrival",
-      "number": "MK647",
-      "codeshares": [
-        "MH4601"
-      ],
-      "airline": "Air Mauritius",
-      "city": "Kuala Lumpur",
+      "number": "HM049",
+      "codeshares": [],
+      "airline": "Air Seychelles",
+      "city": "Seychelles",
       "stops": [
-        "Kuala Lumpur"
+        "Seychelles"
       ],
-      "scheduled": "2026-12-06T16:00:00+04:00",
+      "scheduled": "2026-12-07T16:00:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T15:57:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "02",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
-        "iata": "KUL",
-        "name": "Kuala Lumpur",
-        "lat": 2.7456,
-        "lon": 101.71
+        "iata": "SEZ",
+        "name": "Mahé, Seychelles",
+        "lat": -4.6743,
+        "lon": 55.5218
       }
     },
     {
-      "id": "d-ET886-2026-12-06",
+      "id": "d-FA851-2026-12-07",
       "kind": "departure",
-      "number": "ET886",
+      "number": "FA851",
       "codeshares": [],
-      "airline": "Ethopian Airlines",
-      "city": "Addis Ababa",
+      "airline": "FlySafair",
+      "city": "Johannesburg",
       "stops": [
-        "Addis Ababa"
+        "Johannesburg"
       ],
-      "scheduled": "2026-12-06T16:20:00+04:00",
+      "scheduled": "2026-12-07T16:15:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T17:00:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "26",
+      "gate": null,
       "airport": {
-        "iata": "ADD",
-        "name": "Addis Ababa",
-        "lat": 8.9779,
-        "lon": 38.7993
+        "iata": "JNB",
+        "name": "Johannesburg",
+        "lat": -26.1401,
+        "lon": 28.2468
       }
     },
     {
-      "id": "a-MK131-2026-12-06",
+      "id": "a-MK131-2026-12-07",
       "kind": "arrival",
       "number": "MK131",
       "codeshares": [
@@ -1139,12 +1061,12 @@
       "stops": [
         "Rodrigues"
       ],
-      "scheduled": "2026-12-06T16:20:00+04:00",
+      "scheduled": "2026-12-07T16:20:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T17:23:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "06",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -1154,7 +1076,7 @@
       }
     },
     {
-      "id": "d-EK702-2026-12-06",
+      "id": "d-EK702-2026-12-07",
       "kind": "departure",
       "number": "EK702",
       "codeshares": [
@@ -1165,13 +1087,13 @@
       "stops": [
         "Dubai"
       ],
-      "scheduled": "2026-12-06T16:25:00+04:00",
+      "scheduled": "2026-12-07T16:25:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T16:38:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "22-23",
+      "gate": null,
       "airport": {
         "iata": "DXB",
         "name": "Dubai",
@@ -1180,7 +1102,7 @@
       }
     },
     {
-      "id": "d-MK138-2026-12-06",
+      "id": "d-MK138-2026-12-07",
       "kind": "departure",
       "number": "MK138",
       "codeshares": [],
@@ -1189,13 +1111,13 @@
       "stops": [
         "Rodrigues"
       ],
-      "scheduled": "2026-12-06T16:35:00+04:00",
+      "scheduled": "2026-12-07T16:35:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T18:05:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "20",
+      "gate": null,
       "airport": {
         "iata": "RRG",
         "name": "Rodrigues",
@@ -1204,7 +1126,7 @@
       }
     },
     {
-      "id": "d-SA191-2026-12-06",
+      "id": "d-SA191-2026-12-07",
       "kind": "departure",
       "number": "SA191",
       "codeshares": [
@@ -1215,13 +1137,13 @@
       "stops": [
         "Johannesburg"
       ],
-      "scheduled": "2026-12-06T16:45:00+04:00",
+      "scheduled": "2026-12-07T16:35:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T17:52:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "16",
+      "gate": null,
       "airport": {
         "iata": "JNB",
         "name": "Johannesburg",
@@ -1230,7 +1152,31 @@
       }
     },
     {
-      "id": "d-MK140-2026-12-06",
+      "id": "d-HM048-2026-12-07",
+      "kind": "departure",
+      "number": "HM048",
+      "codeshares": [],
+      "airline": "Air Seychelles",
+      "city": "Seychelles",
+      "stops": [
+        "Seychelles"
+      ],
+      "scheduled": "2026-12-07T16:55:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "SEZ",
+        "name": "Mahé, Seychelles",
+        "lat": -4.6743,
+        "lon": 55.5218
+      }
+    },
+    {
+      "id": "d-MK140-2026-12-07",
       "kind": "departure",
       "number": "MK140",
       "codeshares": [],
@@ -1239,13 +1185,13 @@
       "stops": [
         "Rodrigues"
       ],
-      "scheduled": "2026-12-06T17:05:00+04:00",
+      "scheduled": "2026-12-07T17:05:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T18:25:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "20",
+      "gate": null,
       "airport": {
         "iata": "RRG",
         "name": "Rodrigues",
@@ -1254,7 +1200,7 @@
       }
     },
     {
-      "id": "a-EK703-2026-12-06",
+      "id": "a-EK703-2026-12-07",
       "kind": "arrival",
       "number": "EK703",
       "codeshares": [
@@ -1265,12 +1211,12 @@
       "stops": [
         "Dubai"
       ],
-      "scheduled": "2026-12-06T17:10:00+04:00",
+      "scheduled": "2026-12-07T17:10:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T17:16:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "02-03",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "DXB",
@@ -1280,7 +1226,7 @@
       }
     },
     {
-      "id": "a-MK135-2026-12-06",
+      "id": "a-MK135-2026-12-07",
       "kind": "arrival",
       "number": "MK135",
       "codeshares": [],
@@ -1289,12 +1235,12 @@
       "stops": [
         "Rodrigues"
       ],
-      "scheduled": "2026-12-06T17:10:00+04:00",
+      "scheduled": "2026-12-07T17:10:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T18:06:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "06",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -1304,31 +1250,31 @@
       }
     },
     {
-      "id": "a-MK441-2026-12-06",
-      "kind": "arrival",
-      "number": "MK441",
+      "id": "d-UU105-2026-12-07",
+      "kind": "departure",
+      "number": "UU105",
       "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "Perth",
+      "airline": "Air Austral",
+      "city": "St Denis Reunion",
       "stops": [
-        "Perth"
+        "St Denis Reunion"
       ],
-      "scheduled": "2026-12-06T17:10:00+04:00",
+      "scheduled": "2026-12-07T17:15:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T16:42:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "01",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
-        "iata": "PER",
-        "name": "Perth",
-        "lat": -31.9403,
-        "lon": 115.967
+        "iata": "RUN",
+        "name": "St Denis, Réunion",
+        "lat": -20.8901,
+        "lon": 55.5189
       }
     },
     {
-      "id": "a-KQ270-2026-12-06",
+      "id": "a-KQ270-2026-12-07",
       "kind": "arrival",
       "number": "KQ270",
       "codeshares": [
@@ -1339,12 +1285,12 @@
       "stops": [
         "Nairobi"
       ],
-      "scheduled": "2026-12-06T17:30:00+04:00",
+      "scheduled": "2026-12-07T17:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T17:33:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "01",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "NBO",
@@ -1354,31 +1300,7 @@
       }
     },
     {
-      "id": "a-UU108-2026-12-06",
-      "kind": "arrival",
-      "number": "UU108",
-      "codeshares": [],
-      "airline": "Air Austral",
-      "city": "St Denis Reunion",
-      "stops": [
-        "St Denis Reunion"
-      ],
-      "scheduled": "2026-12-06T17:35:00+04:00",
-      "estimated": null,
-      "actual": "2026-12-06T17:39:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "05",
-      "gate": null,
-      "airport": {
-        "iata": "RUN",
-        "name": "St Denis, Réunion",
-        "lat": -20.8901,
-        "lon": 55.5189
-      }
-    },
-    {
-      "id": "a-MK239-2026-12-06",
+      "id": "a-MK239-2026-12-07",
       "kind": "arrival",
       "number": "MK239",
       "codeshares": [
@@ -1390,12 +1312,12 @@
       "stops": [
         "St Denis Reunion"
       ],
-      "scheduled": "2026-12-06T17:45:00+04:00",
+      "scheduled": "2026-12-07T17:45:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T19:01:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "04",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "RUN",
@@ -1405,7 +1327,7 @@
       }
     },
     {
-      "id": "d-SV482-2026-12-06",
+      "id": "d-SV482-2026-12-07",
       "kind": "departure",
       "number": "SV482",
       "codeshares": [
@@ -1416,13 +1338,13 @@
       "stops": [
         "Jeddah"
       ],
-      "scheduled": "2026-12-06T17:45:00+04:00",
+      "scheduled": "2026-12-07T17:45:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T18:11:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "28",
+      "gate": null,
       "airport": {
         "iata": "JED",
         "name": "Jeddah",
@@ -1431,33 +1353,7 @@
       }
     },
     {
-      "id": "d-MK843-2026-12-06",
-      "kind": "departure",
-      "number": "MK843",
-      "codeshares": [
-        "AF7947"
-      ],
-      "airline": "Air Mauritius",
-      "city": "Cape Town",
-      "stops": [
-        "Cape Town"
-      ],
-      "scheduled": "2026-12-06T17:50:00+04:00",
-      "estimated": null,
-      "actual": "2026-12-06T18:01:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
-      "belt": null,
-      "gate": "24",
-      "airport": {
-        "iata": "CPT",
-        "name": "Cape Town",
-        "lat": -33.974,
-        "lon": 18.6043
-      }
-    },
-    {
-      "id": "d-MK144-2026-12-06",
+      "id": "d-MK144-2026-12-07",
       "kind": "departure",
       "number": "MK144",
       "codeshares": [],
@@ -1466,13 +1362,13 @@
       "stops": [
         "Rodrigues"
       ],
-      "scheduled": "2026-12-06T17:55:00+04:00",
+      "scheduled": "2026-12-07T17:55:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T19:31:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "20",
+      "gate": null,
       "airport": {
         "iata": "RRG",
         "name": "Rodrigues",
@@ -1481,22 +1377,24 @@
       }
     },
     {
-      "id": "d-UU109-2026-12-06",
+      "id": "d-SS633-2026-12-07",
       "kind": "departure",
-      "number": "UU109",
+      "number": "SS633",
       "codeshares": [],
-      "airline": "Air Austral",
+      "airline": "Corsair International",
       "city": "St Denis Reunion",
       "stops": [
-        "St Denis Reunion"
+        "St Denis Reunion",
+        "Marseille",
+        "Toulouse"
       ],
-      "scheduled": "2026-12-06T18:20:00+04:00",
+      "scheduled": "2026-12-07T17:55:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T18:37:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "26",
+      "gate": null,
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
@@ -1505,7 +1403,34 @@
       }
     },
     {
-      "id": "d-EK710-2026-12-06",
+      "id": "d-4Y157-2026-12-07",
+      "kind": "departure",
+      "number": "4Y157",
+      "codeshares": [
+        "LH4543"
+      ],
+      "airline": "Eurowings Discover",
+      "city": "Seychelles",
+      "stops": [
+        "Seychelles",
+        "Frankfurt"
+      ],
+      "scheduled": "2026-12-07T18:10:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "SEZ",
+        "name": "Mahé, Seychelles",
+        "lat": -4.6743,
+        "lon": 55.5218
+      }
+    },
+    {
+      "id": "d-EK710-2026-12-07",
       "kind": "departure",
       "number": "EK710",
       "codeshares": [
@@ -1516,13 +1441,13 @@
       "stops": [
         "Dubai"
       ],
-      "scheduled": "2026-12-06T18:30:00+04:00",
+      "scheduled": "2026-12-07T18:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T18:39:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "17",
+      "gate": null,
       "airport": {
         "iata": "DXB",
         "name": "Dubai",
@@ -1531,7 +1456,7 @@
       }
     },
     {
-      "id": "d-KQ271-2026-12-06",
+      "id": "d-KQ271-2026-12-07",
       "kind": "departure",
       "number": "KQ271",
       "codeshares": [
@@ -1542,13 +1467,13 @@
       "stops": [
         "Nairobi"
       ],
-      "scheduled": "2026-12-06T18:30:00+04:00",
+      "scheduled": "2026-12-07T18:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T19:00:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "15",
+      "gate": null,
       "airport": {
         "iata": "NBO",
         "name": "Nairobi",
@@ -1557,7 +1482,7 @@
       }
     },
     {
-      "id": "d-MK150-2026-12-06",
+      "id": "d-MK150-2026-12-07",
       "kind": "departure",
       "number": "MK150",
       "codeshares": [],
@@ -1566,13 +1491,13 @@
       "stops": [
         "Rodrigues"
       ],
-      "scheduled": "2026-12-06T19:00:00+04:00",
+      "scheduled": "2026-12-07T19:00:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T19:54:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "20",
+      "gate": null,
       "airport": {
         "iata": "RRG",
         "name": "Rodrigues",
@@ -1581,7 +1506,7 @@
       }
     },
     {
-      "id": "a-MK852-2026-12-06",
+      "id": "a-MK852-2026-12-07",
       "kind": "arrival",
       "number": "MK852",
       "codeshares": [
@@ -1592,12 +1517,12 @@
       "stops": [
         "Johannesburg"
       ],
-      "scheduled": "2026-12-06T19:10:00+04:00",
+      "scheduled": "2026-12-07T19:10:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T20:10:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "02-03",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "JNB",
@@ -1607,31 +1532,7 @@
       }
     },
     {
-      "id": "d-WK079-2026-12-06",
-      "kind": "departure",
-      "number": "WK079",
-      "codeshares": [],
-      "airline": "Edelweiss Air",
-      "city": "Seychelles",
-      "stops": [
-        "Seychelles"
-      ],
-      "scheduled": "2026-12-06T19:25:00+04:00",
-      "estimated": null,
-      "actual": "2026-12-06T19:39:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
-      "belt": null,
-      "gate": "16",
-      "airport": {
-        "iata": "SEZ",
-        "name": "Mahé, Seychelles",
-        "lat": -4.6743,
-        "lon": 55.5218
-      }
-    },
-    {
-      "id": "a-MK289-2026-12-06",
+      "id": "a-MK289-2026-12-07",
       "kind": "arrival",
       "number": "MK289",
       "codeshares": [],
@@ -1640,12 +1541,12 @@
       "stops": [
         "Antananarivo"
       ],
-      "scheduled": "2026-12-06T19:50:00+04:00",
+      "scheduled": "2026-12-07T19:50:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T23:44:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "01",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "TNR",
@@ -1655,7 +1556,7 @@
       }
     },
     {
-      "id": "a-MK139-2026-12-06",
+      "id": "a-MK139-2026-12-07",
       "kind": "arrival",
       "number": "MK139",
       "codeshares": [
@@ -1666,12 +1567,12 @@
       "stops": [
         "Rodrigues"
       ],
-      "scheduled": "2026-12-06T20:30:00+04:00",
+      "scheduled": "2026-12-07T20:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T21:46:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "06",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -1681,7 +1582,7 @@
       }
     },
     {
-      "id": "d-TK177-2026-12-06",
+      "id": "d-TK177-2026-12-07",
       "kind": "departure",
       "number": "TK177",
       "codeshares": [],
@@ -1690,13 +1591,13 @@
       "stops": [
         "Istanbul"
       ],
-      "scheduled": "2026-12-06T20:30:00+04:00",
+      "scheduled": "2026-12-07T20:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T20:37:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "24",
+      "gate": null,
       "airport": {
         "iata": "IST",
         "name": "Istanbul",
@@ -1705,31 +1606,31 @@
       }
     },
     {
-      "id": "d-BA2064-2026-12-06",
+      "id": "d-AF417-2026-12-07",
       "kind": "departure",
-      "number": "BA2064",
+      "number": "AF417",
       "codeshares": [],
-      "airline": "British Airways",
-      "city": "London Gatwick",
+      "airline": "Air France",
+      "city": "Paris CDG",
       "stops": [
-        "London Gatwick"
+        "Paris CDG"
       ],
-      "scheduled": "2026-12-06T20:55:00+04:00",
+      "scheduled": "2026-12-07T20:45:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T21:05:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "19",
+      "gate": null,
       "airport": {
-        "iata": "LGW",
-        "name": "London Gatwick",
-        "lat": 51.1487,
-        "lon": -0.1857
+        "iata": "CDG",
+        "name": "Paris CDG",
+        "lat": 49.009,
+        "lon": 2.5541
       }
     },
     {
-      "id": "a-MK141-2026-12-06",
+      "id": "a-MK141-2026-12-07",
       "kind": "arrival",
       "number": "MK141",
       "codeshares": [
@@ -1740,12 +1641,12 @@
       "stops": [
         "Rodrigues"
       ],
-      "scheduled": "2026-12-06T21:00:00+04:00",
+      "scheduled": "2026-12-07T21:00:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T22:26:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "06",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -1755,31 +1656,7 @@
       }
     },
     {
-      "id": "d-SS959-2026-12-06",
-      "kind": "departure",
-      "number": "SS959",
-      "codeshares": [],
-      "airline": "Corsair International",
-      "city": "Paris Orly",
-      "stops": [
-        "Paris Orly"
-      ],
-      "scheduled": "2026-12-06T21:40:00+04:00",
-      "estimated": null,
-      "actual": "2026-12-06T22:11:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
-      "belt": null,
-      "gate": "28",
-      "airport": {
-        "iata": "ORY",
-        "name": "Paris Orly",
-        "lat": 48.7295,
-        "lon": 2.359
-      }
-    },
-    {
-      "id": "a-MK145-2026-12-06",
+      "id": "a-MK145-2026-12-07",
       "kind": "arrival",
       "number": "MK145",
       "codeshares": [
@@ -1790,12 +1667,12 @@
       "stops": [
         "Rodrigues"
       ],
-      "scheduled": "2026-12-06T21:50:00+04:00",
+      "scheduled": "2026-12-07T21:50:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T23:10:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "06",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -1805,7 +1682,31 @@
       }
     },
     {
-      "id": "d-MK248-2026-12-06",
+      "id": "a-LO6315-2026-12-07",
+      "kind": "arrival",
+      "number": "LO6315",
+      "codeshares": [],
+      "airline": "Lot Polish Airlines",
+      "city": "Warsaw",
+      "stops": [
+        "Warsaw"
+      ],
+      "scheduled": "2026-12-07T21:55:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "WAW",
+        "name": "Warsaw",
+        "lat": 52.1657,
+        "lon": 20.9671
+      }
+    },
+    {
+      "id": "d-MK248-2026-12-07",
       "kind": "departure",
       "number": "MK248",
       "codeshares": [
@@ -1816,13 +1717,13 @@
       "stops": [
         "St Denis Reunion"
       ],
-      "scheduled": "2026-12-06T22:00:00+04:00",
+      "scheduled": "2026-12-07T22:00:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T23:09:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "25",
+      "gate": null,
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
@@ -1831,31 +1732,55 @@
       }
     },
     {
-      "id": "d-MK042-2026-12-06",
+      "id": "d-AZ773-2026-12-07",
       "kind": "departure",
-      "number": "MK042",
+      "number": "AZ773",
       "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "London Gatwick",
+      "airline": "ITA Airways",
+      "city": "Rome",
       "stops": [
-        "London Gatwick"
+        "Rome"
       ],
-      "scheduled": "2026-12-06T22:05:00+04:00",
+      "scheduled": "2026-12-07T22:20:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "cancelled",
-      "statusText": "Cancelled",
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "26",
+      "gate": null,
       "airport": {
-        "iata": "LGW",
-        "name": "London Gatwick",
-        "lat": 51.1487,
-        "lon": -0.1857
+        "iata": "FCO",
+        "name": "Rome",
+        "lat": 41.8045,
+        "lon": 12.252
       }
     },
     {
-      "id": "d-EK704-2026-12-06",
+      "id": "d-MK440-2026-12-07",
+      "kind": "departure",
+      "number": "MK440",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "Perth",
+      "stops": [
+        "Perth"
+      ],
+      "scheduled": "2026-12-07T22:20:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "PER",
+        "name": "Perth",
+        "lat": -31.9403,
+        "lon": 115.967
+      }
+    },
+    {
+      "id": "d-EK704-2026-12-07",
       "kind": "departure",
       "number": "EK704",
       "codeshares": [
@@ -1866,13 +1791,13 @@
       "stops": [
         "Dubai"
       ],
-      "scheduled": "2026-12-06T22:30:00+04:00",
+      "scheduled": "2026-12-07T22:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T22:37:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "22-23",
+      "gate": null,
       "airport": {
         "iata": "DXB",
         "name": "Dubai",
@@ -1881,7 +1806,7 @@
       }
     },
     {
-      "id": "d-MK014-2026-12-06",
+      "id": "d-MK014-2026-12-07",
       "kind": "departure",
       "number": "MK014",
       "codeshares": [
@@ -1893,13 +1818,13 @@
       "stops": [
         "Paris CDG"
       ],
-      "scheduled": "2026-12-06T22:35:00+04:00",
+      "scheduled": "2026-12-07T22:35:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T22:27:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "26",
+      "gate": null,
       "airport": {
         "iata": "CDG",
         "name": "Paris CDG",
@@ -1908,33 +1833,34 @@
       }
     },
     {
-      "id": "d-MK748-2026-12-06",
+      "id": "d-MK646-2026-12-07",
       "kind": "departure",
-      "number": "MK748",
+      "number": "MK646",
       "codeshares": [
-        "AI6748"
+        "MH5770",
+        "SQ6050"
       ],
       "airline": "Air Mauritius",
-      "city": "Mumbai",
+      "city": "Kuala Lumpur",
       "stops": [
-        "Mumbai"
+        "Kuala Lumpur"
       ],
-      "scheduled": "2026-12-06T22:45:00+04:00",
-      "estimated": "2026-12-07T01:45:00+04:00",
+      "scheduled": "2026-12-07T22:50:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Check-in",
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "15",
+      "gate": null,
       "airport": {
-        "iata": "BOM",
-        "name": "Mumbai",
-        "lat": 19.0887,
-        "lon": 72.8679
+        "iata": "KUL",
+        "name": "Kuala Lumpur",
+        "lat": 2.7456,
+        "lon": 101.71
       }
     },
     {
-      "id": "a-MK151-2026-12-06",
+      "id": "a-MK151-2026-12-07",
       "kind": "arrival",
       "number": "MK151",
       "codeshares": [],
@@ -1943,18 +1869,66 @@
       "stops": [
         "Rodrigues"
       ],
-      "scheduled": "2026-12-06T22:55:00+04:00",
+      "scheduled": "2026-12-07T22:55:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T23:47:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
-      "belt": "06",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
       "gate": null,
       "airport": {
         "iata": "RRG",
         "name": "Rodrigues",
         "lat": -19.7577,
         "lon": 63.361
+      }
+    },
+    {
+      "id": "d-MK746-2026-12-07",
+      "kind": "departure",
+      "number": "MK746",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "Chennai",
+      "stops": [
+        "Chennai"
+      ],
+      "scheduled": "2026-12-07T23:00:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "MAA",
+        "name": "Chennai",
+        "lat": 12.99,
+        "lon": 80.1693
+      }
+    },
+    {
+      "id": "d-LO6316-2026-12-07",
+      "kind": "departure",
+      "number": "LO6316",
+      "codeshares": [],
+      "airline": "Lot Polish Airlines",
+      "city": "Warsaw",
+      "stops": [
+        "Warsaw"
+      ],
+      "scheduled": "2026-12-07T23:55:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "WAW",
+        "name": "Warsaw",
+        "lat": 52.1657,
+        "lon": 20.9671
       }
     }
   ]
