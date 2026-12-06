@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-06T13:53:11.073Z",
+  "fetched": "2026-12-06T14:03:08.882Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1216,10 +1216,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-06T16:45:00+04:00",
-      "estimated": "2026-12-06T17:41:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-06T17:52:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -1417,10 +1417,10 @@
         "Jeddah"
       ],
       "scheduled": "2026-12-06T17:45:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-06T17:56:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -1443,10 +1443,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-06T17:50:00+04:00",
-      "estimated": "2026-12-06T17:35:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-06T18:01:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1493,8 +1493,8 @@
       "scheduled": "2026-12-06T18:20:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -1519,8 +1519,8 @@
       "scheduled": "2026-12-06T18:30:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "17",
       "airport": {
@@ -1718,7 +1718,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -1768,7 +1768,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "28",
       "airport": {
