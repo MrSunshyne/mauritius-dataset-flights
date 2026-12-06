@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-06T07:53:08.297Z",
+  "fetched": "2026-12-06T08:03:13.347Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1040,10 +1040,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-06T15:45:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-06T16:06:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -1696,7 +1696,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "17",
+      "gate": "24",
       "airport": {
         "iata": "IST",
         "name": "Istanbul",
@@ -1846,7 +1846,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "24",
+      "gate": "26",
       "airport": {
         "iata": "LGW",
         "name": "London Gatwick",
