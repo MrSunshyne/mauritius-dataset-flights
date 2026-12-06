@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-06T20:43:09.908Z",
+  "fetched": "2026-12-06T20:53:10.570Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -582,11 +582,11 @@
         "Paris Orly"
       ],
       "scheduled": "2026-12-07T11:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-07T11:27:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
+      "status": "estimated",
+      "statusText": "Expected",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "ORY",
@@ -1394,7 +1394,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "25",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
