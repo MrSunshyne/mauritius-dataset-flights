@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-06T05:23:08.260Z",
+  "fetched": "2026-12-06T05:33:08.927Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -417,7 +417,7 @@
         "Bangalore"
       ],
       "scheduled": "2026-12-06T09:30:00+04:00",
-      "estimated": "2026-12-06T09:20:00+04:00",
+      "estimated": "2026-12-06T09:24:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -1314,10 +1314,10 @@
         "Perth"
       ],
       "scheduled": "2026-12-06T17:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-06T16:35:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "04",
       "gate": null,
       "airport": {
