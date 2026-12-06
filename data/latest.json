@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-06T23:23:13.051Z",
+  "fetched": "2026-12-06T23:33:17.675Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -71,7 +71,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "01",
+      "belt": "03",
       "gate": null,
       "airport": {
         "iata": "CPT",
@@ -95,7 +95,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "06",
+      "belt": "02",
       "gate": null,
       "airport": {
         "iata": "BOM",
@@ -126,30 +126,6 @@
         "name": "Rodrigues",
         "lat": -19.7577,
         "lon": 63.361
-      }
-    },
-    {
-      "id": "a-MK053-2026-12-07",
-      "kind": "arrival",
-      "number": "MK053",
-      "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "London Gatwick",
-      "stops": [
-        "London Gatwick"
-      ],
-      "scheduled": "2026-12-07T07:40:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "LGW",
-        "name": "London Gatwick",
-        "lat": 51.1487,
-        "lon": -0.1857
       }
     },
     {
@@ -193,13 +169,37 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "06",
       "gate": null,
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
         "lat": -20.8901,
         "lon": 55.5189
+      }
+    },
+    {
+      "id": "a-MK053-2026-12-07",
+      "kind": "arrival",
+      "number": "MK053",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "London Gatwick",
+      "stops": [
+        "London Gatwick"
+      ],
+      "scheduled": "2026-12-07T08:10:00+04:00",
+      "estimated": "2026-12-07T08:49:00+04:00",
+      "actual": null,
+      "status": "estimated",
+      "statusText": "Expected",
+      "belt": "01",
+      "gate": null,
+      "airport": {
+        "iata": "LGW",
+        "name": "London Gatwick",
+        "lat": 51.1487,
+        "lon": -0.1857
       }
     },
     {
@@ -313,8 +313,8 @@
       "scheduled": "2026-12-07T08:40:00+04:00",
       "estimated": "2026-12-07T10:33:00+04:00",
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -538,7 +538,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "05",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "FCO",
@@ -610,7 +610,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "01",
+      "belt": "05",
       "gate": null,
       "airport": {
         "iata": "ORY",
