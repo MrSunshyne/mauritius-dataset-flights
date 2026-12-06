@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-05T23:53:17.364Z",
+  "fetched": "2026-12-06T00:03:09.882Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1621,6 +1621,30 @@
         "name": "Johannesburg",
         "lat": -26.1401,
         "lon": 28.2468
+      }
+    },
+    {
+      "id": "d-WK079-2026-12-06",
+      "kind": "departure",
+      "number": "WK079",
+      "codeshares": [],
+      "airline": "Edelweiss Air",
+      "city": "Seychelles",
+      "stops": [
+        "Seychelles"
+      ],
+      "scheduled": "2026-12-06T19:25:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "SEZ",
+        "name": "Mahé, Seychelles",
+        "lat": -4.6743,
+        "lon": 55.5218
       }
     },
     {
