@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-06T12:23:12.006Z",
+  "fetched": "2026-12-06T12:33:10.657Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -820,7 +820,7 @@
       "status": "estimated",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "26",
+      "gate": "19",
       "airport": {
         "iata": "TNR",
         "name": "Antananarivo",
@@ -966,8 +966,8 @@
       "scheduled": "2026-12-06T15:25:00+04:00",
       "estimated": "2026-12-06T16:35:00+04:00",
       "actual": null,
-      "status": "estimated",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -991,9 +991,9 @@
       ],
       "scheduled": "2026-12-06T15:35:00+04:00",
       "estimated": null,
-      "actual": "2026-12-06T16:17:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-06T16:26:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -1166,7 +1166,7 @@
         "Dubai"
       ],
       "scheduled": "2026-12-06T16:25:00+04:00",
-      "estimated": "2026-12-06T16:12:00+04:00",
+      "estimated": "2026-12-06T16:21:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -1290,10 +1290,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-06T17:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-06T18:00:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1314,10 +1314,10 @@
         "Perth"
       ],
       "scheduled": "2026-12-06T17:10:00+04:00",
-      "estimated": "2026-12-06T16:35:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-06T16:29:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -1496,7 +1496,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "19",
+      "gate": "26",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
