@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-06T09:23:12.670Z",
+  "fetched": "2026-12-06T09:33:08.428Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -690,10 +690,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-06T12:25:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-06T13:23:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -914,9 +914,9 @@
       ],
       "scheduled": "2026-12-06T14:50:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-06T13:28:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1216,10 +1216,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-06T16:45:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-06T17:00:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "16",
       "airport": {
