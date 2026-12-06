@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-06T21:23:15.484Z",
+  "fetched": "2026-12-06T21:33:08.853Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -57,6 +57,30 @@
       }
     },
     {
+      "id": "a-MK844-2026-12-07",
+      "kind": "arrival",
+      "number": "MK844",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "Cape Town",
+      "stops": [
+        "Cape Town"
+      ],
+      "scheduled": "2026-12-07T06:40:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": "01",
+      "gate": null,
+      "airport": {
+        "iata": "CPT",
+        "name": "Cape Town",
+        "lat": -33.974,
+        "lon": 18.6043
+      }
+    },
+    {
       "id": "a-AI2241-2026-12-07",
       "kind": "arrival",
       "number": "AI2241",
@@ -67,11 +91,11 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-07T06:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-07T07:16:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
+      "status": "estimated",
+      "statusText": "Expected",
+      "belt": "06",
       "gate": null,
       "airport": {
         "iata": "BOM",
@@ -514,7 +538,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "05",
       "gate": null,
       "airport": {
         "iata": "FCO",
@@ -799,6 +823,32 @@
       }
     },
     {
+      "id": "a-4Y156-2026-12-07",
+      "kind": "arrival",
+      "number": "4Y156",
+      "codeshares": [
+        "LH4542"
+      ],
+      "airline": "Eurowings Discover",
+      "city": "Seychelles",
+      "stops": [
+        "Seychelles"
+      ],
+      "scheduled": "2026-12-07T14:30:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": "01",
+      "gate": null,
+      "airport": {
+        "iata": "SEZ",
+        "name": "Mahé, Seychelles",
+        "lat": -4.6743,
+        "lon": 55.5218
+      }
+    },
+    {
       "id": "a-UU104-2026-12-07",
       "kind": "arrival",
       "number": "UU104",
@@ -820,32 +870,6 @@
         "name": "St Denis, Réunion",
         "lat": -20.8901,
         "lon": 55.5189
-      }
-    },
-    {
-      "id": "a-4Y156-2026-12-07",
-      "kind": "arrival",
-      "number": "4Y156",
-      "codeshares": [
-        "LH4542"
-      ],
-      "airline": "Eurowings Discover",
-      "city": "Seychelles",
-      "stops": [
-        "Seychelles"
-      ],
-      "scheduled": "2026-12-07T14:40:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "SEZ",
-        "name": "Mahé, Seychelles",
-        "lat": -4.6743,
-        "lon": 55.5218
       }
     },
     {
@@ -1747,7 +1771,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "26",
       "airport": {
         "iata": "FCO",
         "name": "Rome",
