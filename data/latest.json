@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-06T05:13:08.598Z",
+  "fetched": "2026-12-06T05:23:08.260Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -348,7 +348,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "19",
+      "gate": "26",
       "airport": {
         "iata": "JNB",
         "name": "Johannesburg",
@@ -367,10 +367,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-06T09:00:00+04:00",
-      "estimated": "2026-12-06T08:58:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-06T09:14:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "17",
       "airport": {
@@ -417,10 +417,10 @@
         "Bangalore"
       ],
       "scheduled": "2026-12-06T09:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-06T09:20:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -497,7 +497,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "15",
       "airport": {
@@ -568,10 +568,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-06T10:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-06T10:47:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1846,7 +1846,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "15",
+      "gate": "24",
       "airport": {
         "iata": "LGW",
         "name": "London Gatwick",
