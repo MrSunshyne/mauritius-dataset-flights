@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-07T09:23:09.958Z",
+  "fetched": "2026-12-07T09:33:19.442Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -365,10 +365,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-07T08:50:00+04:00",
-      "estimated": "2026-12-07T13:14:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-07T13:31:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -783,7 +783,7 @@
       ],
       "scheduled": "2026-12-07T13:15:00+04:00",
       "estimated": null,
-      "actual": "2026-12-07T13:18:00+04:00",
+      "actual": "2026-12-07T13:25:00+04:00",
       "status": "departed",
       "statusText": "Take Off",
       "belt": null,
@@ -808,10 +808,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-07T13:45:00+04:00",
-      "estimated": "2026-12-07T13:04:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-07T13:22:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -1076,30 +1076,6 @@
       }
     },
     {
-      "id": "d-FA851-2026-12-07",
-      "kind": "departure",
-      "number": "FA851",
-      "codeshares": [],
-      "airline": "FlySafair",
-      "city": "Johannesburg",
-      "stops": [
-        "Johannesburg"
-      ],
-      "scheduled": "2026-12-07T16:15:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
-      "belt": null,
-      "gate": "24",
-      "airport": {
-        "iata": "JNB",
-        "name": "Johannesburg",
-        "lat": -26.1401,
-        "lon": 28.2468
-      }
-    },
-    {
       "id": "a-MK131-2026-12-07",
       "kind": "arrival",
       "number": "MK131",
@@ -1191,7 +1167,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1217,7 +1193,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -1249,6 +1225,30 @@
         "name": "Mahé, Seychelles",
         "lat": -4.6743,
         "lon": 55.5218
+      }
+    },
+    {
+      "id": "d-FA851-2026-12-07",
+      "kind": "departure",
+      "number": "FA851",
+      "codeshares": [],
+      "airline": "FlySafair",
+      "city": "Johannesburg",
+      "stops": [
+        "Johannesburg"
+      ],
+      "scheduled": "2026-12-07T17:00:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "Check-in",
+      "belt": null,
+      "gate": "24",
+      "airport": {
+        "iata": "JNB",
+        "name": "Johannesburg",
+        "lat": -26.1401,
+        "lon": 28.2468
       }
     },
     {
