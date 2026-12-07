@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-07T02:03:12.252Z",
+  "fetched": "2026-12-07T02:13:08.785Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -70,7 +70,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "03",
+      "belt": "03-04",
       "gate": null,
       "airport": {
         "iata": "CPT",
@@ -294,7 +294,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -367,8 +367,8 @@
       "scheduled": "2026-12-07T08:50:00+04:00",
       "estimated": "2026-12-07T12:50:00+04:00",
       "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "status": "estimated",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -442,7 +442,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "16",
       "airport": {
