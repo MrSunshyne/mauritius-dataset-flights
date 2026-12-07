@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-07T04:43:09.610Z",
+  "fetched": "2026-12-07T04:53:09.082Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -215,10 +215,10 @@
         "London Gatwick"
       ],
       "scheduled": "2026-12-07T08:10:00+04:00",
-      "estimated": "2026-12-07T08:49:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-07T08:48:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -389,10 +389,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-07T09:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-07T08:46:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -988,7 +988,7 @@
         "Jeddah"
       ],
       "scheduled": "2026-12-07T15:35:00+04:00",
-      "estimated": "2026-12-07T15:23:00+04:00",
+      "estimated": "2026-12-07T15:03:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
