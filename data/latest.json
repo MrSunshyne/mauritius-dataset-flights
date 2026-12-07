@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-06T23:53:09.795Z",
+  "fetched": "2026-12-07T00:03:08.933Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -17,9 +17,9 @@
       ],
       "scheduled": "2026-12-07T02:55:00+04:00",
       "estimated": null,
-      "actual": "2026-12-07T03:34:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -64,10 +64,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-07T06:40:00+04:00",
-      "estimated": "2026-12-07T06:30:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -617,6 +617,30 @@
         "name": "Rodrigues",
         "lat": -19.7577,
         "lon": 63.361
+      }
+    },
+    {
+      "id": "d-MK7042-2026-12-07",
+      "kind": "departure",
+      "number": "MK7042",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "London Gatwick",
+      "stops": [
+        "London Gatwick"
+      ],
+      "scheduled": "2026-12-07T11:45:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "LGW",
+        "name": "London Gatwick",
+        "lat": 51.1487,
+        "lon": -0.1857
       }
     },
     {
@@ -1843,8 +1867,8 @@
       "scheduled": "2026-12-07T22:20:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": null,
       "gate": "16",
       "airport": {
