@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-07T10:13:09.305Z",
+  "fetched": "2026-12-07T10:23:17.899Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -992,7 +992,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "05",
+      "belt": "05-06",
       "gate": null,
       "airport": {
         "iata": "JED",
@@ -1012,10 +1012,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-07T15:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-07T15:45:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
