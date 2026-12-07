@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-07T08:13:12.572Z",
+  "fetched": "2026-12-07T08:23:09.157Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -562,10 +562,10 @@
         "Rome"
       ],
       "scheduled": "2026-12-07T11:25:00+04:00",
-      "estimated": "2026-12-07T12:17:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-07T12:17:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -634,10 +634,10 @@
         "London Gatwick"
       ],
       "scheduled": "2026-12-07T11:45:00+04:00",
-      "estimated": "2026-12-07T11:53:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-07T12:02:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "18",
       "airport": {
@@ -709,9 +709,9 @@
       ],
       "scheduled": "2026-12-07T12:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-07T12:08:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-07T12:12:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -840,7 +840,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "26",
+      "gate": "24",
       "airport": {
         "iata": "TNR",
         "name": "Antananarivo",
