@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-07T12:53:11.653Z",
+  "fetched": "2026-12-07T13:03:08.465Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -835,10 +835,10 @@
         "Antananarivo"
       ],
       "scheduled": "2026-12-07T14:20:00+04:00",
-      "estimated": "2026-12-07T16:15:00+04:00",
+      "estimated": "2026-12-07T16:54:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -936,9 +936,9 @@
       ],
       "scheduled": "2026-12-07T15:15:00+04:00",
       "estimated": null,
-      "actual": "2026-12-07T16:06:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-07T16:51:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1190,10 +1190,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-07T16:45:00+04:00",
-      "estimated": "2026-12-07T16:45:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-07T16:54:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -1674,7 +1674,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "19",
       "airport": {
