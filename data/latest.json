@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-07T06:53:14.258Z",
+  "fetched": "2026-12-07T07:03:12.982Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -339,10 +339,10 @@
         "Vienna"
       ],
       "scheduled": "2026-12-07T08:40:00+04:00",
-      "estimated": "2026-12-07T10:33:00+04:00",
-      "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "estimated": null,
+      "actual": "2026-12-07T10:59:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -762,7 +762,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "03",
+      "belt": "02",
       "gate": null,
       "airport": {
         "iata": "RUN",
