@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-07T01:03:08.509Z",
+  "fetched": "2026-12-07T01:13:10.022Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1209,7 +1209,7 @@
       "stops": [
         "Johannesburg"
       ],
-      "scheduled": "2026-12-07T16:35:00+04:00",
+      "scheduled": "2026-12-07T16:45:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
@@ -1372,6 +1372,32 @@
       }
     },
     {
+      "id": "d-SV482-2026-12-07",
+      "kind": "departure",
+      "number": "SV482",
+      "codeshares": [
+        "MK786"
+      ],
+      "airline": "Saudi Arabian Airline",
+      "city": "Jeddah",
+      "stops": [
+        "Jeddah"
+      ],
+      "scheduled": "2026-12-07T17:35:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "JED",
+        "name": "Jeddah",
+        "lat": 21.6802,
+        "lon": 39.1574
+      }
+    },
+    {
       "id": "a-MK239-2026-12-07",
       "kind": "arrival",
       "number": "MK239",
@@ -1396,32 +1422,6 @@
         "name": "St Denis, Réunion",
         "lat": -20.8901,
         "lon": 55.5189
-      }
-    },
-    {
-      "id": "d-SV482-2026-12-07",
-      "kind": "departure",
-      "number": "SV482",
-      "codeshares": [
-        "MK786"
-      ],
-      "airline": "Saudi Arabian Airline",
-      "city": "Jeddah",
-      "stops": [
-        "Jeddah"
-      ],
-      "scheduled": "2026-12-07T17:45:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "JED",
-        "name": "Jeddah",
-        "lat": 21.6802,
-        "lon": 39.1574
       }
     },
     {
