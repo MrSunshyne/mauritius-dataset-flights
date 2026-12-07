@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-07T01:43:08.599Z",
+  "fetched": "2026-12-07T01:53:08.415Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -40,10 +40,10 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-07T06:25:00+04:00",
-      "estimated": "2026-12-07T06:22:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-07T05:43:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "02",
       "gate": null,
       "airport": {
@@ -318,7 +318,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "24",
       "airport": {
