@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-07T11:13:08.663Z",
+  "fetched": "2026-12-07T11:23:08.714Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -759,10 +759,10 @@
       ],
       "scheduled": "2026-12-07T12:55:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": "02",
+      "actual": "2026-12-07T15:20:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
+      "belt": "04",
       "gate": null,
       "airport": {
         "iata": "RUN",
