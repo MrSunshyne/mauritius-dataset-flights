@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-07T07:03:12.982Z",
+  "fetched": "2026-12-07T07:13:09.938Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -141,10 +141,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-07T07:15:00+04:00",
-      "estimated": "2026-12-07T10:29:00+04:00",
-      "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "estimated": null,
+      "actual": "2026-12-07T11:11:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -514,10 +514,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-07T10:35:00+04:00",
-      "estimated": "2026-12-07T10:50:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-07T11:08:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -538,10 +538,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-07T10:55:00+04:00",
-      "estimated": "2026-12-07T11:01:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-07T11:07:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -636,8 +636,8 @@
       "scheduled": "2026-12-07T11:45:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "18",
       "airport": {
@@ -662,7 +662,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "03",
+      "belt": "02-03",
       "gate": null,
       "airport": {
         "iata": "ORY",
@@ -1288,10 +1288,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-07T17:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-07T17:06:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "02-03",
       "gate": null,
       "airport": {
