@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-07T08:23:09.157Z",
+  "fetched": "2026-12-07T08:33:10.424Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -490,10 +490,10 @@
         "Vienna"
       ],
       "scheduled": "2026-12-07T10:20:00+04:00",
-      "estimated": "2026-12-07T12:15:00+04:00",
+      "estimated": "2026-12-07T12:25:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -563,9 +563,9 @@
       ],
       "scheduled": "2026-12-07T11:25:00+04:00",
       "estimated": null,
-      "actual": "2026-12-07T12:17:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-07T12:25:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -685,9 +685,9 @@
       ],
       "scheduled": "2026-12-07T12:25:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "actual": "2026-12-07T12:28:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -732,10 +732,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-07T12:40:00+04:00",
-      "estimated": "2026-12-07T12:32:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-07T12:31:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "03-04",
       "gate": null,
       "airport": {
@@ -965,7 +965,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "15",
       "airport": {
