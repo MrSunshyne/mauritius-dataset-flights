@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-07T22:23:09.978Z",
+  "fetched": "2026-12-07T22:33:09.471Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -743,6 +743,30 @@
         "name": "Dubai",
         "lat": 25.2498,
         "lon": 55.371
+      }
+    },
+    {
+      "id": "a-MK053-2026-12-08",
+      "kind": "arrival",
+      "number": "MK053",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "London Gatwick",
+      "stops": [
+        "London Gatwick"
+      ],
+      "scheduled": "2026-12-08T14:45:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": "04",
+      "gate": null,
+      "airport": {
+        "iata": "LGW",
+        "name": "London Gatwick",
+        "lat": 51.1487,
+        "lon": -0.1857
       }
     },
     {
