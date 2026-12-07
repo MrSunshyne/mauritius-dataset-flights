@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-07T17:43:09.746Z",
+  "fetched": "2026-12-07T17:53:11.079Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1622,9 +1622,9 @@
       ],
       "scheduled": "2026-12-07T19:50:00+04:00",
       "estimated": null,
-      "actual": "2026-12-07T21:39:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-07T21:46:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -1751,7 +1751,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -1771,10 +1771,10 @@
         "Warsaw"
       ],
       "scheduled": "2026-12-07T21:55:00+04:00",
-      "estimated": "2026-12-07T21:54:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-07T21:48:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "02",
       "gate": null,
       "airport": {
@@ -1957,7 +1957,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
