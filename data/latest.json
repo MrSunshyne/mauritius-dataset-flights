@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-08T16:53:08.432Z",
+  "fetched": "2026-12-08T17:03:11.778Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1320,9 +1320,9 @@
       ],
       "scheduled": "2026-12-08T20:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-08T20:51:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-08T20:56:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
