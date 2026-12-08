@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-08T21:13:17.922Z",
+  "fetched": "2026-12-08T21:23:09.292Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1084,7 +1084,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "SEZ",
