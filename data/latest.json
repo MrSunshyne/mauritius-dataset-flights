@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-08T04:43:08.977Z",
+  "fetched": "2026-12-08T04:53:18.487Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -242,10 +242,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-08T08:35:00+04:00",
-      "estimated": "2026-12-08T08:40:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-08T08:44:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -266,7 +266,7 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-08T09:00:00+04:00",
-      "estimated": "2026-12-08T08:41:00+04:00",
+      "estimated": "2026-12-08T08:47:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
