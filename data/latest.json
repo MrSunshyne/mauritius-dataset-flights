@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-08T20:33:10.416Z",
+  "fetched": "2026-12-08T20:43:08.951Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -142,11 +142,11 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-09T06:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-09T06:43:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
+      "status": "estimated",
+      "statusText": "Expected",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "BOM",
@@ -219,7 +219,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "20",
       "airport": {
         "iata": "RRG",
         "name": "Rodrigues",
