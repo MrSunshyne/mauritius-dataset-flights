@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-08T10:33:10.238Z",
+  "fetched": "2026-12-08T10:43:08.699Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -642,9 +642,9 @@
       ],
       "scheduled": "2026-12-08T14:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-08T14:25:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-08T14:37:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -667,10 +667,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-08T14:40:00+04:00",
-      "estimated": "2026-12-08T14:32:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-08T14:37:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -692,9 +692,9 @@
       ],
       "scheduled": "2026-12-08T14:45:00+04:00",
       "estimated": null,
-      "actual": "2026-12-08T14:31:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-08T14:37:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -766,10 +766,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-08T15:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-08T16:17:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -847,7 +847,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "28",
+      "gate": "26",
       "airport": {
         "iata": "JNB",
         "name": "Johannesburg",
@@ -1119,7 +1119,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "26",
+      "gate": "28",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
@@ -1248,7 +1248,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "28",
+      "gate": "26",
       "airport": {
         "iata": "CPT",
         "name": "Cape Town",
@@ -1478,7 +1478,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "26",
+      "gate": "28",
       "airport": {
         "iata": "LGW",
         "name": "London Gatwick",
