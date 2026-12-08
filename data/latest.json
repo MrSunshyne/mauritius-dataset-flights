@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-08T08:43:13.912Z",
+  "fetched": "2026-12-08T08:53:08.649Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -496,9 +496,9 @@
       ],
       "scheduled": "2026-12-08T12:25:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "actual": "2026-12-08T12:51:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -567,10 +567,10 @@
         "Chennai"
       ],
       "scheduled": "2026-12-08T12:45:00+04:00",
-      "estimated": "2026-12-08T12:48:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-08T12:48:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "03-04",
       "gate": null,
       "airport": {
@@ -594,9 +594,9 @@
       ],
       "scheduled": "2026-12-08T12:55:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-08T12:39:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "05",
       "gate": null,
       "airport": {
