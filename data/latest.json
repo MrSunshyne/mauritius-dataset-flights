@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-08T13:43:11.584Z",
+  "fetched": "2026-12-08T13:53:09.755Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -993,9 +993,9 @@
       ],
       "scheduled": "2026-12-08T17:05:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "actual": "2026-12-08T17:48:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1167,10 +1167,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-08T17:50:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-08T17:44:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1219,10 +1219,10 @@
         "Perth"
       ],
       "scheduled": "2026-12-08T17:55:00+04:00",
-      "estimated": "2026-12-08T17:45:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-08T17:45:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04-05",
       "gate": null,
       "airport": {
