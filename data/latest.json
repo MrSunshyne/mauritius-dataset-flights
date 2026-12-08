@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-08T21:53:15.595Z",
+  "fetched": "2026-12-08T22:03:20.339Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -118,10 +118,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-09T06:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-09T06:42:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -316,7 +316,7 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-09T08:30:00+04:00",
-      "estimated": "2026-12-09T08:02:00+04:00",
+      "estimated": "2026-12-09T08:12:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
