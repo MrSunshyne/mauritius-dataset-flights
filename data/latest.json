@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-08T00:13:09.182Z",
+  "fetched": "2026-12-08T00:23:10.223Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1047,30 +1047,6 @@
       }
     },
     {
-      "id": "a-MK441-2026-12-08",
-      "kind": "arrival",
-      "number": "MK441",
-      "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "Perth",
-      "stops": [
-        "Perth"
-      ],
-      "scheduled": "2026-12-08T17:00:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "PER",
-        "name": "Perth",
-        "lat": -31.9403,
-        "lon": 115.967
-      }
-    },
-    {
       "id": "d-MK140-2026-12-08",
       "kind": "departure",
       "number": "MK140",
@@ -1291,6 +1267,30 @@
         "name": "Rodrigues",
         "lat": -19.7577,
         "lon": 63.361
+      }
+    },
+    {
+      "id": "a-MK441-2026-12-08",
+      "kind": "arrival",
+      "number": "MK441",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "Perth",
+      "stops": [
+        "Perth"
+      ],
+      "scheduled": "2026-12-08T17:55:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "PER",
+        "name": "Perth",
+        "lat": -31.9403,
+        "lon": 115.967
       }
     },
     {
