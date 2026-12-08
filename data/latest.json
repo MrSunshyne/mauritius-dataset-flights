@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-08T00:03:09.924Z",
+  "fetched": "2026-12-08T00:13:09.182Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -304,32 +304,6 @@
       }
     },
     {
-      "id": "d-MK851-2026-12-08",
-      "kind": "departure",
-      "number": "MK851",
-      "codeshares": [
-        "SA7110"
-      ],
-      "airline": "Air Mauritius",
-      "city": "Johannesburg",
-      "stops": [
-        "Johannesburg"
-      ],
-      "scheduled": "2026-12-08T08:50:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "JNB",
-        "name": "Johannesburg",
-        "lat": -26.1401,
-        "lon": 28.2468
-      }
-    },
-    {
       "id": "d-AI2242-2026-12-08",
       "kind": "departure",
       "number": "AI2242",
@@ -425,6 +399,32 @@
         "name": "Rodrigues",
         "lat": -19.7577,
         "lon": 63.361
+      }
+    },
+    {
+      "id": "d-MK851-2026-12-08",
+      "kind": "departure",
+      "number": "MK851",
+      "codeshares": [
+        "SA7110"
+      ],
+      "airline": "Air Mauritius",
+      "city": "Johannesburg",
+      "stops": [
+        "Johannesburg"
+      ],
+      "scheduled": "2026-12-08T10:10:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "JNB",
+        "name": "Johannesburg",
+        "lat": -26.1401,
+        "lon": 28.2468
       }
     },
     {
@@ -1368,32 +1368,6 @@
       }
     },
     {
-      "id": "a-MK852-2026-12-08",
-      "kind": "arrival",
-      "number": "MK852",
-      "codeshares": [
-        "SA7109"
-      ],
-      "airline": "Air Mauritius",
-      "city": "Johannesburg",
-      "stops": [
-        "Johannesburg"
-      ],
-      "scheduled": "2026-12-08T19:10:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "JNB",
-        "name": "Johannesburg",
-        "lat": -26.1401,
-        "lon": 28.2468
-      }
-    },
-    {
       "id": "a-MK139-2026-12-08",
       "kind": "arrival",
       "number": "MK139",
@@ -1417,6 +1391,32 @@
         "name": "Rodrigues",
         "lat": -19.7577,
         "lon": 63.361
+      }
+    },
+    {
+      "id": "a-MK852-2026-12-08",
+      "kind": "arrival",
+      "number": "MK852",
+      "codeshares": [
+        "SA7109"
+      ],
+      "airline": "Air Mauritius",
+      "city": "Johannesburg",
+      "stops": [
+        "Johannesburg"
+      ],
+      "scheduled": "2026-12-08T20:30:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "JNB",
+        "name": "Johannesburg",
+        "lat": -26.1401,
+        "lon": 28.2468
       }
     },
     {
