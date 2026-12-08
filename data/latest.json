@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-08T05:23:09.364Z",
+  "fetched": "2026-12-08T05:33:09.161Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -316,7 +316,7 @@
         "Bangalore"
       ],
       "scheduled": "2026-12-08T09:30:00+04:00",
-      "estimated": "2026-12-08T09:17:00+04:00",
+      "estimated": "2026-12-08T09:22:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -346,8 +346,8 @@
       "scheduled": "2026-12-08T10:10:00+04:00",
       "estimated": "2026-12-08T10:10:00+04:00",
       "actual": null,
-      "status": "estimated",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "15",
       "airport": {
@@ -472,7 +472,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -498,7 +498,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -667,10 +667,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-08T14:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-08T14:32:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "02-03",
       "gate": null,
       "airport": {
