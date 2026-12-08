@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-08T06:23:08.761Z",
+  "fetched": "2026-12-08T06:33:09.464Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -445,10 +445,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-08T11:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-08T12:04:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1219,10 +1219,10 @@
         "Perth"
       ],
       "scheduled": "2026-12-08T17:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-08T17:45:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "04-05",
       "gate": null,
       "airport": {
