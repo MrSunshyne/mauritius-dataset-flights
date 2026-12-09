@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-09T08:03:09.124Z",
+  "fetched": "2026-12-09T08:13:10.951Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -640,9 +640,9 @@
       ],
       "scheduled": "2026-12-09T11:40:00+04:00",
       "estimated": null,
-      "actual": "2026-12-09T11:54:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-09T11:57:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -663,10 +663,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-09T11:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-09T12:07:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1052,33 +1052,6 @@
       }
     },
     {
-      "id": "d-MK238-2026-12-09",
-      "kind": "departure",
-      "number": "MK238",
-      "codeshares": [
-        "AF7942",
-        "AI6718"
-      ],
-      "airline": "Air Mauritius",
-      "city": "St Denis Reunion",
-      "stops": [
-        "St Denis Reunion"
-      ],
-      "scheduled": "2026-12-09T15:25:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
-      "belt": null,
-      "gate": "25",
-      "airport": {
-        "iata": "RUN",
-        "name": "St Denis, Réunion",
-        "lat": -20.8901,
-        "lon": 55.5189
-      }
-    },
-    {
       "id": "a-SV481-2026-12-09",
       "kind": "arrival",
       "number": "SV481",
@@ -1305,6 +1278,33 @@
       }
     },
     {
+      "id": "d-MK238-2026-12-09",
+      "kind": "departure",
+      "number": "MK238",
+      "codeshares": [
+        "AF7942",
+        "AI6718"
+      ],
+      "airline": "Air Mauritius",
+      "city": "St Denis Reunion",
+      "stops": [
+        "St Denis Reunion"
+      ],
+      "scheduled": "2026-12-09T16:40:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "Check-in",
+      "belt": null,
+      "gate": "25",
+      "airport": {
+        "iata": "RUN",
+        "name": "St Denis, Réunion",
+        "lat": -20.8901,
+        "lon": 55.5189
+      }
+    },
+    {
       "id": "d-MK140-2026-12-09",
       "kind": "departure",
       "number": "MK140",
@@ -1455,33 +1455,6 @@
       }
     },
     {
-      "id": "a-MK239-2026-12-09",
-      "kind": "arrival",
-      "number": "MK239",
-      "codeshares": [
-        "AF7943",
-        "AI6725"
-      ],
-      "airline": "Air Mauritius",
-      "city": "St Denis Reunion",
-      "stops": [
-        "St Denis Reunion"
-      ],
-      "scheduled": "2026-12-09T17:45:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": "04",
-      "gate": null,
-      "airport": {
-        "iata": "RUN",
-        "name": "St Denis, Réunion",
-        "lat": -20.8901,
-        "lon": 55.5189
-      }
-    },
-    {
       "id": "d-MK144-2026-12-09",
       "kind": "departure",
       "number": "MK144",
@@ -1608,6 +1581,33 @@
         "name": "Nairobi",
         "lat": -1.3189,
         "lon": 36.9282
+      }
+    },
+    {
+      "id": "a-MK239-2026-12-09",
+      "kind": "arrival",
+      "number": "MK239",
+      "codeshares": [
+        "AF7943",
+        "AI6725"
+      ],
+      "airline": "Air Mauritius",
+      "city": "St Denis Reunion",
+      "stops": [
+        "St Denis Reunion"
+      ],
+      "scheduled": "2026-12-09T18:55:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "delayed",
+      "statusText": "Rescheduled",
+      "belt": "04",
+      "gate": null,
+      "airport": {
+        "iata": "RUN",
+        "name": "St Denis, Réunion",
+        "lat": -20.8901,
+        "lon": 55.5189
       }
     },
     {
