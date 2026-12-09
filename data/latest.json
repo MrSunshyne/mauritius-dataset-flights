@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-09T07:13:11.099Z",
+  "fetched": "2026-12-09T07:23:15.927Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -591,10 +591,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-09T10:55:00+04:00",
-      "estimated": "2026-12-09T11:14:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-09T11:20:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -725,32 +725,6 @@
       }
     },
     {
-      "id": "d-MK130-2026-12-09",
-      "kind": "departure",
-      "number": "MK130",
-      "codeshares": [
-        "AF7050"
-      ],
-      "airline": "Air Mauritius",
-      "city": "Rodrigues",
-      "stops": [
-        "Rodrigues"
-      ],
-      "scheduled": "2026-12-09T12:25:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
-      "belt": null,
-      "gate": "20",
-      "airport": {
-        "iata": "RRG",
-        "name": "Rodrigues",
-        "lat": -19.7577,
-        "lon": 63.361
-      }
-    },
-    {
       "id": "a-MK121-2026-12-09",
       "kind": "arrival",
       "number": "MK121",
@@ -846,6 +820,32 @@
         "name": "Mahé, Seychelles",
         "lat": -4.6743,
         "lon": 55.5218
+      }
+    },
+    {
+      "id": "d-MK130-2026-12-09",
+      "kind": "departure",
+      "number": "MK130",
+      "codeshares": [
+        "AF7050"
+      ],
+      "airline": "Air Mauritius",
+      "city": "Rodrigues",
+      "stops": [
+        "Rodrigues"
+      ],
+      "scheduled": "2026-12-09T13:10:00+04:00",
+      "estimated": "2026-12-09T13:15:00+04:00",
+      "actual": null,
+      "status": "estimated",
+      "statusText": "Check-in",
+      "belt": null,
+      "gate": "20",
+      "airport": {
+        "iata": "RRG",
+        "name": "Rodrigues",
+        "lat": -19.7577,
+        "lon": 63.361
       }
     },
     {
