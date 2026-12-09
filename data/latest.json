@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-09T07:33:09.554Z",
+  "fetched": "2026-12-09T07:43:12.946Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -615,10 +615,10 @@
         "London Gatwick"
       ],
       "scheduled": "2026-12-09T11:35:00+04:00",
-      "estimated": "2026-12-09T11:38:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-09T11:37:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -665,8 +665,8 @@
       "scheduled": "2026-12-09T11:40:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -862,7 +862,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -965,7 +965,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -1091,7 +1091,7 @@
         "Jeddah"
       ],
       "scheduled": "2026-12-09T15:35:00+04:00",
-      "estimated": "2026-12-09T17:29:00+04:00",
+      "estimated": "2026-12-09T17:41:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
@@ -1341,10 +1341,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-09T17:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-09T17:27:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "02-03",
       "gate": null,
       "airport": {
