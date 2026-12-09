@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-09T03:03:10.548Z",
+  "fetched": "2026-12-09T03:13:08.875Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -40,10 +40,10 @@
         "Geneva"
       ],
       "scheduled": "2026-12-09T06:35:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-09T07:04:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -142,10 +142,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-09T07:15:00+04:00",
-      "estimated": "2026-12-09T07:07:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-09T07:08:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04-05",
       "gate": null,
       "airport": {
