@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-09T15:33:11.397Z",
+  "fetched": "2026-12-09T15:43:16.467Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1417,10 +1417,10 @@
         "Jeddah"
       ],
       "scheduled": "2026-12-09T17:35:00+04:00",
-      "estimated": "2026-12-09T19:19:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-09T19:36:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1627,7 +1627,7 @@
       "actual": "2026-12-09T18:57:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
-      "belt": "05",
+      "belt": "04-05",
       "gate": null,
       "airport": {
         "iata": "JNB",
