@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-09T05:03:11.993Z",
+  "fetched": "2026-12-09T05:13:10.299Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -390,10 +390,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-09T09:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-09T09:02:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -417,9 +417,9 @@
       ],
       "scheduled": "2026-12-09T09:10:00+04:00",
       "estimated": null,
-      "actual": "2026-12-09T08:59:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-09T09:07:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -517,9 +517,9 @@
         "Vienna"
       ],
       "scheduled": "2026-12-09T10:20:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-09T10:30:00+04:00",
       "actual": null,
-      "status": "scheduled",
+      "status": "estimated",
       "statusText": "Check-in",
       "belt": null,
       "gate": "19",
