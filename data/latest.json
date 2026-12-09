@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-09T10:53:12.556Z",
+  "fetched": "2026-12-09T11:03:09.633Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -567,10 +567,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-09T10:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-09T16:30:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -962,10 +962,10 @@
         "Antananarivo"
       ],
       "scheduled": "2026-12-09T14:20:00+04:00",
-      "estimated": "2026-12-09T14:50:00+04:00",
+      "estimated": "2026-12-09T15:01:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -1217,7 +1217,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -1473,7 +1473,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -1525,7 +1525,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "17",
+      "gate": "18",
       "airport": {
         "iata": "DXB",
         "name": "Dubai",
