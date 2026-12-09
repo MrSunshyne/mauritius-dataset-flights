@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-09T08:53:09.742Z",
+  "fetched": "2026-12-09T09:03:08.899Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -677,30 +677,6 @@
       }
     },
     {
-      "id": "d-MK124-2026-12-09",
-      "kind": "departure",
-      "number": "MK124",
-      "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "Rodrigues",
-      "stops": [
-        "Rodrigues"
-      ],
-      "scheduled": "2026-12-09T11:45:00+04:00",
-      "estimated": "2026-12-09T12:40:00+04:00",
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
-      "belt": null,
-      "gate": "20",
-      "airport": {
-        "iata": "RRG",
-        "name": "Rodrigues",
-        "lat": -19.7577,
-        "lon": 63.361
-      }
-    },
-    {
       "id": "a-HM049-2026-12-09",
       "kind": "arrival",
       "number": "HM049",
@@ -736,11 +712,35 @@
       ],
       "scheduled": "2026-12-09T12:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-09T12:51:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-09T12:54:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
+      "airport": {
+        "iata": "RRG",
+        "name": "Rodrigues",
+        "lat": -19.7577,
+        "lon": 63.361
+      }
+    },
+    {
+      "id": "d-MK124-2026-12-09",
+      "kind": "departure",
+      "number": "MK124",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "Rodrigues",
+      "stops": [
+        "Rodrigues"
+      ],
+      "scheduled": "2026-12-09T12:40:00+04:00",
+      "estimated": "2026-12-09T12:59:00+04:00",
+      "actual": null,
+      "status": "unknown",
+      "statusText": "Taxiing",
+      "belt": null,
+      "gate": "20",
       "airport": {
         "iata": "RRG",
         "name": "Rodrigues",
@@ -760,7 +760,7 @@
       ],
       "scheduled": "2026-12-09T12:40:00+04:00",
       "estimated": null,
-      "actual": "2026-12-09T12:36:00+04:00",
+      "actual": "2026-12-09T12:32:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
       "belt": "01-02",
@@ -810,9 +810,9 @@
       ],
       "scheduled": "2026-12-09T13:05:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "actual": "2026-12-09T13:01:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -1243,7 +1243,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "17",
+      "gate": "18",
       "airport": {
         "iata": "JNB",
         "name": "Johannesburg",
@@ -1496,7 +1496,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "15",
+      "gate": "25",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
