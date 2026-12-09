@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-09T14:13:12.847Z",
+  "fetched": "2026-12-09T14:23:17.892Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1341,10 +1341,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-09T17:15:00+04:00",
-      "estimated": "2026-12-09T18:04:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-09T18:14:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -1494,10 +1494,10 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-09T18:10:00+04:00",
-      "estimated": "2026-12-09T18:06:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-09T18:19:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -1518,10 +1518,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-09T18:10:00+04:00",
-      "estimated": "2026-12-09T18:18:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-09T18:17:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
