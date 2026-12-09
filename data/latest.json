@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-09T04:43:19.941Z",
+  "fetched": "2026-12-09T04:53:10.319Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -144,8 +144,8 @@
       "scheduled": "2026-12-09T07:29:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": null,
       "gate": null,
       "airport": {
@@ -293,7 +293,7 @@
       ],
       "scheduled": "2026-12-09T08:35:00+04:00",
       "estimated": null,
-      "actual": "2026-12-09T08:36:00+04:00",
+      "actual": "2026-12-09T08:39:00+04:00",
       "status": "departed",
       "statusText": "Take Off",
       "belt": null,
@@ -316,10 +316,10 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-09T08:40:00+04:00",
-      "estimated": "2026-12-09T08:33:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-09T08:47:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "22",
       "airport": {
@@ -340,10 +340,10 @@
         "Vienna"
       ],
       "scheduled": "2026-12-09T08:40:00+04:00",
-      "estimated": "2026-12-09T08:51:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-09T08:50:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -392,8 +392,8 @@
       "scheduled": "2026-12-09T09:00:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -444,8 +444,8 @@
       "scheduled": "2026-12-09T09:25:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "17",
       "airport": {
@@ -666,7 +666,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1014,10 +1014,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-09T14:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-09T14:20:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "03",
       "gate": null,
       "airport": {
