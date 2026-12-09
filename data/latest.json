@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-09T01:43:12.048Z",
+  "fetched": "2026-12-09T01:53:16.202Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -43,9 +43,9 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
-      "gate": "17",
+      "gate": "24",
       "airport": {
         "iata": "GVA",
         "name": "Geneva",
@@ -118,7 +118,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -142,10 +142,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-09T07:15:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-09T07:07:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -169,7 +169,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -319,7 +319,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "22",
       "airport": {
@@ -369,7 +369,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "15",
       "airport": {
@@ -911,10 +911,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-09T13:45:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-09T15:44:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "04-05",
       "gate": null,
       "airport": {
