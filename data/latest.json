@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-09T13:43:10.267Z",
+  "fetched": "2026-12-09T13:53:10.503Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1365,10 +1365,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-09T17:20:00+04:00",
-      "estimated": "2026-12-09T17:38:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-09T17:42:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1392,9 +1392,9 @@
       ],
       "scheduled": "2026-12-09T17:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-09T17:33:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-09T17:43:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -1467,10 +1467,10 @@
         "Toulouse"
       ],
       "scheduled": "2026-12-09T17:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-09T17:42:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "25",
       "airport": {
