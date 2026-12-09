@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-09T03:53:18.945Z",
+  "fetched": "2026-12-09T04:03:10.232Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -105,30 +105,6 @@
       }
     },
     {
-      "id": "d-MK116-2026-12-09",
-      "kind": "departure",
-      "number": "MK116",
-      "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "Rodrigues",
-      "stops": [
-        "Rodrigues"
-      ],
-      "scheduled": "2026-12-09T07:00:00+04:00",
-      "estimated": null,
-      "actual": "2026-12-09T07:19:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
-      "belt": null,
-      "gate": "20",
-      "airport": {
-        "iata": "RRG",
-        "name": "Rodrigues",
-        "lat": -19.7577,
-        "lon": 63.361
-      }
-    },
-    {
       "id": "a-MK015-2026-12-09",
       "kind": "arrival",
       "number": "MK015",
@@ -156,6 +132,30 @@
       }
     },
     {
+      "id": "d-MK116-2026-12-09",
+      "kind": "departure",
+      "number": "MK116",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "Rodrigues",
+      "stops": [
+        "Rodrigues"
+      ],
+      "scheduled": "2026-12-09T07:29:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "RRG",
+        "name": "Rodrigues",
+        "lat": -19.7577,
+        "lon": 63.361
+      }
+    },
+    {
       "id": "d-MK118-2026-12-09",
       "kind": "departure",
       "number": "MK118",
@@ -166,10 +166,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-09T07:45:00+04:00",
-      "estimated": "2026-12-09T07:48:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-09T07:46:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -219,9 +219,9 @@
       ],
       "scheduled": "2026-12-09T07:55:00+04:00",
       "estimated": null,
-      "actual": "2026-12-09T07:47:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-09T07:53:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -318,8 +318,8 @@
       "scheduled": "2026-12-09T08:40:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "22",
       "airport": {
@@ -393,7 +393,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "16",
       "airport": {
