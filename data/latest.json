@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-10T06:53:09.311Z",
+  "fetched": "2026-12-10T07:03:10.510Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -555,10 +555,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-10T10:55:00+04:00",
-      "estimated": "2026-12-10T10:57:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-10T10:56:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -604,9 +604,9 @@
       ],
       "scheduled": "2026-12-10T11:00:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-10T11:01:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -631,7 +631,7 @@
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
-      "belt": "04",
+      "belt": "03",
       "gate": null,
       "airport": {
         "iata": "FCO",
@@ -754,7 +754,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "03",
+      "belt": "04-05",
       "gate": null,
       "airport": {
         "iata": "ORY",
