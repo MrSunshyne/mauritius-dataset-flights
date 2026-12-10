@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-10T05:03:09.312Z",
+  "fetched": "2026-12-10T05:13:16.488Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -261,10 +261,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-10T08:20:00+04:00",
-      "estimated": "2026-12-10T08:51:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-10T09:02:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "22",
       "airport": {
@@ -433,10 +433,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-10T09:00:00+04:00",
-      "estimated": "2026-12-10T08:59:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-10T09:10:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -678,7 +678,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "24",
       "airport": {
