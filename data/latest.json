@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-10T03:23:09.450Z",
+  "fetched": "2026-12-10T03:33:11.252Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -190,9 +190,9 @@
       ],
       "scheduled": "2026-12-10T07:50:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-10T07:30:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -510,7 +510,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "15",
       "airport": {
@@ -900,10 +900,10 @@
         "Delhi"
       ],
       "scheduled": "2026-12-10T14:05:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-10T14:02:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "05",
       "gate": null,
       "airport": {
