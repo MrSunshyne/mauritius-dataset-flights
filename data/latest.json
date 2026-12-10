@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-10T20:03:09.875Z",
+  "fetched": "2026-12-10T20:13:09.368Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -294,11 +294,11 @@
         "Zurich"
       ],
       "scheduled": "2026-12-11T07:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-11T10:28:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
+      "status": "delayed",
+      "statusText": "Delayed",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "ZRH",
@@ -566,12 +566,12 @@
         "Zurich"
       ],
       "scheduled": "2026-12-11T09:25:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-11T12:40:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": null,
-      "gate": null,
+      "gate": "26",
       "airport": {
         "iata": "ZRH",
         "name": "Zurich",
