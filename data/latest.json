@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-10T04:43:15.381Z",
+  "fetched": "2026-12-10T04:53:09.049Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -261,7 +261,7 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-10T08:20:00+04:00",
-      "estimated": "2026-12-10T08:40:00+04:00",
+      "estimated": "2026-12-10T08:51:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -286,9 +286,9 @@
       ],
       "scheduled": "2026-12-10T08:30:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-10T08:47:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -359,7 +359,7 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-10T08:40:00+04:00",
-      "estimated": "2026-12-10T08:32:00+04:00",
+      "estimated": "2026-12-10T08:44:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -702,7 +702,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -779,7 +779,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
