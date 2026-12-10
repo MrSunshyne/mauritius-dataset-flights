@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-10T04:23:11.158Z",
+  "fetched": "2026-12-10T04:33:09.264Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -143,7 +143,7 @@
       "actual": "2026-12-10T08:08:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
-      "belt": "05",
+      "belt": "03",
       "gate": null,
       "airport": {
         "iata": "GVA",
@@ -213,10 +213,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-10T08:00:00+04:00",
-      "estimated": "2026-12-10T08:16:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-10T08:28:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -238,9 +238,9 @@
       ],
       "scheduled": "2026-12-10T08:10:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-10T08:29:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -335,10 +335,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-10T08:35:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-10T08:30:00+04:00",
       "actual": null,
-      "status": "gate-closed",
-      "statusText": "Closed",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -926,10 +926,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-10T14:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-10T14:15:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "02-03",
       "gate": null,
       "airport": {
