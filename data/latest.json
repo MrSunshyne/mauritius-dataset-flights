@@ -1,34 +1,10 @@
 {
-  "fetched": "2026-12-10T00:03:21.699Z",
+  "fetched": "2026-12-10T00:13:09.050Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
   ],
   "flights": [
-    {
-      "id": "a-MK854-2026-12-10",
-      "kind": "arrival",
-      "number": "MK854",
-      "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "Johannesburg",
-      "stops": [
-        "Johannesburg"
-      ],
-      "scheduled": "2026-12-10T05:15:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "JNB",
-        "name": "Johannesburg",
-        "lat": -26.1401,
-        "lon": 28.2468
-      }
-    },
     {
       "id": "a-TK1176-2026-12-10",
       "kind": "arrival",
@@ -177,6 +153,30 @@
       }
     },
     {
+      "id": "a-MK059-2026-12-10",
+      "kind": "arrival",
+      "number": "MK059",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "Geneva",
+      "stops": [
+        "Geneva"
+      ],
+      "scheduled": "2026-12-10T07:40:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "GVA",
+        "name": "Geneva",
+        "lat": 46.2381,
+        "lon": 6.109
+      }
+    },
+    {
       "id": "d-MK118-2026-12-10",
       "kind": "departure",
       "number": "MK118",
@@ -272,30 +272,6 @@
         "name": "London Gatwick",
         "lat": 51.1487,
         "lon": -0.1857
-      }
-    },
-    {
-      "id": "d-UU103-2026-12-10",
-      "kind": "departure",
-      "number": "UU103",
-      "codeshares": [],
-      "airline": "Air Austral",
-      "city": "St Denis Reunion",
-      "stops": [
-        "St Denis Reunion"
-      ],
-      "scheduled": "2026-12-10T08:15:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "RUN",
-        "name": "St Denis, Réunion",
-        "lat": -20.8901,
-        "lon": 55.5189
       }
     },
     {
