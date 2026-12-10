@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-10T12:53:09.519Z",
+  "fetched": "2026-12-10T13:03:12.094Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -675,10 +675,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-10T11:40:00+04:00",
-      "estimated": "2026-12-10T16:44:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-10T16:51:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "15",
       "airport": {
@@ -1278,10 +1278,10 @@
         "Seychelles"
       ],
       "scheduled": "2026-12-10T16:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-10T16:55:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1304,8 +1304,8 @@
       "scheduled": "2026-12-10T17:05:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1378,8 +1378,8 @@
       "scheduled": "2026-12-10T17:15:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "16",
       "airport": {
