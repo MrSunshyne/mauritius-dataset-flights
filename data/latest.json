@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-10T13:53:21.139Z",
+  "fetched": "2026-12-10T14:03:09.661Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1730,7 +1730,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -1783,7 +1783,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -1804,10 +1804,10 @@
         "London Gatwick"
       ],
       "scheduled": "2026-12-10T22:05:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-11T00:10:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1833,7 +1833,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "25",
       "airport": {
