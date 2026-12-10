@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-10T01:53:18.601Z",
+  "fetched": "2026-12-10T02:03:11.109Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -20,7 +20,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "01",
+      "belt": "01-02",
       "gate": null,
       "airport": {
         "iata": "IST",
@@ -241,7 +241,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "02-03",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "LGW",
@@ -289,7 +289,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "01",
+      "belt": "06",
       "gate": null,
       "airport": {
         "iata": "BLR",
@@ -512,7 +512,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "26",
+      "gate": "15",
       "airport": {
         "iata": "PER",
         "name": "Perth",
