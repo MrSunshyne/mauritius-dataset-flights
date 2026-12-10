@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-10T12:13:10.395Z",
+  "fetched": "2026-12-10T12:23:09.248Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1054,10 +1054,10 @@
         "Antananarivo"
       ],
       "scheduled": "2026-12-10T15:50:00+04:00",
-      "estimated": "2026-12-10T16:03:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-10T16:14:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -1105,9 +1105,9 @@
       ],
       "scheduled": "2026-12-10T16:00:00+04:00",
       "estimated": null,
-      "actual": "2026-12-10T16:02:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-10T16:13:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -1128,7 +1128,7 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-10T16:15:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-10T16:30:00+04:00",
       "actual": null,
       "status": "boarding",
       "statusText": "Boarding",
@@ -1180,7 +1180,7 @@
         "Dubai"
       ],
       "scheduled": "2026-12-10T16:25:00+04:00",
-      "estimated": "2026-12-10T16:08:00+04:00",
+      "estimated": "2026-12-10T16:15:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -1204,10 +1204,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-10T16:25:00+04:00",
-      "estimated": "2026-12-10T16:17:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-10T16:18:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1256,8 +1256,8 @@
       "scheduled": "2026-12-10T16:35:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -1454,7 +1454,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
