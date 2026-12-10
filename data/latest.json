@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-10T10:03:16.066Z",
+  "fetched": "2026-12-10T10:13:08.627Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -901,10 +901,10 @@
       ],
       "scheduled": "2026-12-10T14:05:00+04:00",
       "estimated": null,
-      "actual": "2026-12-10T13:59:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
-      "belt": "05",
+      "actual": "2026-12-10T14:06:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
+      "belt": "04-05",
       "gate": null,
       "airport": {
         "iata": "DEL",
@@ -1281,7 +1281,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -1379,7 +1379,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "16",
       "airport": {
