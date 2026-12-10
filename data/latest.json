@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-10T19:03:09.542Z",
+  "fetched": "2026-12-10T19:13:22.534Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1907,7 +1907,7 @@
         "Kuala Lumpur"
       ],
       "scheduled": "2026-12-10T23:05:00+04:00",
-      "estimated": "2026-12-10T22:58:00+04:00",
+      "estimated": "2026-12-10T23:03:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
