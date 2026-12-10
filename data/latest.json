@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-10T07:53:11.999Z",
+  "fetched": "2026-12-10T08:03:12.666Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -627,10 +627,10 @@
         "Rome"
       ],
       "scheduled": "2026-12-10T11:25:00+04:00",
-      "estimated": "2026-12-10T11:53:00+04:00",
-      "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "estimated": null,
+      "actual": "2026-12-10T11:59:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -652,9 +652,9 @@
       ],
       "scheduled": "2026-12-10T11:40:00+04:00",
       "estimated": null,
-      "actual": "2026-12-10T11:47:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-10T11:52:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -751,9 +751,9 @@
       ],
       "scheduled": "2026-12-10T11:55:00+04:00",
       "estimated": null,
-      "actual": "2026-12-10T11:51:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-10T12:00:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04-05",
       "gate": null,
       "airport": {
