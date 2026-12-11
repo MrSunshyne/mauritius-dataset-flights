@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-11T14:43:10.439Z",
+  "fetched": "2026-12-11T14:53:12.245Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1540,10 +1540,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-11T18:15:00+04:00",
-      "estimated": "2026-12-11T18:40:00+04:00",
+      "estimated": "2026-12-11T18:46:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -1566,10 +1566,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-11T18:30:00+04:00",
-      "estimated": "2026-12-11T18:23:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-11T18:42:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1592,10 +1592,10 @@
         "Nairobi"
       ],
       "scheduled": "2026-12-11T18:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-11T18:46:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -1897,7 +1897,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "22-23",
       "airport": {
