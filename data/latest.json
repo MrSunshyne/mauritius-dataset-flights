@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-11T20:13:09.917Z",
+  "fetched": "2026-12-11T20:23:10.575Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -299,32 +299,6 @@
       }
     },
     {
-      "id": "a-AF470-2026-12-12",
-      "kind": "arrival",
-      "number": "AF470",
-      "codeshares": [
-        "MK933"
-      ],
-      "airline": "Air France",
-      "city": "Paris CDG",
-      "stops": [
-        "Paris CDG"
-      ],
-      "scheduled": "2026-12-12T08:20:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "CDG",
-        "name": "Paris CDG",
-        "lat": 49.009,
-        "lon": 2.5541
-      }
-    },
-    {
       "id": "d-4Y153-2026-12-12",
       "kind": "departure",
       "number": "4Y153",
@@ -370,6 +344,32 @@
         "name": "Bangalore",
         "lat": 13.1979,
         "lon": 77.7063
+      }
+    },
+    {
+      "id": "a-AF470-2026-12-12",
+      "kind": "arrival",
+      "number": "AF470",
+      "codeshares": [
+        "MK933"
+      ],
+      "airline": "Air France",
+      "city": "Paris CDG",
+      "stops": [
+        "Paris CDG"
+      ],
+      "scheduled": "2026-12-12T08:30:00+04:00",
+      "estimated": "2026-12-12T07:54:00+04:00",
+      "actual": null,
+      "status": "estimated",
+      "statusText": "Expected",
+      "belt": "04-05",
+      "gate": null,
+      "airport": {
+        "iata": "CDG",
+        "name": "Paris CDG",
+        "lat": 49.009,
+        "lon": 2.5541
       }
     },
     {
@@ -487,7 +487,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "02-03",
       "gate": null,
       "airport": {
         "iata": "DXB",
@@ -899,12 +899,12 @@
       "stops": [
         "Paris CDG"
       ],
-      "scheduled": "2026-12-12T13:35:00+04:00",
+      "scheduled": "2026-12-12T13:45:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "04-05",
       "gate": null,
       "airport": {
         "iata": "CDG",
@@ -1330,7 +1330,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "02-03",
       "gate": null,
       "airport": {
         "iata": "DXB",
