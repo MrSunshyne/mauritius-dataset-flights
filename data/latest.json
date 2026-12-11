@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-11T06:53:10.496Z",
+  "fetched": "2026-12-11T07:03:20.267Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -654,6 +654,31 @@
       }
     },
     {
+      "id": "d-AF473-2026-12-11",
+      "kind": "departure",
+      "number": "AF473",
+      "codeshares": [],
+      "airline": "Air France",
+      "city": "Nairobi",
+      "stops": [
+        "Nairobi",
+        "Paris CDG"
+      ],
+      "scheduled": "2026-12-11T10:35:00+04:00",
+      "estimated": "2026-12-11T20:30:00+04:00",
+      "actual": null,
+      "status": "estimated",
+      "statusText": "Check-in",
+      "belt": null,
+      "gate": "28",
+      "airport": {
+        "iata": "NBO",
+        "name": "Nairobi",
+        "lat": -1.3189,
+        "lon": 36.9282
+      }
+    },
+    {
       "id": "d-MK218-2026-12-11",
       "kind": "departure",
       "number": "MK218",
@@ -719,7 +744,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "04",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "LGW",
@@ -813,10 +838,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-11T12:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-11T12:37:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -890,7 +915,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1628,31 +1653,6 @@
         "name": "Johannesburg",
         "lat": -26.1401,
         "lon": 28.2468
-      }
-    },
-    {
-      "id": "d-AF473-2026-12-11",
-      "kind": "departure",
-      "number": "AF473",
-      "codeshares": [],
-      "airline": "Air France",
-      "city": "Nairobi",
-      "stops": [
-        "Nairobi",
-        "Paris CDG"
-      ],
-      "scheduled": "2026-12-11T20:30:00+04:00",
-      "estimated": "2026-12-11T20:30:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Check-in",
-      "belt": null,
-      "gate": "28",
-      "airport": {
-        "iata": "NBO",
-        "name": "Nairobi",
-        "lat": -1.3189,
-        "lon": 36.9282
       }
     },
     {
