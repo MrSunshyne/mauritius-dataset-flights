@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-11T15:23:13.893Z",
+  "fetched": "2026-12-11T15:33:10.455Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -665,10 +665,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-11T10:35:00+04:00",
-      "estimated": "2026-12-11T20:30:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Check-in",
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -1616,10 +1616,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-11T19:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-11T19:26:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1668,10 +1668,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-11T20:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-11T20:54:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
