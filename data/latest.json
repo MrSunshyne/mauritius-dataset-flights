@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-11T02:53:12.293Z",
+  "fetched": "2026-12-11T03:03:10.910Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -220,9 +220,9 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-11T07:25:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-11T08:10:00+04:00",
       "actual": null,
-      "status": "scheduled",
+      "status": "estimated",
       "statusText": "Check-in",
       "belt": null,
       "gate": "28",
@@ -1873,7 +1873,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "28",
+      "gate": "26",
       "airport": {
         "iata": "LGW",
         "name": "London Gatwick",
@@ -1950,7 +1950,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "26",
+      "gate": "28",
       "airport": {
         "iata": "CDG",
         "name": "Paris CDG",
