@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-11T04:23:11.851Z",
+  "fetched": "2026-12-11T04:28:55.261Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -220,10 +220,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-11T07:25:00+04:00",
-      "estimated": "2026-12-11T08:10:00+04:00",
+      "estimated": "2026-12-11T08:25:00+04:00",
       "actual": null,
-      "status": "gate-closed",
-      "statusText": "Closed",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "28",
       "airport": {
