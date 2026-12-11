@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-11T08:13:09.912Z",
+  "fetched": "2026-12-11T08:23:08.374Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -395,9 +395,9 @@
       ],
       "scheduled": "2026-12-11T08:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-11T12:08:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-11T12:12:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -568,10 +568,10 @@
         "Zurich"
       ],
       "scheduled": "2026-12-11T09:25:00+04:00",
-      "estimated": "2026-12-11T12:40:00+04:00",
+      "estimated": "2026-12-11T12:15:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -659,9 +659,9 @@
       "number": "AF473",
       "codeshares": [],
       "airline": "Air France",
-      "city": "Nairobi",
+      "city": "Paris CDG",
       "stops": [
-        "Nairobi",
+        "Paris CDG",
         "Paris CDG"
       ],
       "scheduled": "2026-12-11T10:35:00+04:00",
@@ -672,10 +672,10 @@
       "belt": null,
       "gate": "28",
       "airport": {
-        "iata": "NBO",
-        "name": "Nairobi",
-        "lat": -1.3189,
-        "lon": 36.9282
+        "iata": "CDG",
+        "name": "Paris CDG",
+        "lat": 49.009,
+        "lon": 2.5541
       }
     },
     {
@@ -862,10 +862,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-11T12:40:00+04:00",
-      "estimated": "2026-12-11T12:13:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-11T12:21:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -1089,7 +1089,7 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-11T15:45:00+04:00",
-      "estimated": "2026-12-11T15:36:00+04:00",
+      "estimated": "2026-12-11T15:52:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
