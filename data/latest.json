@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-11T13:53:10.290Z",
+  "fetched": "2026-12-11T14:03:09.121Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1516,10 +1516,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-11T17:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-11T18:01:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1540,9 +1540,9 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-11T18:15:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-11T18:40:00+04:00",
       "actual": null,
-      "status": "scheduled",
+      "status": "estimated",
       "statusText": "Check-in",
       "belt": null,
       "gate": "19",
@@ -1719,7 +1719,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -1769,7 +1769,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "24",
       "airport": {
