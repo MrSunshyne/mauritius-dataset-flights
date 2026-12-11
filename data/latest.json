@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-11T08:03:10.802Z",
+  "fetched": "2026-12-11T08:13:09.912Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -394,10 +394,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-11T08:30:00+04:00",
-      "estimated": "2026-12-11T12:04:00+04:00",
-      "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "estimated": null,
+      "actual": "2026-12-11T12:08:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -1089,10 +1089,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-11T15:45:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-11T15:36:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "04",
       "gate": null,
       "airport": {
