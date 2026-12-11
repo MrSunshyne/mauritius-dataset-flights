@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-11T18:53:13.846Z",
+  "fetched": "2026-12-11T19:03:13.131Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1796,7 +1796,7 @@
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
-      "belt": "05",
+      "belt": "01-02",
       "gate": null,
       "airport": {
         "iata": "BOM",
