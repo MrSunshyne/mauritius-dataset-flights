@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-11T00:03:11.774Z",
+  "fetched": "2026-12-11T00:13:10.627Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -45,10 +45,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-11T05:15:00+04:00",
-      "estimated": "2026-12-11T04:47:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "02",
       "gate": null,
       "airport": {
@@ -941,32 +941,6 @@
         "name": "Rodrigues",
         "lat": -19.7577,
         "lon": 63.361
-      }
-    },
-    {
-      "id": "a-MK749-2026-12-11",
-      "kind": "arrival",
-      "number": "MK749",
-      "codeshares": [
-        "AI6749"
-      ],
-      "airline": "Air Mauritius",
-      "city": "Mumbai",
-      "stops": [
-        "Mumbai"
-      ],
-      "scheduled": "2026-12-11T13:20:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "BOM",
-        "name": "Mumbai",
-        "lat": 19.0887,
-        "lon": 72.8679
       }
     },
     {
@@ -1917,6 +1891,32 @@
         "name": "Paris Orly",
         "lat": 48.7295,
         "lon": 2.359
+      }
+    },
+    {
+      "id": "a-MK749-2026-12-11",
+      "kind": "arrival",
+      "number": "MK749",
+      "codeshares": [
+        "AI6749"
+      ],
+      "airline": "Air Mauritius",
+      "city": "Mumbai",
+      "stops": [
+        "Mumbai"
+      ],
+      "scheduled": "2026-12-11T21:45:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "BOM",
+        "name": "Mumbai",
+        "lat": 19.0887,
+        "lon": 72.8679
       }
     },
     {
