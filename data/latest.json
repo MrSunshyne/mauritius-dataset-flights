@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-11T16:43:10.150Z",
+  "fetched": "2026-12-11T16:53:09.935Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -665,10 +665,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-11T10:35:00+04:00",
-      "estimated": "2026-12-11T20:35:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-11T20:50:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -1692,10 +1692,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-11T20:30:00+04:00",
-      "estimated": "2026-12-11T20:26:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-11T20:39:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -1768,8 +1768,8 @@
       "scheduled": "2026-12-11T21:40:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "24",
       "airport": {
