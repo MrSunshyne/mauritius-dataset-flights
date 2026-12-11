@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-11T04:53:09.809Z",
+  "fetched": "2026-12-11T05:03:11.539Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -466,7 +466,7 @@
         "Geneva"
       ],
       "scheduled": "2026-12-11T08:50:00+04:00",
-      "estimated": "2026-12-11T08:48:00+04:00",
+      "estimated": "2026-12-11T08:54:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -516,10 +516,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-11T09:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-11T08:52:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "15",
       "airport": {
@@ -543,9 +543,9 @@
       ],
       "scheduled": "2026-12-11T09:10:00+04:00",
       "estimated": null,
-      "actual": "2026-12-11T08:43:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-11T08:52:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "02-03",
       "gate": null,
       "airport": {
