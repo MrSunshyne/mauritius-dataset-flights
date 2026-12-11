@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-11T17:13:13.668Z",
+  "fetched": "2026-12-11T17:23:11.020Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1743,9 +1743,9 @@
       ],
       "scheduled": "2026-12-11T21:00:00+04:00",
       "estimated": null,
-      "actual": "2026-12-11T21:08:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-11T21:12:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1822,7 +1822,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -1873,7 +1873,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "26",
+      "gate": "15",
       "airport": {
         "iata": "LGW",
         "name": "London Gatwick",
@@ -1922,7 +1922,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
