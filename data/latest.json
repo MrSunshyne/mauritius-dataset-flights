@@ -1,34 +1,10 @@
 {
-  "fetched": "2026-12-12T01:13:09.790Z",
+  "fetched": "2026-12-12T01:23:08.873Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
   ],
   "flights": [
-    {
-      "id": "a-TK1176-2026-12-12",
-      "kind": "arrival",
-      "number": "TK1176",
-      "codeshares": [],
-      "airline": "Turkish Airlines",
-      "city": "Istanbul",
-      "stops": [
-        "Istanbul"
-      ],
-      "scheduled": "2026-12-12T06:15:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "IST",
-        "name": "Istanbul",
-        "lat": 41.2749,
-        "lon": 28.7321
-      }
-    },
     {
       "id": "a-DE2314-2026-12-12",
       "kind": "arrival",
@@ -51,6 +27,30 @@
         "name": "Frankfurt",
         "lat": 50.0267,
         "lon": 8.5584
+      }
+    },
+    {
+      "id": "a-TK1176-2026-12-12",
+      "kind": "arrival",
+      "number": "TK1176",
+      "codeshares": [],
+      "airline": "Turkish Airlines",
+      "city": "Istanbul",
+      "stops": [
+        "Istanbul"
+      ],
+      "scheduled": "2026-12-12T06:25:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "IST",
+        "name": "Istanbul",
+        "lat": 41.2749,
+        "lon": 28.7321
       }
     },
     {
@@ -948,10 +948,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-12T13:45:00+04:00",
-      "estimated": "2026-12-12T13:23:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "04-05",
       "gate": null,
       "airport": {
