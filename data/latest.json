@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-12T13:33:10.087Z",
+  "fetched": "2026-12-12T13:43:12.164Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1378,10 +1378,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-12T17:15:00+04:00",
-      "estimated": "2026-12-12T17:32:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-12T17:32:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -1710,7 +1710,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "18",
+      "gate": "17",
       "airport": {
         "iata": "ORY",
         "name": "Paris Orly",
@@ -1788,7 +1788,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1889,7 +1889,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "26",
       "airport": {
