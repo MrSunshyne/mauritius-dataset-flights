@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-12T10:43:08.156Z",
+  "fetched": "2026-12-12T10:53:10.117Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -955,10 +955,10 @@
         "Antananarivo"
       ],
       "scheduled": "2026-12-12T14:20:00+04:00",
-      "estimated": "2026-12-12T14:38:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-12T14:48:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "26",
       "airport": {
