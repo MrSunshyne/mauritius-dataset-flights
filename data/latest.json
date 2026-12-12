@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-12T00:53:16.595Z",
+  "fetched": "2026-12-12T01:03:21.847Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -284,7 +284,7 @@
       "stops": [
         "Istanbul"
       ],
-      "scheduled": "2026-12-12T08:00:00+04:00",
+      "scheduled": "2026-12-12T08:10:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
