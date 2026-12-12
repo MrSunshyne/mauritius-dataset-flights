@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-12T06:23:09.713Z",
+  "fetched": "2026-12-12T06:33:18.996Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -658,10 +658,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-12T10:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-12T10:49:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -682,10 +682,10 @@
         "Rome"
       ],
       "scheduled": "2026-12-12T11:25:00+04:00",
-      "estimated": "2026-12-12T11:45:00+04:00",
+      "estimated": "2026-12-12T11:53:00+04:00",
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -778,7 +778,7 @@
         "Paris Orly"
       ],
       "scheduled": "2026-12-12T11:55:00+04:00",
-      "estimated": "2026-12-12T12:05:00+04:00",
+      "estimated": "2026-12-12T12:12:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
@@ -852,7 +852,7 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-12T12:35:00+04:00",
-      "estimated": "2026-12-12T12:20:00+04:00",
+      "estimated": "2026-12-12T12:29:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
@@ -928,7 +928,7 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-12T13:45:00+04:00",
-      "estimated": "2026-12-12T13:20:00+04:00",
+      "estimated": "2026-12-12T13:32:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
@@ -981,7 +981,7 @@
         "Dubai"
       ],
       "scheduled": "2026-12-12T14:40:00+04:00",
-      "estimated": "2026-12-12T14:13:00+04:00",
+      "estimated": "2026-12-12T14:19:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
