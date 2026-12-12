@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-12T14:23:12.345Z",
+  "fetched": "2026-12-12T14:33:08.809Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1477,10 +1477,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-12T18:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-12T18:30:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -1503,7 +1503,7 @@
         "Dubai"
       ],
       "scheduled": "2026-12-12T18:30:00+04:00",
-      "estimated": "2026-12-12T18:14:00+04:00",
+      "estimated": "2026-12-12T18:22:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -1529,8 +1529,8 @@
       "scheduled": "2026-12-12T19:00:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "20",
       "airport": {
