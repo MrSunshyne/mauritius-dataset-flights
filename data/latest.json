@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-13T15:53:10.288Z",
+  "fetched": "2026-12-13T16:03:16.187Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1785,10 +1785,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-13T21:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-13T21:30:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -1814,7 +1814,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "16",
+      "gate": "17",
       "airport": {
         "iata": "ORY",
         "name": "Paris Orly",
