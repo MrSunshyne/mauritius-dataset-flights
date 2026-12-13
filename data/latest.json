@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-13T14:43:13.563Z",
+  "fetched": "2026-12-13T14:53:09.018Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1379,9 +1379,9 @@
       ],
       "scheduled": "2026-12-13T17:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-13T18:29:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-13T18:42:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1507,10 +1507,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-13T18:30:00+04:00",
-      "estimated": "2026-12-13T18:32:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-13T18:44:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -1609,10 +1609,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-13T19:10:00+04:00",
-      "estimated": "2026-12-13T18:50:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-13T18:51:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "03-04",
       "gate": null,
       "airport": {
@@ -1990,8 +1990,8 @@
       "scheduled": "2026-12-13T23:05:00+04:00",
       "estimated": "2026-12-14T00:05:00+04:00",
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": "01",
       "gate": null,
       "airport": {
