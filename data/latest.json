@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-12T23:53:09.739Z",
+  "fetched": "2026-12-13T00:03:20.185Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -153,6 +153,30 @@
         "name": "Mumbai",
         "lat": 19.0887,
         "lon": 72.8679
+      }
+    },
+    {
+      "id": "d-AF4107-2026-12-13",
+      "kind": "departure",
+      "number": "AF4107",
+      "codeshares": [],
+      "airline": "Air France",
+      "city": "Paris CDG",
+      "stops": [
+        "Paris CDG"
+      ],
+      "scheduled": "2026-12-13T07:00:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "CDG",
+        "name": "Paris CDG",
+        "lat": 49.009,
+        "lon": 2.5541
       }
     },
     {
@@ -325,6 +349,30 @@
         "name": "Rodrigues",
         "lat": -19.7577,
         "lon": 63.361
+      }
+    },
+    {
+      "id": "d-MK208-2026-12-13",
+      "kind": "departure",
+      "number": "MK208",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "St Denis Reunion",
+      "stops": [
+        "St Denis Reunion"
+      ],
+      "scheduled": "2026-12-13T08:40:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "RUN",
+        "name": "St Denis, Réunion",
+        "lat": -20.8901,
+        "lon": 55.5189
       }
     },
     {
@@ -599,6 +647,30 @@
       }
     },
     {
+      "id": "a-MK209-2026-12-13",
+      "kind": "arrival",
+      "number": "MK209",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "St Denis Reunion",
+      "stops": [
+        "St Denis Reunion"
+      ],
+      "scheduled": "2026-12-13T11:00:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "RUN",
+        "name": "St Denis, Réunion",
+        "lat": -20.8901,
+        "lon": 55.5189
+      }
+    },
+    {
       "id": "a-BA2065-2026-12-13",
       "kind": "arrival",
       "number": "BA2065",
@@ -781,6 +853,30 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-13T12:55:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "RUN",
+        "name": "St Denis, Réunion",
+        "lat": -20.8901,
+        "lon": 55.5189
+      }
+    },
+    {
+      "id": "d-MK228-2026-12-13",
+      "kind": "departure",
+      "number": "MK228",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "St Denis Reunion",
+      "stops": [
+        "St Denis Reunion"
+      ],
+      "scheduled": "2026-12-13T13:10:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
@@ -1005,6 +1101,30 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-13T15:25:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "RUN",
+        "name": "St Denis, Réunion",
+        "lat": -20.8901,
+        "lon": 55.5189
+      }
+    },
+    {
+      "id": "a-MK229-2026-12-13",
+      "kind": "arrival",
+      "number": "MK229",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "St Denis Reunion",
+      "stops": [
+        "St Denis Reunion"
+      ],
+      "scheduled": "2026-12-13T15:30:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
@@ -1717,6 +1837,31 @@
         "name": "Johannesburg",
         "lat": -26.1401,
         "lon": 28.2468
+      }
+    },
+    {
+      "id": "d-WK079-2026-12-13",
+      "kind": "departure",
+      "number": "WK079",
+      "codeshares": [],
+      "airline": "Edelweiss Air",
+      "city": "Seychelles",
+      "stops": [
+        "Seychelles",
+        "Zurich"
+      ],
+      "scheduled": "2026-12-13T19:25:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "SEZ",
+        "name": "Mahé, Seychelles",
+        "lat": -4.6743,
+        "lon": 55.5218
       }
     },
     {
