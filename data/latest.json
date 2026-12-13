@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-13T09:13:11.643Z",
+  "fetched": "2026-12-13T09:23:09.938Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -747,7 +747,7 @@
       "actual": "2026-12-13T12:52:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
-      "belt": "03",
+      "belt": "03-04",
       "gate": null,
       "airport": {
         "iata": "IST",
@@ -770,9 +770,9 @@
       ],
       "scheduled": "2026-12-13T13:10:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "actual": "2026-12-13T13:20:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -1251,7 +1251,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "17",
       "airport": {
@@ -1405,7 +1405,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "28",
       "airport": {
