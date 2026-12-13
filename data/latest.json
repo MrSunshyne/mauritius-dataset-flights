@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-13T03:53:08.878Z",
+  "fetched": "2026-12-13T04:03:09.924Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -167,10 +167,10 @@
         "London Gatwick"
       ],
       "scheduled": "2026-12-13T07:40:00+04:00",
-      "estimated": "2026-12-13T07:53:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-13T07:57:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "02-03",
       "gate": null,
       "airport": {
