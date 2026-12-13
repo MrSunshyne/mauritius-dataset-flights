@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-13T17:23:18.992Z",
+  "fetched": "2026-12-13T17:33:15.044Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1759,10 +1759,10 @@
         "London Gatwick"
       ],
       "scheduled": "2026-12-13T20:55:00+04:00",
-      "estimated": "2026-12-13T21:07:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-13T21:30:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "18",
       "airport": {
@@ -1785,10 +1785,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-13T21:00:00+04:00",
-      "estimated": "2026-12-13T21:30:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-13T21:28:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
