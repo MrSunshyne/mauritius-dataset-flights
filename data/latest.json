@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-13T17:09:30.701Z",
+  "fetched": "2026-12-13T17:13:09.180Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1715,7 +1715,7 @@
       "actual": "2026-12-13T20:30:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
