@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-14T18:33:20.184Z",
+  "fetched": "2026-12-14T18:43:10.218Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1813,10 +1813,10 @@
         "Perth"
       ],
       "scheduled": "2026-12-14T22:20:00+04:00",
-      "estimated": "2026-12-14T22:22:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-14T22:37:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "18",
       "airport": {
@@ -1895,8 +1895,8 @@
       "scheduled": "2026-12-14T22:50:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1917,10 +1917,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-14T22:55:00+04:00",
-      "estimated": "2026-12-14T22:40:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-14T22:38:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
