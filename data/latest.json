@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-14T04:43:10.420Z",
+  "fetched": "2026-12-14T04:53:17.164Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -339,7 +339,7 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-14T08:40:00+04:00",
-      "estimated": "2026-12-14T08:35:00+04:00",
+      "estimated": "2026-12-14T08:47:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -365,10 +365,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-14T08:50:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-14T08:50:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "22",
       "airport": {
@@ -389,10 +389,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-14T09:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-14T08:46:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -988,7 +988,7 @@
         "Jeddah"
       ],
       "scheduled": "2026-12-14T15:35:00+04:00",
-      "estimated": "2026-12-14T15:22:00+04:00",
+      "estimated": "2026-12-14T15:09:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
