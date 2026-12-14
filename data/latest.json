@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-14T09:13:13.156Z",
+  "fetched": "2026-12-14T09:23:12.253Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -840,7 +840,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "26",
+      "gate": "19",
       "airport": {
         "iata": "TNR",
         "name": "Antananarivo",
