@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-14T10:53:10.921Z",
+  "fetched": "2026-12-14T11:03:10.477Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -916,7 +916,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "24",
+      "gate": "28",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
@@ -964,8 +964,8 @@
       "scheduled": "2026-12-14T15:25:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -988,11 +988,11 @@
         "Jeddah"
       ],
       "scheduled": "2026-12-14T15:35:00+04:00",
-      "estimated": "2026-12-14T15:09:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
-      "belt": "01-02",
+      "estimated": null,
+      "actual": "2026-12-14T14:59:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "JED",
@@ -1193,7 +1193,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "28",
+      "gate": "16",
       "airport": {
         "iata": "JNB",
         "name": "Johannesburg",
