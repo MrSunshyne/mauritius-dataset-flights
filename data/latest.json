@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-14T13:53:12.595Z",
+  "fetched": "2026-12-14T14:03:09.687Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1313,9 +1313,9 @@
       ],
       "scheduled": "2026-12-14T17:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-14T17:43:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-14T17:54:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -1362,10 +1362,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-14T17:35:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-14T18:10:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1386,10 +1386,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-14T17:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-14T17:59:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1439,10 +1439,10 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-14T18:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-14T17:54:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -1668,7 +1668,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "19",
+      "gate": "16",
       "airport": {
         "iata": "IST",
         "name": "Istanbul",
@@ -1871,7 +1871,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "19",
+      "gate": "16",
       "airport": {
         "iata": "CDG",
         "name": "Paris CDG",
@@ -1944,7 +1944,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "17",
       "airport": {
