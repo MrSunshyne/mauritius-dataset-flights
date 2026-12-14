@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-14T14:53:11.867Z",
+  "fetched": "2026-12-14T15:03:10.505Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1539,7 +1539,7 @@
         "Nairobi"
       ],
       "scheduled": "2026-12-14T18:30:00+04:00",
-      "estimated": "2026-12-14T18:51:00+04:00",
+      "estimated": "2026-12-14T18:56:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -1563,10 +1563,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-14T19:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-14T19:01:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1589,10 +1589,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-14T19:10:00+04:00",
-      "estimated": "2026-12-14T18:46:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-14T18:59:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -1613,10 +1613,10 @@
         "Antananarivo"
       ],
       "scheduled": "2026-12-14T19:50:00+04:00",
-      "estimated": "2026-12-14T19:51:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-14T19:00:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -1818,7 +1818,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "26",
+      "gate": "18",
       "airport": {
         "iata": "PER",
         "name": "Perth",
