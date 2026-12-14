@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-14T11:53:12.298Z",
+  "fetched": "2026-12-14T12:03:09.515Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -911,10 +911,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-14T14:45:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-14T16:25:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -1086,10 +1086,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-14T16:15:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-14T15:54:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1190,8 +1190,8 @@
       "scheduled": "2026-12-14T16:45:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "16",
       "airport": {
