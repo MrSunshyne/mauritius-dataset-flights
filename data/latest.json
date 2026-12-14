@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-14T01:23:10.825Z",
+  "fetched": "2026-12-14T01:33:10.876Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -411,10 +411,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-14T09:10:00+04:00",
-      "estimated": "2026-12-14T08:48:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -534,10 +534,10 @@
         "Rome"
       ],
       "scheduled": "2026-12-14T11:25:00+04:00",
-      "estimated": "2026-12-14T11:55:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -606,10 +606,10 @@
         "Paris Orly"
       ],
       "scheduled": "2026-12-14T11:55:00+04:00",
-      "estimated": "2026-12-14T11:50:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -680,10 +680,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-14T12:40:00+04:00",
-      "estimated": "2026-12-14T12:18:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -780,10 +780,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-14T13:35:00+04:00",
-      "estimated": "2026-12-14T13:21:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "04-05",
       "gate": null,
       "airport": {
