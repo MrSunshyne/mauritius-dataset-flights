@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-14T14:23:11.676Z",
+  "fetched": "2026-12-14T14:33:10.827Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1513,10 +1513,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-14T18:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-14T18:25:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "18",
       "airport": {
@@ -1593,7 +1593,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "02",
+      "belt": "02-03",
       "gate": null,
       "airport": {
         "iata": "JNB",
@@ -1643,7 +1643,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -1717,7 +1717,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -1743,7 +1743,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -1921,7 +1921,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
