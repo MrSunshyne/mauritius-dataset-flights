@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-14T05:43:08.878Z",
+  "fetched": "2026-12-14T05:53:08.094Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -439,7 +439,7 @@
         "Bangalore"
       ],
       "scheduled": "2026-12-14T09:30:00+04:00",
-      "estimated": "2026-12-14T09:15:00+04:00",
+      "estimated": "2026-12-14T10:00:00+04:00",
       "actual": null,
       "status": "boarding",
       "statusText": "Boarding",
@@ -493,7 +493,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "28",
       "airport": {
