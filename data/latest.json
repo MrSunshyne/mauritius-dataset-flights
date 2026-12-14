@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-14T13:13:09.311Z",
+  "fetched": "2026-12-14T13:23:09.880Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1214,8 +1214,8 @@
       "scheduled": "2026-12-14T16:55:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1237,9 +1237,9 @@
       ],
       "scheduled": "2026-12-14T17:05:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "actual": "2026-12-14T17:12:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1287,9 +1287,9 @@
       ],
       "scheduled": "2026-12-14T17:10:00+04:00",
       "estimated": null,
-      "actual": "2026-12-14T17:11:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-14T17:16:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1339,9 +1339,9 @@
       ],
       "scheduled": "2026-12-14T17:35:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-14T17:19:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -1414,8 +1414,8 @@
       "scheduled": "2026-12-14T17:55:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -1518,7 +1518,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "17",
+      "gate": "18",
       "airport": {
         "iata": "DXB",
         "name": "Dubai",
@@ -1690,7 +1690,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "28",
       "airport": {
