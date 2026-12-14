@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-14T03:23:09.911Z",
+  "fetched": "2026-12-14T03:33:09.445Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -165,10 +165,10 @@
         "London Gatwick"
       ],
       "scheduled": "2026-12-14T07:40:00+04:00",
-      "estimated": "2026-12-14T08:13:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-14T07:28:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -191,8 +191,8 @@
       "scheduled": "2026-12-14T07:45:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "gate-closed",
+      "statusText": "Closed",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1312,10 +1312,10 @@
         "Nairobi"
       ],
       "scheduled": "2026-12-14T17:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-14T17:50:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -1539,10 +1539,10 @@
         "Nairobi"
       ],
       "scheduled": "2026-12-14T18:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-14T18:40:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": null,
       "gate": "16",
       "airport": {
