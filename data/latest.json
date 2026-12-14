@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-14T09:43:12.524Z",
+  "fetched": "2026-12-14T09:53:10.034Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -711,9 +711,9 @@
       ],
       "scheduled": "2026-12-14T12:55:00+04:00",
       "estimated": null,
-      "actual": "2026-12-14T13:38:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-14T13:44:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -1062,10 +1062,10 @@
         "Seychelles"
       ],
       "scheduled": "2026-12-14T16:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-14T16:15:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1165,7 +1165,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1239,7 +1239,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1341,7 +1341,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "24",
       "airport": {
