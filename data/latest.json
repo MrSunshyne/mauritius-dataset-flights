@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-14T03:33:09.445Z",
+  "fetched": "2026-12-14T03:43:15.613Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -141,10 +141,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-14T07:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-14T07:55:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -166,9 +166,9 @@
       ],
       "scheduled": "2026-12-14T07:40:00+04:00",
       "estimated": null,
-      "actual": "2026-12-14T07:28:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-14T07:35:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -189,10 +189,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-14T07:45:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-14T07:40:00+04:00",
       "actual": null,
-      "status": "gate-closed",
-      "statusText": "Closed",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -216,9 +216,9 @@
       ],
       "scheduled": "2026-12-14T07:50:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-14T07:40:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -242,7 +242,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -342,7 +342,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -760,10 +760,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-14T13:20:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-14T13:08:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "02",
       "gate": null,
       "airport": {
