@@ -1,34 +1,10 @@
 {
-  "fetched": "2026-12-15T15:53:10.772Z",
+  "fetched": "2026-12-15T16:03:08.839Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
   ],
   "flights": [
-    {
-      "id": "a-MK854-2026-12-15",
-      "kind": "arrival",
-      "number": "MK854",
-      "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "Johannesburg",
-      "stops": [
-        "Johannesburg"
-      ],
-      "scheduled": "2026-12-15T05:15:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": "01-02",
-      "gate": null,
-      "airport": {
-        "iata": "JNB",
-        "name": "Johannesburg",
-        "lat": -26.1401,
-        "lon": 28.2468
-      }
-    },
     {
       "id": "d-MK114-2026-12-15",
       "kind": "departure",
