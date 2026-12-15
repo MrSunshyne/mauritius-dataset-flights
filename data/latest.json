@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-15T09:03:11.242Z",
+  "fetched": "2026-12-15T09:13:11.023Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -780,7 +780,7 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-15T13:15:00+04:00",
-      "estimated": "2026-12-15T13:45:00+04:00",
+      "estimated": "2026-12-15T13:55:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Check-in",
