@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-15T05:33:14.471Z",
+  "fetched": "2026-12-15T05:43:10.117Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -311,10 +311,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-15T08:30:00+04:00",
-      "estimated": "2026-12-15T09:38:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-15T09:40:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -1106,10 +1106,10 @@
         "Perth"
       ],
       "scheduled": "2026-12-15T17:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-15T17:00:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "05",
       "gate": null,
       "airport": {
