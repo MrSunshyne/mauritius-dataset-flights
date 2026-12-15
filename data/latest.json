@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-15T01:23:10.357Z",
+  "fetched": "2026-12-15T01:33:09.355Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -462,10 +462,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-15T09:10:00+04:00",
-      "estimated": "2026-12-15T08:39:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -755,10 +755,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-15T12:35:00+04:00",
-      "estimated": "2026-12-15T12:30:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "02-03",
       "gate": null,
       "airport": {
