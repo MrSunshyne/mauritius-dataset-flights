@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-15T18:13:11.952Z",
+  "fetched": "2026-12-15T18:23:08.733Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1630,10 +1630,10 @@
         "London Gatwick"
       ],
       "scheduled": "2026-12-15T22:25:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-15T22:20:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -1656,7 +1656,7 @@
         "Dubai"
       ],
       "scheduled": "2026-12-15T22:30:00+04:00",
-      "estimated": "2026-12-15T22:10:00+04:00",
+      "estimated": "2026-12-15T22:15:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
