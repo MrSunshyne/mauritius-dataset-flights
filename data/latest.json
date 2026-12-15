@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-15T18:03:10.417Z",
+  "fetched": "2026-12-15T18:13:11.952Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1607,9 +1607,9 @@
       ],
       "scheduled": "2026-12-15T22:00:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "gate-closed",
-      "statusText": "Closed",
+      "actual": "2026-12-15T22:07:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -1656,10 +1656,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-15T22:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-15T22:10:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "22-23",
       "airport": {
@@ -1711,8 +1711,8 @@
       "scheduled": "2026-12-15T22:45:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "26",
       "airport": {
