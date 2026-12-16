@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-16T16:43:14.637Z",
+  "fetched": "2026-12-16T16:53:35.983Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1814,9 +1814,9 @@
       ],
       "scheduled": "2026-12-16T19:50:00+04:00",
       "estimated": null,
-      "actual": "2026-12-16T20:37:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-16T20:46:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "03-04",
       "gate": null,
       "airport": {
@@ -1863,10 +1863,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-16T20:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-16T20:43:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "18",
       "airport": {
@@ -1887,10 +1887,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-16T20:45:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-16T20:51:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -1963,10 +1963,10 @@
         "London Gatwick"
       ],
       "scheduled": "2026-12-16T21:15:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-16T20:51:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "16-15",
       "airport": {
@@ -2098,7 +2098,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "19",
       "airport": {
