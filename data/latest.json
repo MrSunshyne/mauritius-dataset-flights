@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-16T10:33:10.905Z",
+  "fetched": "2026-12-16T10:43:10.677Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1003,10 +1003,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-16T13:45:00+04:00",
-      "estimated": "2026-12-16T14:30:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-16T14:39:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1052,9 +1052,9 @@
       ],
       "scheduled": "2026-12-16T14:10:00+04:00",
       "estimated": null,
-      "actual": "2026-12-16T14:29:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-16T14:37:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1078,10 +1078,10 @@
         "Antananarivo"
       ],
       "scheduled": "2026-12-16T14:20:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-16T14:41:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -1410,7 +1410,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
