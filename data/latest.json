@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-16T00:53:09.806Z",
+  "fetched": "2026-12-16T01:03:11.753Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1617,6 +1617,32 @@
       }
     },
     {
+      "id": "d-SV482-2026-12-16",
+      "kind": "departure",
+      "number": "SV482",
+      "codeshares": [
+        "MK786"
+      ],
+      "airline": "Saudi Arabian Airline",
+      "city": "Jeddah",
+      "stops": [
+        "Jeddah"
+      ],
+      "scheduled": "2026-12-16T17:35:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "JED",
+        "name": "Jeddah",
+        "lat": 21.6802,
+        "lon": 39.1574
+      }
+    },
+    {
       "id": "a-UU108-2026-12-16",
       "kind": "arrival",
       "number": "UU108",
@@ -1689,32 +1715,6 @@
         "name": "Johannesburg",
         "lat": -26.1401,
         "lon": 28.2468
-      }
-    },
-    {
-      "id": "d-SV482-2026-12-16",
-      "kind": "departure",
-      "number": "SV482",
-      "codeshares": [
-        "MK786"
-      ],
-      "airline": "Saudi Arabian Airline",
-      "city": "Jeddah",
-      "stops": [
-        "Jeddah"
-      ],
-      "scheduled": "2026-12-16T17:45:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "JED",
-        "name": "Jeddah",
-        "lat": 21.6802,
-        "lon": 39.1574
       }
     },
     {
