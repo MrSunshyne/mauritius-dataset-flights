@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-16T15:43:09.029Z",
+  "fetched": "2026-12-16T15:53:16.190Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1739,10 +1739,10 @@
         "Nairobi"
       ],
       "scheduled": "2026-12-16T18:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-16T19:50:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -1865,8 +1865,8 @@
       "scheduled": "2026-12-16T20:30:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "18",
       "airport": {
@@ -1890,7 +1890,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "28",
       "airport": {
