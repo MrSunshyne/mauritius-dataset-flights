@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-16T01:53:10.536Z",
+  "fetched": "2026-12-16T02:03:09.053Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -40,7 +40,7 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-16T06:25:00+04:00",
-      "estimated": "2026-12-16T06:21:00+04:00",
+      "estimated": "2026-12-16T06:09:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
@@ -118,7 +118,7 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-16T06:55:00+04:00",
-      "estimated": "2026-12-16T06:36:00+04:00",
+      "estimated": "2026-12-16T06:23:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
@@ -242,7 +242,7 @@
         "Zurich"
       ],
       "scheduled": "2026-12-16T07:55:00+04:00",
-      "estimated": "2026-12-16T08:04:00+04:00",
+      "estimated": "2026-12-16T07:58:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
@@ -290,10 +290,10 @@
         "Bangalore"
       ],
       "scheduled": "2026-12-16T08:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-16T08:09:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -316,7 +316,7 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-16T08:30:00+04:00",
-      "estimated": "2026-12-16T08:19:00+04:00",
+      "estimated": "2026-12-16T08:26:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
@@ -441,7 +441,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -464,7 +464,7 @@
         "Dubai"
       ],
       "scheduled": "2026-12-16T09:10:00+04:00",
-      "estimated": "2026-12-16T09:06:00+04:00",
+      "estimated": "2026-12-16T08:59:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
@@ -709,7 +709,7 @@
         "London Gatwick"
       ],
       "scheduled": "2026-12-16T11:35:00+04:00",
-      "estimated": "2026-12-16T13:18:00+04:00",
+      "estimated": "2026-12-16T13:23:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
@@ -879,7 +879,7 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-16T12:40:00+04:00",
-      "estimated": "2026-12-16T12:15:00+04:00",
+      "estimated": "2026-12-16T12:38:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
