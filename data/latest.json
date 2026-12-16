@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-15T23:53:09.887Z",
+  "fetched": "2026-12-16T00:03:09.681Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -64,10 +64,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-16T05:15:00+04:00",
-      "estimated": "2026-12-16T04:45:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "01-02",
       "gate": null,
       "airport": {
@@ -927,11 +927,11 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-16T12:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-16T12:15:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
+      "status": "estimated",
+      "statusText": "Expected",
+      "belt": "02",
       "gate": null,
       "airport": {
         "iata": "IST",
@@ -2012,7 +2012,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "17",
       "airport": {
         "iata": "IST",
         "name": "Istanbul",
