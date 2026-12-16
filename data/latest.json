@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-16T15:33:11.242Z",
+  "fetched": "2026-12-16T15:43:09.029Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1839,10 +1839,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-16T20:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-16T21:13:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1944,7 +1944,7 @@
       "status": "estimated",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "24",
+      "gate": "18",
       "airport": {
         "iata": "DEL",
         "name": "Delhi",
@@ -2100,7 +2100,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "17",
+      "gate": "24",
       "airport": {
         "iata": "KUL",
         "name": "Kuala Lumpur",
