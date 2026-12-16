@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-16T18:53:15.987Z",
+  "fetched": "2026-12-16T19:03:09.367Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1989,10 +1989,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-16T21:50:00+04:00",
-      "estimated": "2026-12-16T23:04:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-16T22:58:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -2095,7 +2095,7 @@
         "Kuala Lumpur"
       ],
       "scheduled": "2026-12-16T22:50:00+04:00",
-      "estimated": "2026-12-16T22:48:00+04:00",
+      "estimated": "2026-12-16T22:56:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
