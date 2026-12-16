@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-16T15:03:12.621Z",
+  "fetched": "2026-12-16T15:13:11.313Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1487,7 +1487,7 @@
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
-      "belt": "01",
+      "belt": "03",
       "gate": null,
       "airport": {
         "iata": "NBO",
@@ -1813,7 +1813,7 @@
         "Antananarivo"
       ],
       "scheduled": "2026-12-16T19:50:00+04:00",
-      "estimated": "2026-12-16T20:10:00+04:00",
+      "estimated": "2026-12-16T20:32:00+04:00",
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
