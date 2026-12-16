@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-16T12:53:15.182Z",
+  "fetched": "2026-12-16T13:03:15.839Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1281,10 +1281,10 @@
         "Addis Ababa"
       ],
       "scheduled": "2026-12-16T16:20:00+04:00",
-      "estimated": "2026-12-16T16:42:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-16T16:53:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -1359,8 +1359,8 @@
       "scheduled": "2026-12-16T16:35:00+04:00",
       "estimated": "2026-12-16T17:15:00+04:00",
       "actual": null,
-      "status": "gate-closed",
-      "statusText": "Closed",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1383,10 +1383,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-16T16:35:00+04:00",
-      "estimated": "2026-12-16T16:42:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-16T16:56:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "18",
       "airport": {
@@ -1457,10 +1457,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-16T17:10:00+04:00",
-      "estimated": "2026-12-16T17:05:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-16T17:02:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1866,7 +1866,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "17",
       "airport": {
