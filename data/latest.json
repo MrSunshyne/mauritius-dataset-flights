@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-16T04:33:10.570Z",
+  "fetched": "2026-12-16T04:43:10.459Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -317,9 +317,9 @@
       ],
       "scheduled": "2026-12-16T08:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-16T08:25:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-16T08:33:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -340,10 +340,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-16T08:35:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-16T08:42:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -364,10 +364,10 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-16T08:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-16T08:39:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "22",
       "airport": {
@@ -388,10 +388,10 @@
         "Vienna"
       ],
       "scheduled": "2026-12-16T08:40:00+04:00",
-      "estimated": "2026-12-16T08:23:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-16T08:42:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -416,8 +416,8 @@
       "scheduled": "2026-12-16T08:50:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -516,8 +516,8 @@
       "scheduled": "2026-12-16T09:30:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -709,7 +709,7 @@
         "London Gatwick"
       ],
       "scheduled": "2026-12-16T11:35:00+04:00",
-      "estimated": "2026-12-16T12:59:00+04:00",
+      "estimated": "2026-12-16T12:49:00+04:00",
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
