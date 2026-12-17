@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-17T01:03:10.288Z",
+  "fetched": "2026-12-17T01:13:08.092Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -653,7 +653,7 @@
       "stops": [
         "Paris CDG"
       ],
-      "scheduled": "2026-12-17T10:40:00+04:00",
+      "scheduled": "2026-12-17T10:35:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
@@ -1344,7 +1344,7 @@
       "stops": [
         "Johannesburg"
       ],
-      "scheduled": "2026-12-17T16:35:00+04:00",
+      "scheduled": "2026-12-17T16:45:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
