@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-17T04:53:11.502Z",
+  "fetched": "2026-12-17T05:03:28.038Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -385,7 +385,7 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-17T08:40:00+04:00",
-      "estimated": "2026-12-17T08:35:00+04:00",
+      "estimated": "2026-12-17T08:45:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -435,7 +435,7 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-17T08:50:00+04:00",
-      "estimated": "2026-12-17T08:44:00+04:00",
+      "estimated": "2026-12-17T08:59:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -485,10 +485,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-17T09:10:00+04:00",
-      "estimated": "2026-12-17T08:52:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-17T08:55:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -761,7 +761,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "19",
       "airport": {
