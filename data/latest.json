@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-17T12:23:18.704Z",
+  "fetched": "2026-12-17T12:33:13.682Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1081,10 +1081,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-17T15:40:00+04:00",
-      "estimated": "2026-12-17T16:00:00+04:00",
+      "estimated": "2026-12-17T16:25:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -1181,10 +1181,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-17T16:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-17T16:50:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -1232,9 +1232,9 @@
       ],
       "scheduled": "2026-12-17T16:20:00+04:00",
       "estimated": null,
-      "actual": "2026-12-17T16:20:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-17T16:25:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1281,10 +1281,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-17T16:25:00+04:00",
-      "estimated": "2026-12-17T16:28:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-17T16:29:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -1331,10 +1331,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-17T16:45:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-17T16:30:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -1357,8 +1357,8 @@
       "scheduled": "2026-12-17T16:55:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -1652,7 +1652,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
