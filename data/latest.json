@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-17T07:23:17.329Z",
+  "fetched": "2026-12-17T07:33:10.741Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -509,10 +509,10 @@
         "Bangalore"
       ],
       "scheduled": "2026-12-17T09:30:00+04:00",
-      "estimated": "2026-12-17T09:09:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-17T09:23:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -734,10 +734,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-17T11:40:00+04:00",
-      "estimated": "2026-12-17T11:39:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-17T11:31:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1007,10 +1007,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-17T15:15:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-17T17:15:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "01",
       "gate": null,
       "airport": {
