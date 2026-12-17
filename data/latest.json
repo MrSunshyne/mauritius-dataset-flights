@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-17T10:53:10.294Z",
+  "fetched": "2026-12-17T11:03:09.629Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -957,10 +957,10 @@
         "Antananarivo"
       ],
       "scheduled": "2026-12-17T14:20:00+04:00",
-      "estimated": "2026-12-17T14:45:00+04:00",
+      "estimated": "2026-12-17T15:01:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -1007,10 +1007,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-17T15:15:00+04:00",
-      "estimated": "2026-12-17T17:15:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-17T15:01:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -1031,10 +1031,10 @@
         "Delhi"
       ],
       "scheduled": "2026-12-17T15:15:00+04:00",
-      "estimated": "2026-12-17T15:02:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-17T15:01:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04",
       "gate": null,
       "airport": {
