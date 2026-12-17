@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-17T07:13:09.791Z",
+  "fetched": "2026-12-17T07:22:23.587Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -638,10 +638,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-17T10:35:00+04:00",
-      "estimated": "2026-12-17T11:04:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-17T11:16:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -784,8 +784,8 @@
       "scheduled": "2026-12-17T11:45:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -960,7 +960,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -1405,10 +1405,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-17T17:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-17T17:14:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "02-03",
       "gate": null,
       "airport": {
