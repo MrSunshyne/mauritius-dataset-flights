@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-17T04:43:16.768Z",
+  "fetched": "2026-12-17T04:53:11.502Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -288,9 +288,9 @@
       ],
       "scheduled": "2026-12-17T08:15:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "actual": "2026-12-17T08:47:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "18",
       "airport": {
@@ -337,10 +337,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-17T08:30:00+04:00",
-      "estimated": "2026-12-17T08:39:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-17T08:50:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -362,9 +362,9 @@
       ],
       "scheduled": "2026-12-17T08:35:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "actual": "2026-12-17T08:50:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -410,9 +410,9 @@
       ],
       "scheduled": "2026-12-17T08:40:00+04:00",
       "estimated": null,
-      "actual": "2026-12-17T08:35:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-17T08:51:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -435,10 +435,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-17T08:50:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-17T08:44:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "26",
       "airport": {
