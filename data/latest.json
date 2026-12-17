@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-17T04:23:10.092Z",
+  "fetched": "2026-12-17T04:33:20.377Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -190,7 +190,7 @@
       ],
       "scheduled": "2026-12-17T07:40:00+04:00",
       "estimated": null,
-      "actual": "2026-12-17T07:52:00+04:00",
+      "actual": "2026-12-17T07:58:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
       "belt": "02-03",
@@ -315,7 +315,7 @@
       "actual": "2026-12-17T08:13:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
-      "belt": "01",
+      "belt": "06",
       "gate": null,
       "airport": {
         "iata": "BLR",
@@ -461,8 +461,8 @@
       "scheduled": "2026-12-17T09:00:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -983,10 +983,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-17T14:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-17T14:30:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "02",
       "gate": null,
       "airport": {
