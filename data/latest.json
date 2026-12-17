@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-17T18:13:11.366Z",
+  "fetched": "2026-12-17T18:33:09.013Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1801,10 +1801,10 @@
         "Paris Orly"
       ],
       "scheduled": "2026-12-17T21:40:00+04:00",
-      "estimated": "2026-12-17T21:54:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-17T22:08:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1877,10 +1877,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-17T22:00:00+04:00",
-      "estimated": "2026-12-17T22:05:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-17T22:12:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -1901,10 +1901,10 @@
         "London Gatwick"
       ],
       "scheduled": "2026-12-17T22:25:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-17T22:24:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -1927,10 +1927,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-17T22:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-17T22:22:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "22-23",
       "airport": {
@@ -1982,8 +1982,8 @@
       "scheduled": "2026-12-17T22:45:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -2058,7 +2058,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "16",
       "airport": {
