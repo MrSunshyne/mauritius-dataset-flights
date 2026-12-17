@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-17T00:03:09.208Z",
+  "fetched": "2026-12-17T00:13:08.991Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -987,30 +987,6 @@
       }
     },
     {
-      "id": "a-MK745-2026-12-17",
-      "kind": "arrival",
-      "number": "MK745",
-      "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "Delhi",
-      "stops": [
-        "Delhi"
-      ],
-      "scheduled": "2026-12-17T14:20:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "DEL",
-        "name": "Delhi",
-        "lat": 28.5556,
-        "lon": 77.0952
-      }
-    },
-    {
       "id": "a-EK709-2026-12-17",
       "kind": "arrival",
       "number": "EK709",
@@ -1058,6 +1034,30 @@
         "name": "Johannesburg",
         "lat": -26.1401,
         "lon": 28.2468
+      }
+    },
+    {
+      "id": "a-MK745-2026-12-17",
+      "kind": "arrival",
+      "number": "MK745",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "Delhi",
+      "stops": [
+        "Delhi"
+      ],
+      "scheduled": "2026-12-17T15:15:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "DEL",
+        "name": "Delhi",
+        "lat": 28.5556,
+        "lon": 77.0952
       }
     },
     {
