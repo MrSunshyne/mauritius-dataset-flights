@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-17T10:13:13.116Z",
+  "fetched": "2026-12-17T10:23:13.750Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -987,7 +987,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "02",
+      "belt": "02-03",
       "gate": null,
       "airport": {
         "iata": "DXB",
@@ -1055,10 +1055,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-17T15:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-17T15:48:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
