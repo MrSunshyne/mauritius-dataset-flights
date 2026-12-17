@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-17T09:43:13.747Z",
+  "fetched": "2026-12-17T09:53:17.158Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -910,7 +910,7 @@
       "actual": "2026-12-17T13:17:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
-      "belt": "04",
+      "belt": "05",
       "gate": null,
       "airport": {
         "iata": "RUN",
@@ -1035,7 +1035,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "05",
+      "belt": "04",
       "gate": null,
       "airport": {
         "iata": "DEL",
@@ -1131,10 +1131,10 @@
         "Seychelles"
       ],
       "scheduled": "2026-12-17T16:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-17T15:59:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "02",
       "gate": null,
       "airport": {
