@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-17T05:03:28.038Z",
+  "fetched": "2026-12-17T05:13:10.473Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -385,10 +385,10 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-17T08:40:00+04:00",
-      "estimated": "2026-12-17T08:45:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-17T08:59:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "22",
       "airport": {
@@ -435,10 +435,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-17T08:50:00+04:00",
-      "estimated": "2026-12-17T08:59:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-17T09:08:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -486,9 +486,9 @@
       ],
       "scheduled": "2026-12-17T09:10:00+04:00",
       "estimated": null,
-      "actual": "2026-12-17T08:55:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-17T09:03:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -509,10 +509,10 @@
         "Bangalore"
       ],
       "scheduled": "2026-12-17T09:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-17T09:09:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "19",
       "airport": {
