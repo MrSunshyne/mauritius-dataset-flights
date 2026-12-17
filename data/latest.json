@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-17T01:23:10.916Z",
+  "fetched": "2026-12-17T01:33:47.482Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -323,32 +323,6 @@
       }
     },
     {
-      "id": "a-AF470-2026-12-17",
-      "kind": "arrival",
-      "number": "AF470",
-      "codeshares": [
-        "MK933"
-      ],
-      "airline": "Air France",
-      "city": "Paris CDG",
-      "stops": [
-        "Paris CDG"
-      ],
-      "scheduled": "2026-12-17T08:20:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "CDG",
-        "name": "Paris CDG",
-        "lat": 49.009,
-        "lon": 2.5541
-      }
-    },
-    {
       "id": "a-6E1861-2026-12-17",
       "kind": "arrival",
       "number": "6E1861",
@@ -370,6 +344,32 @@
         "name": "Bangalore",
         "lat": 13.1979,
         "lon": 77.7063
+      }
+    },
+    {
+      "id": "a-AF470-2026-12-17",
+      "kind": "arrival",
+      "number": "AF470",
+      "codeshares": [
+        "MK933"
+      ],
+      "airline": "Air France",
+      "city": "Paris CDG",
+      "stops": [
+        "Paris CDG"
+      ],
+      "scheduled": "2026-12-17T08:30:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "CDG",
+        "name": "Paris CDG",
+        "lat": 49.009,
+        "lon": 2.5541
       }
     },
     {
@@ -507,10 +507,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-17T09:10:00+04:00",
-      "estimated": "2026-12-17T08:52:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -726,10 +726,10 @@
         "Rome"
       ],
       "scheduled": "2026-12-17T11:10:00+04:00",
-      "estimated": "2026-12-17T12:07:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -896,10 +896,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-17T12:35:00+04:00",
-      "estimated": "2026-12-17T12:17:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "02-03",
       "gate": null,
       "airport": {
