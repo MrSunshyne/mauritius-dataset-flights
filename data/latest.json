@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-18T04:43:26.415Z",
+  "fetched": "2026-12-18T04:53:14.979Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -270,10 +270,10 @@
         "Zurich"
       ],
       "scheduled": "2026-12-18T07:55:00+04:00",
-      "estimated": "2026-12-18T08:41:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-18T08:50:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -368,10 +368,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-18T08:35:00+04:00",
-      "estimated": "2026-12-18T08:41:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-18T08:47:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -396,9 +396,9 @@
       ],
       "scheduled": "2026-12-18T08:40:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "actual": "2026-12-18T08:50:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -420,9 +420,9 @@
       ],
       "scheduled": "2026-12-18T08:40:00+04:00",
       "estimated": null,
-      "actual": "2026-12-18T08:40:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-18T08:46:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -469,10 +469,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-18T09:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-18T08:50:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -548,7 +548,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -1157,7 +1157,7 @@
         "Jeddah"
       ],
       "scheduled": "2026-12-18T15:35:00+04:00",
-      "estimated": "2026-12-18T15:29:00+04:00",
+      "estimated": "2026-12-18T15:34:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
