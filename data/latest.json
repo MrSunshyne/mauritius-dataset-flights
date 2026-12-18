@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-18T04:13:14.684Z",
+  "fetched": "2026-12-18T04:23:18.013Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -219,7 +219,7 @@
       ],
       "scheduled": "2026-12-18T07:45:00+04:00",
       "estimated": null,
-      "actual": "2026-12-18T07:59:00+04:00",
+      "actual": "2026-12-18T08:02:00+04:00",
       "status": "departed",
       "statusText": "Take Off",
       "belt": null,
@@ -294,7 +294,7 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-18T08:15:00+04:00",
-      "estimated": "2026-12-18T08:10:00+04:00",
+      "estimated": "2026-12-18T08:17:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -319,9 +319,9 @@
       ],
       "scheduled": "2026-12-18T08:30:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-18T08:12:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -397,8 +397,8 @@
       "scheduled": "2026-12-18T08:40:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -572,7 +572,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "18",
       "airport": {
@@ -1035,10 +1035,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-18T14:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-18T14:09:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "02-03",
       "gate": null,
       "airport": {
