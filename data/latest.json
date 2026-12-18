@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-18T05:13:14.662Z",
+  "fetched": "2026-12-18T05:23:15.170Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -445,10 +445,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-18T08:50:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-18T09:12:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "22",
       "airport": {
@@ -496,9 +496,9 @@
       ],
       "scheduled": "2026-12-18T09:10:00+04:00",
       "estimated": null,
-      "actual": "2026-12-18T08:59:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-18T09:16:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -519,7 +519,7 @@
         "Geneva"
       ],
       "scheduled": "2026-12-18T09:20:00+04:00",
-      "estimated": "2026-12-18T09:07:00+04:00",
+      "estimated": "2026-12-18T09:18:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -766,7 +766,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -816,7 +816,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
