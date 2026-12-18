@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-18T07:03:12.159Z",
+  "fetched": "2026-12-18T07:13:15.095Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -692,9 +692,9 @@
       ],
       "scheduled": "2026-12-18T11:00:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-18T11:08:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "02",
       "gate": null,
       "airport": {
@@ -837,10 +837,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-18T12:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-18T12:43:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1760,7 +1760,7 @@
       "status": "delayed",
       "statusText": "Delayed",
       "belt": null,
-      "gate": "17",
+      "gate": "28",
       "airport": {
         "iata": "NBO",
         "name": "Nairobi",
@@ -1982,7 +1982,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "28",
+      "gate": "24",
       "airport": {
         "iata": "ORY",
         "name": "Paris Orly",
@@ -2111,7 +2111,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "24",
+      "gate": "28",
       "airport": {
         "iata": "CDG",
         "name": "Paris CDG",
