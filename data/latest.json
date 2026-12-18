@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-18T19:33:17.924Z",
+  "fetched": "2026-12-18T19:43:13.695Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -985,11 +985,11 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-18T14:00:00+04:00",
-      "estimated": "2026-12-18T23:50:00+04:00",
+      "estimated": "2026-12-18T23:57:00+04:00",
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
-      "belt": "05",
+      "belt": "04",
       "gate": null,
       "airport": {
         "iata": "RUN",
@@ -1061,8 +1061,8 @@
       "scheduled": "2026-12-18T14:45:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "cancelled",
+      "statusText": "Cancelled",
       "belt": null,
       "gate": "26",
       "airport": {
