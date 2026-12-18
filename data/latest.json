@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-18T11:33:12.294Z",
+  "fetched": "2026-12-18T11:43:14.687Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -985,10 +985,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-18T14:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-18T14:00:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -1010,9 +1010,9 @@
       ],
       "scheduled": "2026-12-18T14:10:00+04:00",
       "estimated": null,
-      "actual": "2026-12-18T15:21:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-18T15:33:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -1108,9 +1108,9 @@
       ],
       "scheduled": "2026-12-18T15:20:00+04:00",
       "estimated": null,
-      "actual": "2026-12-18T15:19:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -1131,10 +1131,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-18T15:20:00+04:00",
-      "estimated": "2026-12-18T15:23:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-18T15:33:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -1181,10 +1181,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-18T15:40:00+04:00",
-      "estimated": "2026-12-18T15:41:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-18T15:39:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1207,10 +1207,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-18T15:45:00+04:00",
-      "estimated": "2026-12-18T15:53:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-18T15:41:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "02",
       "gate": null,
       "airport": {
@@ -1259,8 +1259,8 @@
       "scheduled": "2026-12-18T16:00:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "cancelled",
+      "statusText": "Cancelled",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -1335,8 +1335,8 @@
       "scheduled": "2026-12-18T16:25:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
       "gate": "22-23",
       "airport": {
@@ -1507,8 +1507,8 @@
       "scheduled": "2026-12-18T17:15:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "cancelled",
+      "statusText": "Cancelled",
       "belt": null,
       "gate": "19",
       "airport": {
