@@ -1,34 +1,10 @@
 {
-  "fetched": "2026-12-18T00:23:08.892Z",
+  "fetched": "2026-12-18T00:33:13.888Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
   ],
   "flights": [
-    {
-      "id": "a-MK155-2026-12-18",
-      "kind": "arrival",
-      "number": "MK155",
-      "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "Rodrigues",
-      "stops": [
-        "Rodrigues"
-      ],
-      "scheduled": "2026-12-18T01:10:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "RRG",
-        "name": "Rodrigues",
-        "lat": -19.7577,
-        "lon": 63.361
-      }
-    },
     {
       "id": "a-KQ274-2026-12-18",
       "kind": "arrival",
