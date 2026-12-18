@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-18T07:23:13.411Z",
+  "fetched": "2026-12-18T07:33:15.359Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1982,7 +1982,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "24",
+      "gate": "28",
       "airport": {
         "iata": "ORY",
         "name": "Paris Orly",
@@ -2111,7 +2111,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "28",
+      "gate": "24",
       "airport": {
         "iata": "CDG",
         "name": "Paris CDG",
