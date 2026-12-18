@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-18T06:23:14.281Z",
+  "fetched": "2026-12-18T06:33:07.904Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -617,7 +617,7 @@
         "Vienna"
       ],
       "scheduled": "2026-12-18T10:20:00+04:00",
-      "estimated": "2026-12-18T10:21:00+04:00",
+      "estimated": "2026-12-18T10:24:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -666,9 +666,9 @@
       ],
       "scheduled": "2026-12-18T10:35:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "actual": "2026-12-18T10:28:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -2058,7 +2058,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "24",
+      "gate": "17",
       "airport": {
         "iata": "LGW",
         "name": "London Gatwick",
@@ -2111,7 +2111,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "17",
+      "gate": "24",
       "airport": {
         "iata": "CDG",
         "name": "Paris CDG",
