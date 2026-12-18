@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-18T12:33:19.255Z",
+  "fetched": "2026-12-18T12:43:14.727Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1258,9 +1258,9 @@
       ],
       "scheduled": "2026-12-18T16:00:00+04:00",
       "estimated": null,
-      "actual": "2026-12-18T16:26:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-18T16:35:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -1281,7 +1281,7 @@
         "Addis Ababa"
       ],
       "scheduled": "2026-12-18T16:20:00+04:00",
-      "estimated": "2026-12-18T16:19:00+04:00",
+      "estimated": "2026-12-18T16:33:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
