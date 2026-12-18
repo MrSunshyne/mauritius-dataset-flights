@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-18T07:19:19.295Z",
+  "fetched": "2026-12-18T07:23:13.411Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -765,8 +765,8 @@
       "scheduled": "2026-12-18T11:45:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -2111,7 +2111,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "24",
+      "gate": "28",
       "airport": {
         "iata": "CDG",
         "name": "Paris CDG",
