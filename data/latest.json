@@ -1,10 +1,34 @@
 {
-  "fetched": "2026-12-18T20:03:14.876Z",
+  "fetched": "2026-12-18T20:13:16.981Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
   ],
   "flights": [
+    {
+      "id": "d-UU131-2026-12-19",
+      "kind": "departure",
+      "number": "UU131",
+      "codeshares": [],
+      "airline": "Air Austral",
+      "city": "St Denis Reunion",
+      "stops": [
+        "St Denis Reunion"
+      ],
+      "scheduled": "2026-12-19T00:05:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": "19",
+      "airport": {
+        "iata": "RUN",
+        "name": "St Denis, Réunion",
+        "lat": -20.8901,
+        "lon": 55.5189
+      }
+    },
     {
       "id": "a-MK155-2026-12-19",
       "kind": "arrival",
