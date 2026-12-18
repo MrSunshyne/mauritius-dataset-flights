@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-18T02:03:20.583Z",
+  "fetched": "2026-12-18T02:13:12.502Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -71,7 +71,7 @@
         "Nairobi"
       ],
       "scheduled": "2026-12-18T05:35:00+04:00",
-      "estimated": "2026-12-18T05:56:00+04:00",
+      "estimated": "2026-12-18T06:00:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -95,10 +95,10 @@
         "Perth"
       ],
       "scheduled": "2026-12-18T05:40:00+04:00",
-      "estimated": "2026-12-18T05:58:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-18T06:04:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -274,7 +274,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "03",
+      "belt": "04",
       "gate": null,
       "airport": {
         "iata": "ZRH",
@@ -348,7 +348,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "04-05",
+      "belt": "05",
       "gate": null,
       "airport": {
         "iata": "CDG",
@@ -572,7 +572,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "18",
       "airport": {
@@ -965,7 +965,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "04",
+      "belt": "03",
       "gate": null,
       "airport": {
         "iata": "BOM",
