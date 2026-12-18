@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-18T13:53:13.783Z",
+  "fetched": "2026-12-18T14:00:01.530Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1633,8 +1633,8 @@
       "scheduled": "2026-12-18T17:55:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1680,9 +1680,9 @@
       ],
       "scheduled": "2026-12-18T18:15:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-18T17:54:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -1731,8 +1731,8 @@
       "scheduled": "2026-12-18T18:30:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -1755,10 +1755,10 @@
         "Nairobi"
       ],
       "scheduled": "2026-12-18T18:30:00+04:00",
-      "estimated": "2026-12-18T18:40:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Check-in",
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -1906,7 +1906,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "19",
       "airport": {
