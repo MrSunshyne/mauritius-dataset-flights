@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-18T21:13:14.994Z",
+  "fetched": "2026-12-18T21:23:13.383Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -711,7 +711,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "05",
       "gate": null,
       "airport": {
         "iata": "FCO",
@@ -803,10 +803,10 @@
         "Paris Orly"
       ],
       "scheduled": "2026-12-19T11:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-19T12:11:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -2014,7 +2014,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "16",
       "airport": {
         "iata": "ORY",
         "name": "Paris Orly",
@@ -2114,7 +2114,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "28",
       "airport": {
         "iata": "FCO",
         "name": "Rome",
