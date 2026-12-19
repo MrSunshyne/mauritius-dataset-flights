@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-19T00:53:14.247Z",
+  "fetched": "2026-12-19T01:03:29.266Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -308,7 +308,7 @@
       "stops": [
         "Istanbul"
       ],
-      "scheduled": "2026-12-19T08:00:00+04:00",
+      "scheduled": "2026-12-19T08:10:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
@@ -1469,7 +1469,7 @@
       "stops": [
         "Johannesburg"
       ],
-      "scheduled": "2026-12-19T16:35:00+04:00",
+      "scheduled": "2026-12-19T16:45:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
