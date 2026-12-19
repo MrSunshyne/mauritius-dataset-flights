@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-19T13:23:12.991Z",
+  "fetched": "2026-12-19T13:33:11.806Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -41,7 +41,7 @@
       ],
       "scheduled": "2026-12-19T01:10:00+04:00",
       "estimated": null,
-      "actual": "2026-12-19T01:03:00+04:00",
+      "actual": "2026-12-19T00:57:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
       "belt": "06",
@@ -1519,9 +1519,9 @@
       ],
       "scheduled": "2026-12-19T17:05:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "actual": "2026-12-19T17:26:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1592,10 +1592,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-19T17:15:00+04:00",
-      "estimated": "2026-12-19T17:15:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-19T17:24:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1641,9 +1641,9 @@
       ],
       "scheduled": "2026-12-19T17:35:00+04:00",
       "estimated": null,
-      "actual": "2026-12-19T17:17:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-19T17:23:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1715,7 +1715,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "19",
       "airport": {
