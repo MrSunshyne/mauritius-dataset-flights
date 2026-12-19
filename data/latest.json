@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-19T04:33:12.114Z",
+  "fetched": "2026-12-19T04:43:13.156Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -335,8 +335,8 @@
       "scheduled": "2026-12-19T08:15:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -382,9 +382,9 @@
       ],
       "scheduled": "2026-12-19T08:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-19T08:25:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-19T08:39:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -455,7 +455,7 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-19T08:40:00+04:00",
-      "estimated": "2026-12-19T08:19:00+04:00",
+      "estimated": "2026-12-19T08:35:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -483,9 +483,9 @@
       ],
       "scheduled": "2026-12-19T08:40:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "actual": "2026-12-19T08:40:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "21",
       "airport": {
@@ -560,8 +560,8 @@
       "scheduled": "2026-12-19T09:10:00+04:00",
       "estimated": "2026-12-19T09:43:00+04:00",
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -585,9 +585,9 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
-      "gate": "24",
+      "gate": "19",
       "airport": {
         "iata": "BLR",
         "name": "Bangalore",
