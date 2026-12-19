@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-19T20:03:11.484Z",
+  "fetched": "2026-12-19T20:13:11.259Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -15,12 +15,12 @@
       "stops": [
         "Nairobi"
       ],
-      "scheduled": "2026-12-20T02:55:00+04:00",
+      "scheduled": "2026-12-20T03:20:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "NBO",
