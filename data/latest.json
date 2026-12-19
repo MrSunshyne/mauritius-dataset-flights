@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-19T10:33:27.223Z",
+  "fetched": "2026-12-19T10:43:13.389Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1102,10 +1102,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-19T14:40:00+04:00",
-      "estimated": "2026-12-19T14:31:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-19T14:34:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "02",
       "gate": null,
       "airport": {
@@ -1130,7 +1130,7 @@
       "actual": "2026-12-19T14:22:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
-      "belt": "03",
+      "belt": "04",
       "gate": null,
       "airport": {
         "iata": "ZRH",
@@ -1595,7 +1595,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "24",
       "airport": {
