@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-19T10:53:24.728Z",
+  "fetched": "2026-12-19T11:13:13.026Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1130,7 +1130,7 @@
       "actual": "2026-12-19T14:22:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
-      "belt": "04",
+      "belt": "03",
       "gate": null,
       "airport": {
         "iata": "ZRH",
@@ -1151,9 +1151,9 @@
       ],
       "scheduled": "2026-12-19T15:15:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-19T15:10:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1176,8 +1176,8 @@
       "scheduled": "2026-12-19T15:15:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "gate-closed",
+      "statusText": "Closed",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1224,8 +1224,8 @@
       "scheduled": "2026-12-19T15:35:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1347,7 +1347,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "26",
       "airport": {
