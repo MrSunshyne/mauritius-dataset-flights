@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-19T21:03:13.314Z",
+  "fetched": "2026-12-19T21:13:34.341Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -39,13 +39,13 @@
       "stops": [
         "Nairobi"
       ],
-      "scheduled": "2026-12-20T03:55:00+04:00",
+      "scheduled": "2026-12-20T04:10:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
-      "gate": null,
+      "gate": "24",
       "airport": {
         "iata": "NBO",
         "name": "Nairobi",
@@ -1336,7 +1336,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "19",
       "airport": {
         "iata": "JNB",
         "name": "Johannesburg",
