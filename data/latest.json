@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-19T01:03:29.266Z",
+  "fetched": "2026-12-19T01:13:14.583Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -656,7 +656,7 @@
       "stops": [
         "Paris CDG"
       ],
-      "scheduled": "2026-12-19T10:40:00+04:00",
+      "scheduled": "2026-12-19T10:35:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
@@ -1025,10 +1025,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-19T13:45:00+04:00",
-      "estimated": "2026-12-19T13:25:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -1121,9 +1121,9 @@
       "number": "WK078",
       "codeshares": [],
       "airline": "Edelweiss Air",
-      "city": "Seychelles",
+      "city": "Zurich",
       "stops": [
-        "Seychelles"
+        "Zurich"
       ],
       "scheduled": "2026-12-19T14:50:00+04:00",
       "estimated": null,
@@ -1133,10 +1133,10 @@
       "belt": null,
       "gate": null,
       "airport": {
-        "iata": "SEZ",
-        "name": "Mahé, Seychelles",
-        "lat": -4.6743,
-        "lon": 55.5218
+        "iata": "ZRH",
+        "name": "Zurich",
+        "lat": 47.4581,
+        "lon": 8.5481
       }
     },
     {
