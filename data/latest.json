@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-19T08:13:12.147Z",
+  "fetched": "2026-12-19T08:23:31.938Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -755,10 +755,10 @@
         "Rome"
       ],
       "scheduled": "2026-12-19T11:25:00+04:00",
-      "estimated": "2026-12-19T12:33:00+04:00",
-      "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "estimated": null,
+      "actual": "2026-12-19T12:22:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -902,9 +902,9 @@
       ],
       "scheduled": "2026-12-19T12:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-19T12:10:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-19T12:13:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -925,10 +925,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-19T12:35:00+04:00",
-      "estimated": "2026-12-19T12:18:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-19T12:18:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1150,10 +1150,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-19T15:15:00+04:00",
-      "estimated": "2026-12-19T17:15:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1544,10 +1544,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-19T17:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-19T18:13:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "02-03",
       "gate": null,
       "airport": {
