@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-19T10:13:29.669Z",
+  "fetched": "2026-12-19T10:23:13.407Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1127,9 +1127,9 @@
       ],
       "scheduled": "2026-12-19T14:50:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-19T14:16:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -1246,10 +1246,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-19T15:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-19T15:50:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1296,10 +1296,10 @@
         "Seychelles"
       ],
       "scheduled": "2026-12-19T16:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-19T16:26:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "02",
       "gate": null,
       "airport": {
