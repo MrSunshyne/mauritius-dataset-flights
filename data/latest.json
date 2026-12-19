@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-19T22:53:12.479Z",
+  "fetched": "2026-12-19T23:03:32.303Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -421,7 +421,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "02-03",
       "gate": null,
       "airport": {
         "iata": "DXB",
