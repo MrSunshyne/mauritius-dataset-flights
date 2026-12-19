@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-19T01:33:12.135Z",
+  "fetched": "2026-12-19T01:43:11.102Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -41,9 +41,9 @@
       ],
       "scheduled": "2026-12-19T01:10:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-19T01:03:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -64,11 +64,11 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-19T06:25:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-19T06:25:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
+      "status": "estimated",
+      "statusText": "Expected",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "FRA",
@@ -88,10 +88,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-19T06:25:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-19T06:13:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -139,10 +139,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-19T06:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-19T06:40:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -187,10 +187,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-19T06:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-19T06:27:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -235,11 +235,11 @@
         "London Gatwick"
       ],
       "scheduled": "2026-12-19T07:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-19T07:25:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": "02",
+      "status": "estimated",
+      "statusText": "Expected",
+      "belt": "03",
       "gate": null,
       "airport": {
         "iata": "LGW",
@@ -262,7 +262,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -289,7 +289,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "03",
+      "belt": "06",
       "gate": null,
       "airport": {
         "iata": "RUN",
@@ -312,7 +312,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -336,7 +336,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -360,7 +360,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -407,11 +407,11 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-19T08:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-19T07:52:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
+      "status": "estimated",
+      "statusText": "Expected",
+      "belt": "04-05",
       "gate": null,
       "airport": {
         "iata": "CDG",
@@ -458,7 +458,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -511,7 +511,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "22",
       "airport": {
@@ -558,10 +558,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-19T09:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-19T09:43:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -610,7 +610,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "GVA",
@@ -755,10 +755,10 @@
         "Rome"
       ],
       "scheduled": "2026-12-19T11:25:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-19T12:22:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -851,10 +851,10 @@
         "Paris Orly"
       ],
       "scheduled": "2026-12-19T11:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-19T12:11:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -925,10 +925,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-19T12:35:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-19T12:18:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1025,10 +1025,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-19T13:45:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-19T13:25:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "04-05",
       "gate": null,
       "airport": {
