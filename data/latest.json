@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-19T15:53:16.480Z",
+  "fetched": "2026-12-19T16:03:12.779Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1816,7 +1816,7 @@
       "actual": "2026-12-19T19:04:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
-      "belt": "05",
+      "belt": "04-05",
       "gate": null,
       "airport": {
         "iata": "JNB",
@@ -1865,7 +1865,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "01",
+      "belt": "02-03",
       "gate": null,
       "airport": {
         "iata": "TNR",
@@ -1961,8 +1961,8 @@
       "scheduled": "2026-12-19T20:45:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "28",
       "airport": {
