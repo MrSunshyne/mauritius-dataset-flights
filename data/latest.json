@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-19T05:13:34.575Z",
+  "fetched": "2026-12-19T05:23:36.248Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -334,9 +334,9 @@
       ],
       "scheduled": "2026-12-19T08:15:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-19T09:16:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -532,10 +532,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-19T09:00:00+04:00",
-      "estimated": "2026-12-19T08:59:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-19T09:13:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "18",
       "airport": {
