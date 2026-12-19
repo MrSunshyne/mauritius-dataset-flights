@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-19T17:03:14.124Z",
+  "fetched": "2026-12-19T17:21:26.234Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1915,7 +1915,7 @@
       "actual": "2026-12-19T20:35:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -1959,10 +1959,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-19T20:45:00+04:00",
-      "estimated": "2026-12-19T20:49:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-19T21:06:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -1985,11 +1985,11 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-19T21:00:00+04:00",
-      "estimated": "2026-12-19T21:23:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
-      "belt": "06",
+      "estimated": null,
+      "actual": "2026-12-19T21:18:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -2039,7 +2039,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -2241,7 +2241,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
