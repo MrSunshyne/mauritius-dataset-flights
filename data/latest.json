@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-19T01:23:13.990Z",
+  "fetched": "2026-12-19T01:29:27.414Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -558,10 +558,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-19T09:10:00+04:00",
-      "estimated": "2026-12-19T09:43:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -755,10 +755,10 @@
         "Rome"
       ],
       "scheduled": "2026-12-19T11:25:00+04:00",
-      "estimated": "2026-12-19T12:22:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "05",
       "gate": null,
       "airport": {
