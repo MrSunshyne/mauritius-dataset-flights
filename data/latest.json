@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T21:13:13.762Z",
+  "fetched": "2026-12-20T21:23:12.360Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -542,7 +542,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "18",
+      "gate": "17",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
@@ -1610,7 +1610,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "18",
+      "gate": "17",
       "airport": {
         "iata": "SEZ",
         "name": "Mahé, Seychelles",
@@ -1856,7 +1856,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "18",
+      "gate": "17",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
@@ -2085,7 +2085,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "18",
+      "gate": "17",
       "airport": {
         "iata": "CDG",
         "name": "Paris CDG",
