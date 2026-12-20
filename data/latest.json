@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T05:53:11.847Z",
+  "fetched": "2026-12-20T06:03:14.215Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -438,10 +438,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-20T09:50:00+04:00",
-      "estimated": "2026-12-20T10:05:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-20T09:57:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -465,10 +465,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-20T10:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-20T09:58:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "15",
       "airport": {
@@ -489,10 +489,10 @@
         "Vienna"
       ],
       "scheduled": "2026-12-20T10:20:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-20T10:00:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -515,8 +515,8 @@
       "scheduled": "2026-12-20T10:35:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -635,10 +635,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-20T11:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-20T12:50:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -712,7 +712,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1402,10 +1402,10 @@
         "Perth"
       ],
       "scheduled": "2026-12-20T17:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-20T17:44:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "04",
       "gate": null,
       "airport": {
