@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T04:53:14.228Z",
+  "fetched": "2026-12-20T05:03:14.896Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -364,10 +364,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-20T09:00:00+04:00",
-      "estimated": "2026-12-20T08:43:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-20T08:55:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -932,10 +932,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-20T14:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-20T14:18:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -1078,7 +1078,7 @@
         "Jeddah"
       ],
       "scheduled": "2026-12-20T15:35:00+04:00",
-      "estimated": "2026-12-20T15:36:00+04:00",
+      "estimated": "2026-12-20T15:14:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
