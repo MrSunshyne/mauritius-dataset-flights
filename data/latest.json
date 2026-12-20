@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T01:43:13.931Z",
+  "fetched": "2026-12-20T01:53:01.137Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -470,7 +470,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "25",
+      "gate": "15",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
