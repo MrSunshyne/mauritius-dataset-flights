@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T15:33:12.029Z",
+  "fetched": "2026-12-20T15:43:16.084Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1228,10 +1228,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-20T16:20:00+04:00",
-      "estimated": "2026-12-20T19:38:00+04:00",
-      "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "estimated": null,
+      "actual": "2026-12-20T19:37:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1727,10 +1727,10 @@
         "Zurich"
       ],
       "scheduled": "2026-12-20T19:25:00+04:00",
-      "estimated": "2026-12-20T19:17:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-20T19:28:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -1752,9 +1752,9 @@
       ],
       "scheduled": "2026-12-20T19:50:00+04:00",
       "estimated": null,
-      "actual": "2026-12-20T19:27:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-20T19:36:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1854,7 +1854,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "19",
+      "gate": "16",
       "airport": {
         "iata": "LGW",
         "name": "London Gatwick",
@@ -1904,7 +1904,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "15",
+      "gate": "19",
       "airport": {
         "iata": "ORY",
         "name": "Paris Orly",
