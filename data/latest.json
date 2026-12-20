@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T13:03:15.052Z",
+  "fetched": "2026-12-20T13:13:14.319Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1478,10 +1478,10 @@
         "Jeddah"
       ],
       "scheduled": "2026-12-20T17:35:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-20T17:09:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -1554,8 +1554,8 @@
       "scheduled": "2026-12-20T17:55:00+04:00",
       "estimated": "2026-12-20T20:25:00+04:00",
       "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "status": "estimated",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
