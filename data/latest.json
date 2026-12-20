@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T23:03:14.300Z",
+  "fetched": "2026-12-20T23:13:14.448Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -65,9 +65,9 @@
       ],
       "scheduled": "2026-12-21T02:25:00+04:00",
       "estimated": null,
-      "actual": "2026-12-21T02:59:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-21T03:04:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": null,
       "gate": null,
       "airport": {
@@ -508,11 +508,11 @@
         "Dubai"
       ],
       "scheduled": "2026-12-21T09:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-21T09:02:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
+      "status": "estimated",
+      "statusText": "Expected",
+      "belt": "02-03",
       "gate": null,
       "airport": {
         "iata": "DXB",
@@ -1285,7 +1285,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "22-23",
       "airport": {
         "iata": "DXB",
         "name": "Dubai",
