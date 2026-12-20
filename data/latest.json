@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T11:53:16.532Z",
+  "fetched": "2026-12-20T12:03:13.976Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1108,7 +1108,7 @@
       "actual": "2026-12-20T15:50:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
-      "belt": "03",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "JNB",
