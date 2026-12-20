@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T01:03:14.658Z",
+  "fetched": "2026-12-20T01:13:13.576Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -17,9 +17,9 @@
       ],
       "scheduled": "2026-12-20T03:20:00+04:00",
       "estimated": null,
-      "actual": "2026-12-20T03:20:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -530,6 +530,30 @@
       }
     },
     {
+      "id": "d-AF473-2026-12-20",
+      "kind": "departure",
+      "number": "AF473",
+      "codeshares": [],
+      "airline": "Air France",
+      "city": "Paris CDG",
+      "stops": [
+        "Paris CDG"
+      ],
+      "scheduled": "2026-12-20T10:35:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "CDG",
+        "name": "Paris CDG",
+        "lat": 49.009,
+        "lon": 2.5541
+      }
+    },
+    {
       "id": "d-MK122-2026-12-20",
       "kind": "departure",
       "number": "MK122",
@@ -551,30 +575,6 @@
         "name": "Rodrigues",
         "lat": -19.7577,
         "lon": 63.361
-      }
-    },
-    {
-      "id": "d-AF473-2026-12-20",
-      "kind": "departure",
-      "number": "AF473",
-      "codeshares": [],
-      "airline": "Air France",
-      "city": "Paris CDG",
-      "stops": [
-        "Paris CDG"
-      ],
-      "scheduled": "2026-12-20T10:40:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "CDG",
-        "name": "Paris CDG",
-        "lat": 49.009,
-        "lon": 2.5541
       }
     },
     {
