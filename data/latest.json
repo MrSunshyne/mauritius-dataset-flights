@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T21:23:12.360Z",
+  "fetched": "2026-12-20T21:43:13.299Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -40,10 +40,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-21T01:00:00+04:00",
-      "estimated": "2026-12-21T01:45:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-21T01:38:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": null,
       "gate": null,
       "airport": {
@@ -102,6 +102,30 @@
         "name": "Paris CDG",
         "lat": 49.009,
         "lon": 2.5541
+      }
+    },
+    {
+      "id": "a-MK844-2026-12-21",
+      "kind": "arrival",
+      "number": "MK844",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "Cape Town",
+      "stops": [
+        "Cape Town"
+      ],
+      "scheduled": "2026-12-21T06:40:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": "01",
+      "gate": null,
+      "airport": {
+        "iata": "CPT",
+        "name": "Cape Town",
+        "lat": -33.974,
+        "lon": 18.6043
       }
     },
     {
@@ -639,7 +663,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "05",
       "gate": null,
       "airport": {
         "iata": "FCO",
@@ -2008,7 +2032,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "15",
       "airport": {
         "iata": "FCO",
         "name": "Rome",
