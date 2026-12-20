@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T02:43:14.857Z",
+  "fetched": "2026-12-20T02:53:14.277Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -95,7 +95,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "02-03",
+      "belt": "03-04",
       "gate": null,
       "airport": {
         "iata": "CDG",
@@ -116,9 +116,9 @@
       ],
       "scheduled": "2026-12-20T06:55:00+04:00",
       "estimated": null,
-      "actual": "2026-12-20T06:37:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-20T06:45:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -143,7 +143,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "01",
+      "belt": "01-02",
       "gate": null,
       "airport": {
         "iata": "LGW",
@@ -266,7 +266,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -540,7 +540,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
