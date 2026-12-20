@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T13:53:28.542Z",
+  "fetched": "2026-12-20T14:03:14.209Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -537,10 +537,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-20T10:35:00+04:00",
-      "estimated": "2026-12-20T11:15:00+04:00",
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "estimated": null,
+      "actual": "2026-12-20T11:43:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -659,10 +659,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-20T11:45:00+04:00",
-      "estimated": null,
-      "actual": "2026-12-20T11:43:00+04:00",
-      "status": "departed",
-      "statusText": "Take Off",
+      "estimated": "2026-12-20T11:43:00+04:00",
+      "actual": null,
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1403,9 +1403,9 @@
       ],
       "scheduled": "2026-12-20T17:10:00+04:00",
       "estimated": null,
-      "actual": "2026-12-20T17:49:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-20T17:57:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1528,10 +1528,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-20T17:50:00+04:00",
-      "estimated": "2026-12-20T17:45:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-20T18:00:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1751,10 +1751,10 @@
         "Antananarivo"
       ],
       "scheduled": "2026-12-20T19:50:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-20T19:24:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1852,7 +1852,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -1902,7 +1902,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "15",
       "airport": {
