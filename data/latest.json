@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T15:13:13.112Z",
+  "fetched": "2026-12-20T15:23:12.763Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1727,10 +1727,10 @@
         "Zurich"
       ],
       "scheduled": "2026-12-20T19:25:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-20T19:17:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "16",
       "airport": {
