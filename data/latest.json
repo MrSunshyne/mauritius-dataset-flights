@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T06:33:31.616Z",
+  "fetched": "2026-12-20T06:43:11.884Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -687,7 +687,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "03",
+      "belt": "03-04",
       "gate": null,
       "airport": {
         "iata": "ORY",
