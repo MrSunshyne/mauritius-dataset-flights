@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T20:53:14.444Z",
+  "fetched": "2026-12-20T21:03:13.954Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -30,6 +30,30 @@
       }
     },
     {
+      "id": "a-MK145.-2026-12-21",
+      "kind": "arrival",
+      "number": "MK145.",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "Rodrigues",
+      "stops": [
+        "Rodrigues"
+      ],
+      "scheduled": "2026-12-21T01:00:00+04:00",
+      "estimated": "2026-12-21T01:45:00+04:00",
+      "actual": null,
+      "status": "estimated",
+      "statusText": "Expected",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "RRG",
+        "name": "Rodrigues",
+        "lat": -19.7577,
+        "lon": 63.361
+      }
+    },
+    {
       "id": "a-DE2314-2026-12-21",
       "kind": "arrival",
       "number": "DE2314",
@@ -44,7 +68,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "04",
       "gate": null,
       "airport": {
         "iata": "FRA",
@@ -71,7 +95,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "02-03",
       "gate": null,
       "airport": {
         "iata": "CDG",
@@ -91,10 +115,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-21T06:55:00+04:00",
-      "estimated": "2026-12-21T06:34:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -143,7 +167,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "03",
       "gate": null,
       "airport": {
         "iata": "LGW",
@@ -316,7 +340,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "VIE",
@@ -391,7 +415,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "24",
+      "gate": "16",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
@@ -486,10 +510,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-21T09:30:00+04:00",
-      "estimated": "2026-12-21T09:22:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -518,7 +542,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "18",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
@@ -683,10 +707,10 @@
         "Paris Orly"
       ],
       "scheduled": "2026-12-21T11:55:00+04:00",
-      "estimated": "2026-12-21T11:28:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -909,12 +933,12 @@
       "stops": [
         "Seychelles"
       ],
-      "scheduled": "2026-12-21T14:40:00+04:00",
+      "scheduled": "2026-12-21T14:30:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "02",
       "gate": null,
       "airport": {
         "iata": "SEZ",
@@ -1586,7 +1610,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "18",
       "airport": {
         "iata": "SEZ",
         "name": "Mahé, Seychelles",
@@ -1631,8 +1655,8 @@
       "scheduled": "2026-12-21T18:20:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "cancelled",
-      "statusText": "Cancelled",
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -1832,7 +1856,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "17",
+      "gate": "18",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
@@ -1882,7 +1906,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "17",
+      "gate": "15",
       "airport": {
         "iata": "IST",
         "name": "Istanbul",
@@ -2061,7 +2085,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "18",
       "airport": {
         "iata": "CDG",
         "name": "Paris CDG",
