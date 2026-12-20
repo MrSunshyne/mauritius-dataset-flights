@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T03:53:11.623Z",
+  "fetched": "2026-12-20T04:03:12.196Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -239,10 +239,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-20T08:30:00+04:00",
-      "estimated": "2026-12-20T07:56:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-20T07:55:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -366,8 +366,8 @@
       "scheduled": "2026-12-20T09:00:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "16",
       "airport": {
