@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T06:13:12.105Z",
+  "fetched": "2026-12-20T06:23:13.012Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -539,8 +539,8 @@
       "scheduled": "2026-12-20T10:35:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "gate-closed",
-      "statusText": "Closed",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -563,8 +563,8 @@
       "scheduled": "2026-12-20T10:55:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "18",
       "airport": {
@@ -810,7 +810,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1652,10 +1652,10 @@
         "Nairobi"
       ],
       "scheduled": "2026-12-20T18:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-21T00:50:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -2033,7 +2033,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "26",
+      "gate": "24",
       "airport": {
         "iata": "CDG",
         "name": "Paris CDG",
