@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T11:13:35.005Z",
+  "fetched": "2026-12-20T11:23:18.269Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1006,8 +1006,8 @@
       "scheduled": "2026-12-20T15:20:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "gate-closed",
+      "statusText": "Closed",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -1055,10 +1055,10 @@
       ],
       "scheduled": "2026-12-20T15:35:00+04:00",
       "estimated": null,
-      "actual": "2026-12-20T15:06:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
-      "belt": "01-02",
+      "actual": "2026-12-20T15:14:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "JED",
@@ -1158,7 +1158,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "04",
+      "belt": "02",
       "gate": null,
       "airport": {
         "iata": "KUL",
@@ -1207,7 +1207,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "17",
+      "gate": "18",
       "airport": {
         "iata": "ADD",
         "name": "Addis Ababa",
@@ -1228,10 +1228,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-20T16:20:00+04:00",
-      "estimated": "2026-12-20T16:50:00+04:00",
+      "estimated": "2026-12-20T19:20:00+04:00",
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1378,10 +1378,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-20T17:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-20T18:00:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1431,7 +1431,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "26",
+      "gate": "28",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
@@ -1629,7 +1629,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "15",
       "airport": {
@@ -1925,10 +1925,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-20T21:50:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-21T00:15:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": "01",
       "gate": null,
       "airport": {
