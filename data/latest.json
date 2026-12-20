@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T14:43:30.712Z",
+  "fetched": "2026-12-20T15:01:15.838Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1378,7 +1378,7 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-20T17:10:00+04:00",
-      "estimated": "2026-12-20T18:00:00+04:00",
+      "estimated": "2026-12-20T20:40:00+04:00",
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
@@ -1552,7 +1552,7 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-20T17:55:00+04:00",
-      "estimated": "2026-12-20T20:25:00+04:00",
+      "estimated": "2026-12-20T21:15:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Check-in",
@@ -1627,9 +1627,9 @@
       ],
       "scheduled": "2026-12-20T18:30:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "actual": "2026-12-20T18:42:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "15",
       "airport": {
@@ -1729,8 +1729,8 @@
       "scheduled": "2026-12-20T19:25:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -1777,8 +1777,8 @@
       "scheduled": "2026-12-20T19:55:00+04:00",
       "estimated": "2026-12-20T22:40:00+04:00",
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1925,7 +1925,7 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-20T21:50:00+04:00",
-      "estimated": "2026-12-21T00:15:00+04:00",
+      "estimated": "2026-12-21T01:00:00+04:00",
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
@@ -2004,7 +2004,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "22-23",
       "airport": {
@@ -2076,10 +2076,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-20T23:50:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-21T02:25:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "01",
       "gate": null,
       "airport": {
