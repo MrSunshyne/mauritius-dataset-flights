@@ -1,10 +1,58 @@
 {
-  "fetched": "2026-12-21T07:23:30.185Z",
+  "fetched": "2026-12-21T07:33:11.410Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
   ],
   "flights": [
+    {
+      "id": "d-MK1138-2026-12-21",
+      "kind": "departure",
+      "number": "MK1138",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "Rodrigues",
+      "stops": [
+        "Rodrigues"
+      ],
+      "scheduled": "2026-12-21T00:35:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "delayed",
+      "statusText": "Rescheduled",
+      "belt": null,
+      "gate": "20",
+      "airport": {
+        "iata": "RRG",
+        "name": "Rodrigues",
+        "lat": -19.7577,
+        "lon": 63.361
+      }
+    },
+    {
+      "id": "a-MK1139-2026-12-21",
+      "kind": "arrival",
+      "number": "MK1139",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "Rodrigues",
+      "stops": [
+        "Rodrigues"
+      ],
+      "scheduled": "2026-12-21T04:30:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "delayed",
+      "statusText": "Rescheduled",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "RRG",
+        "name": "Rodrigues",
+        "lat": -19.7577,
+        "lon": 63.361
+      }
+    },
     {
       "id": "d-MK7248-2026-12-21",
       "kind": "departure",
@@ -691,8 +739,8 @@
       "scheduled": "2026-12-21T11:45:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -919,7 +967,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -1269,8 +1317,8 @@
       "scheduled": "2026-12-21T16:35:00+04:00",
       "estimated": "2026-12-21T22:35:00+04:00",
       "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "status": "cancelled",
+      "statusText": "Cancelled",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1850,8 +1898,8 @@
       "scheduled": "2026-12-21T20:30:00+04:00",
       "estimated": "2026-12-22T02:30:00+04:00",
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "cancelled",
+      "statusText": "Cancelled",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1952,8 +2000,8 @@
       "scheduled": "2026-12-21T21:50:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "cancelled",
+      "statusText": "Cancelled",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -2160,8 +2208,8 @@
       "scheduled": "2026-12-21T23:50:00+04:00",
       "estimated": "2026-12-22T01:00:00+04:00",
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": "06",
       "gate": null,
       "airport": {
