@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-21T14:03:32.229Z",
+  "fetched": "2026-12-21T14:13:28.942Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1568,10 +1568,10 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-21T18:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-21T18:04:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "17",
       "airport": {
@@ -1774,10 +1774,10 @@
         "Antananarivo"
       ],
       "scheduled": "2026-12-21T19:50:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-21T19:24:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "05",
       "gate": null,
       "airport": {
