@@ -1,58 +1,10 @@
 {
-  "fetched": "2026-12-21T07:33:11.410Z",
+  "fetched": "2026-12-21T07:43:12.243Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
   ],
   "flights": [
-    {
-      "id": "d-MK1138-2026-12-21",
-      "kind": "departure",
-      "number": "MK1138",
-      "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "Rodrigues",
-      "stops": [
-        "Rodrigues"
-      ],
-      "scheduled": "2026-12-21T00:35:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "delayed",
-      "statusText": "Rescheduled",
-      "belt": null,
-      "gate": "20",
-      "airport": {
-        "iata": "RRG",
-        "name": "Rodrigues",
-        "lat": -19.7577,
-        "lon": 63.361
-      }
-    },
-    {
-      "id": "a-MK1139-2026-12-21",
-      "kind": "arrival",
-      "number": "MK1139",
-      "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "Rodrigues",
-      "stops": [
-        "Rodrigues"
-      ],
-      "scheduled": "2026-12-21T04:30:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "delayed",
-      "statusText": "Rescheduled",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "RRG",
-        "name": "Rodrigues",
-        "lat": -19.7577,
-        "lon": 63.361
-      }
-    },
     {
       "id": "d-MK7248-2026-12-21",
       "kind": "departure",
@@ -639,7 +591,7 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-21T10:35:00+04:00",
-      "estimated": "2026-12-21T11:20:00+04:00",
+      "estimated": "2026-12-21T11:40:00+04:00",
       "actual": null,
       "status": "boarding",
       "statusText": "Boarding",
