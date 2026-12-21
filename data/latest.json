@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-21T04:03:35.879Z",
+  "fetched": "2026-12-21T04:23:30.163Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -291,8 +291,8 @@
       "scheduled": "2026-12-21T08:35:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -313,10 +313,10 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-21T08:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-21T08:21:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "22",
       "airport": {
@@ -342,8 +342,8 @@
       "scheduled": "2026-12-21T08:40:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -392,8 +392,8 @@
       "scheduled": "2026-12-21T08:50:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -416,8 +416,8 @@
       "scheduled": "2026-12-21T09:00:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "15",
       "airport": {
@@ -491,7 +491,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "24",
       "airport": {
