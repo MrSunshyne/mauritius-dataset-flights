@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-21T02:53:15.387Z",
+  "fetched": "2026-12-21T03:03:12.248Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -165,10 +165,10 @@
         "London Gatwick"
       ],
       "scheduled": "2026-12-21T07:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-21T07:14:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -364,10 +364,10 @@
         "Vienna"
       ],
       "scheduled": "2026-12-21T08:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-21T08:47:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -464,7 +464,7 @@
         "Dubai"
       ],
       "scheduled": "2026-12-21T09:10:00+04:00",
-      "estimated": "2026-12-21T09:02:00+04:00",
+      "estimated": "2026-12-21T08:50:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
@@ -514,10 +514,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-21T09:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-21T09:25:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -713,10 +713,10 @@
         "Paris Orly"
       ],
       "scheduled": "2026-12-21T11:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-21T11:24:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "04",
       "gate": null,
       "airport": {
