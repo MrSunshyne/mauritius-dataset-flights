@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-21T08:23:23.784Z",
+  "fetched": "2026-12-21T08:33:31.148Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -641,10 +641,10 @@
         "Rome"
       ],
       "scheduled": "2026-12-21T11:25:00+04:00",
-      "estimated": "2026-12-21T12:39:00+04:00",
-      "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "estimated": null,
+      "actual": "2026-12-21T12:32:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -1046,7 +1046,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "24",
       "airport": {
