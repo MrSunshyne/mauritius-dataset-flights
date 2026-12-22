@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-22T01:53:33.807Z",
+  "fetched": "2026-12-22T02:03:13.070Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -66,10 +66,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-22T06:25:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-22T06:32:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -93,9 +93,9 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-22T06:35:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-22T06:29:00+04:00",
       "actual": null,
-      "status": "scheduled",
+      "status": "estimated",
       "statusText": "Expected",
       "belt": "02-03",
       "gate": null,
@@ -287,10 +287,10 @@
         "Bangalore"
       ],
       "scheduled": "2026-12-22T08:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-22T08:45:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -416,8 +416,8 @@
       "scheduled": "2026-12-22T09:00:00+04:00",
       "estimated": "2026-12-22T10:50:00+04:00",
       "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "status": "estimated",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "26",
       "airport": {
