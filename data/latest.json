@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-22T08:03:15.772Z",
+  "fetched": "2026-12-22T08:13:36.252Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -763,7 +763,7 @@
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
-      "belt": "02-03",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "IST",
@@ -931,10 +931,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-22T15:15:00+04:00",
-      "estimated": "2026-12-22T17:15:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -1159,7 +1159,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "01",
+      "belt": "03",
       "gate": null,
       "airport": {
         "iata": "CPT",
