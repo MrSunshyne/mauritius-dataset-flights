@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-22T12:23:13.948Z",
+  "fetched": "2026-12-22T12:33:15.897Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1105,10 +1105,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-22T16:20:00+04:00",
-      "estimated": "2026-12-22T16:37:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-22T16:30:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1131,10 +1131,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-22T16:25:00+04:00",
-      "estimated": "2026-12-22T16:12:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-22T16:28:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "22-23",
       "airport": {
@@ -1181,10 +1181,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-22T16:35:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-22T16:29:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -1192,6 +1192,30 @@
         "name": "Johannesburg",
         "lat": -26.1401,
         "lon": 28.2468
+      }
+    },
+    {
+      "id": "a-MK7137-2026-12-22",
+      "kind": "arrival",
+      "number": "MK7137",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "Rodrigues",
+      "stops": [
+        "Rodrigues"
+      ],
+      "scheduled": "2026-12-22T16:50:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "RRG",
+        "name": "Rodrigues",
+        "lat": -19.7577,
+        "lon": 63.361
       }
     },
     {
@@ -1354,7 +1378,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "18",
       "airport": {
@@ -1378,7 +1402,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "26",
       "airport": {
