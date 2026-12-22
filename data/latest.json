@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-22T22:53:14.565Z",
+  "fetched": "2026-12-22T23:03:14.753Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -17,9 +17,9 @@
       ],
       "scheduled": "2026-12-23T02:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-23T02:36:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-23T02:42:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -368,7 +368,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "06",
       "gate": null,
       "airport": {
         "iata": "BLR",
@@ -1032,10 +1032,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-23T13:45:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-23T13:40:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "01",
       "gate": null,
       "airport": {
