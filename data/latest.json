@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-22T13:43:12.879Z",
+  "fetched": "2026-12-22T13:53:14.565Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1424,9 +1424,9 @@
       ],
       "scheduled": "2026-12-22T17:35:00+04:00",
       "estimated": null,
-      "actual": "2026-12-22T17:37:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-22T17:42:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1449,10 +1449,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-22T17:50:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-22T17:49:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1573,8 +1573,8 @@
       "scheduled": "2026-12-22T18:30:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -1721,7 +1721,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -1795,7 +1795,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -1996,7 +1996,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
