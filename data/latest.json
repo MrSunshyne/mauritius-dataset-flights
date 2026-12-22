@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-22T09:06:11.484Z",
+  "fetched": "2026-12-22T09:13:13.667Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -787,7 +787,7 @@
       "actual": "2026-12-22T12:57:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
-      "belt": "04",
+      "belt": "03-04",
       "gate": null,
       "airport": {
         "iata": "MAA",
@@ -911,7 +911,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "02",
+      "belt": "02-03",
       "gate": null,
       "airport": {
         "iata": "DXB",
@@ -931,11 +931,11 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-22T15:15:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-22T14:45:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": "03",
+      "status": "estimated",
+      "statusText": "Expected",
+      "belt": "04",
       "gate": null,
       "airport": {
         "iata": "JNB",
@@ -984,7 +984,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "28",
+      "gate": "26",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
@@ -1082,7 +1082,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "28",
       "airport": {
