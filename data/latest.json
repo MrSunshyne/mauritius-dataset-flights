@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-22T13:03:16.572Z",
+  "fetched": "2026-12-22T13:13:31.159Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1206,9 +1206,9 @@
       ],
       "scheduled": "2026-12-22T16:50:00+04:00",
       "estimated": null,
-      "actual": "2026-12-22T17:00:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-22T17:05:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": null,
       "gate": null,
       "airport": {
@@ -1230,9 +1230,9 @@
       ],
       "scheduled": "2026-12-22T17:00:00+04:00",
       "estimated": null,
-      "actual": "2026-12-22T16:52:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-22T17:01:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1352,9 +1352,9 @@
       ],
       "scheduled": "2026-12-22T17:15:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-22T17:06:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -1377,8 +1377,8 @@
       "scheduled": "2026-12-22T17:15:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
       "gate": "18",
       "airport": {
@@ -1399,10 +1399,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-22T17:15:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-22T17:09:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -1423,10 +1423,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-22T17:35:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-22T17:25:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -1696,7 +1696,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "26",
       "airport": {
