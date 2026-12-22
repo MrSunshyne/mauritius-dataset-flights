@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-22T00:33:25.900Z",
+  "fetched": "2026-12-22T00:43:15.721Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -726,30 +726,6 @@
       }
     },
     {
-      "id": "d-MK124-2026-12-22",
-      "kind": "departure",
-      "number": "MK124",
-      "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "Rodrigues",
-      "stops": [
-        "Rodrigues"
-      ],
-      "scheduled": "2026-12-22T11:45:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "RRG",
-        "name": "Rodrigues",
-        "lat": -19.7577,
-        "lon": 63.361
-      }
-    },
-    {
       "id": "d-MK130-2026-12-22",
       "kind": "departure",
       "number": "MK130",
@@ -874,9 +850,9 @@
       }
     },
     {
-      "id": "d-MK134-2026-12-22",
+      "id": "d-MK124-2026-12-22",
       "kind": "departure",
-      "number": "MK134",
+      "number": "MK124",
       "codeshares": [],
       "airline": "Air Mauritius",
       "city": "Rodrigues",
@@ -1041,30 +1017,6 @@
         "name": "St Denis, Réunion",
         "lat": -20.8901,
         "lon": 55.5189
-      }
-    },
-    {
-      "id": "a-MK125-2026-12-22",
-      "kind": "arrival",
-      "number": "MK125",
-      "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "Rodrigues",
-      "stops": [
-        "Rodrigues"
-      ],
-      "scheduled": "2026-12-22T15:40:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "RRG",
-        "name": "Rodrigues",
-        "lat": -19.7577,
-        "lon": 63.361
       }
     },
     {
@@ -1368,9 +1320,9 @@
       }
     },
     {
-      "id": "a-MK135-2026-12-22",
+      "id": "a-MK125-2026-12-22",
       "kind": "arrival",
-      "number": "MK135",
+      "number": "MK125",
       "codeshares": [],
       "airline": "Air Mauritius",
       "city": "Rodrigues",
@@ -1559,6 +1511,30 @@
         "name": "Cape Town",
         "lat": -33.974,
         "lon": 18.6043
+      }
+    },
+    {
+      "id": "d-MK134-2026-12-22",
+      "kind": "departure",
+      "number": "MK134",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "Rodrigues",
+      "stops": [
+        "Rodrigues"
+      ],
+      "scheduled": "2026-12-22T17:55:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "RRG",
+        "name": "Rodrigues",
+        "lat": -19.7577,
+        "lon": 63.361
       }
     },
     {
@@ -1842,6 +1818,30 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-22T21:45:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "RRG",
+        "name": "Rodrigues",
+        "lat": -19.7577,
+        "lon": 63.361
+      }
+    },
+    {
+      "id": "a-MK135-2026-12-22",
+      "kind": "arrival",
+      "number": "MK135",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "Rodrigues",
+      "stops": [
+        "Rodrigues"
+      ],
+      "scheduled": "2026-12-22T21:50:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
