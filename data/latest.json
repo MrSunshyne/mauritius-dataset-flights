@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-22T14:23:15.967Z",
+  "fetched": "2026-12-22T14:33:15.395Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1474,9 +1474,9 @@
       ],
       "scheduled": "2026-12-22T17:55:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "actual": "2026-12-22T18:25:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1597,10 +1597,10 @@
       "scheduled": "2026-12-22T18:55:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "gate-closed",
-      "statusText": "Closed",
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "28",
+      "gate": "24",
       "airport": {
         "iata": "JNB",
         "name": "Johannesburg",
@@ -1925,7 +1925,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "24",
+      "gate": "28",
       "airport": {
         "iata": "CDG",
         "name": "Paris CDG",
