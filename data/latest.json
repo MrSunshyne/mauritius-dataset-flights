@@ -1,10 +1,34 @@
 {
-  "fetched": "2026-12-22T03:53:14.447Z",
+  "fetched": "2026-12-22T04:03:29.924Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
   ],
   "flights": [
+    {
+      "id": "d-MK1138-2026-12-22",
+      "kind": "departure",
+      "number": "MK1138",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "Rodrigues",
+      "stops": [
+        "Rodrigues"
+      ],
+      "scheduled": "2026-12-22T00:35:00+04:00",
+      "estimated": null,
+      "actual": "2026-12-22T00:33:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
+      "belt": null,
+      "gate": "20",
+      "airport": {
+        "iata": "RRG",
+        "name": "Rodrigues",
+        "lat": -19.7577,
+        "lon": 63.361
+      }
+    },
     {
       "id": "a-MK1139-2026-12-22",
       "kind": "arrival",
@@ -141,10 +165,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-22T07:30:00+04:00",
-      "estimated": "2026-12-22T07:55:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-22T07:59:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -216,9 +240,9 @@
       ],
       "scheduled": "2026-12-22T07:50:00+04:00",
       "estimated": null,
-      "actual": "2026-12-22T07:50:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-22T07:54:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -241,8 +265,8 @@
       "scheduled": "2026-12-22T08:10:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "24",
       "airport": {
