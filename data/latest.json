@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-22T12:53:15.620Z",
+  "fetched": "2026-12-22T13:03:16.572Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1206,9 +1206,9 @@
       ],
       "scheduled": "2026-12-22T16:50:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-22T17:00:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": null,
       "gate": null,
       "airport": {
@@ -1229,10 +1229,10 @@
         "Perth"
       ],
       "scheduled": "2026-12-22T17:00:00+04:00",
-      "estimated": "2026-12-22T16:51:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-22T16:52:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1401,8 +1401,8 @@
       "scheduled": "2026-12-22T17:15:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "26",
       "airport": {
