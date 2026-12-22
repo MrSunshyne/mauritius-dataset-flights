@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-22T03:13:15.246Z",
+  "fetched": "2026-12-22T03:23:14.600Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -215,10 +215,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-22T07:50:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-22T07:52:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": null,
       "gate": null,
       "airport": {
