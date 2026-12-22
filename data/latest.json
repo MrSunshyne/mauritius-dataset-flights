@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-22T12:43:15.395Z",
+  "fetched": "2026-12-22T12:53:15.620Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1233,7 +1233,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "05",
+      "belt": "04",
       "gate": null,
       "airport": {
         "iata": "PER",
@@ -1255,8 +1255,8 @@
       "scheduled": "2026-12-22T17:05:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1355,7 +1355,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "04",
+      "belt": "05",
       "gate": null,
       "airport": {
         "iata": "RUN",
@@ -1377,8 +1377,8 @@
       "scheduled": "2026-12-22T17:15:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "18",
       "airport": {
