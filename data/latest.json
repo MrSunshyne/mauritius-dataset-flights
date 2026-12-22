@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-22T03:23:14.600Z",
+  "fetched": "2026-12-22T03:33:14.211Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -266,7 +266,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -759,7 +759,7 @@
         "Chennai"
       ],
       "scheduled": "2026-12-22T12:45:00+04:00",
-      "estimated": "2026-12-22T12:27:00+04:00",
+      "estimated": "2026-12-22T12:48:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
