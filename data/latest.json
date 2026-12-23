@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-23T04:53:12.738Z",
+  "fetched": "2026-12-23T05:03:12.209Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -339,9 +339,9 @@
       ],
       "scheduled": "2026-12-23T08:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-23T08:47:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-23T08:54:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -386,10 +386,10 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-23T08:40:00+04:00",
-      "estimated": "2026-12-23T08:33:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-23T08:52:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "22",
       "airport": {
@@ -414,9 +414,9 @@
       ],
       "scheduled": "2026-12-23T08:40:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "actual": "2026-12-23T08:54:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -438,9 +438,9 @@
       ],
       "scheduled": "2026-12-23T08:40:00+04:00",
       "estimated": null,
-      "actual": "2026-12-23T08:39:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-23T08:53:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -463,10 +463,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-23T08:50:00+04:00",
-      "estimated": "2026-12-23T08:49:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-23T08:59:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "18",
       "airport": {
@@ -487,10 +487,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-23T09:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-23T08:57:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "15",
       "airport": {
@@ -785,7 +785,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -809,7 +809,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -859,7 +859,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
