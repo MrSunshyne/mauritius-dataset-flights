@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-23T13:33:14.763Z",
+  "fetched": "2026-12-23T13:43:16.167Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1283,7 +1283,7 @@
       "actual": "2026-12-23T17:22:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
-      "belt": "04",
+      "belt": "04-05",
       "gate": null,
       "airport": {
         "iata": "RUN",
@@ -1379,9 +1379,9 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-23T16:35:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-23T17:40:00+04:00",
       "actual": null,
-      "status": "scheduled",
+      "status": "estimated",
       "statusText": "Check-in",
       "belt": null,
       "gate": "20",
@@ -1505,8 +1505,8 @@
       "scheduled": "2026-12-23T17:15:00+04:00",
       "estimated": "2026-12-23T18:40:00+04:00",
       "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -1555,10 +1555,10 @@
         "Jeddah"
       ],
       "scheduled": "2026-12-23T17:35:00+04:00",
-      "estimated": "2026-12-23T17:24:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-23T17:34:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -1633,8 +1633,8 @@
       "scheduled": "2026-12-23T17:55:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -1684,8 +1684,8 @@
       "scheduled": "2026-12-23T18:10:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1710,8 +1710,8 @@
       "scheduled": "2026-12-23T18:30:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "17",
       "airport": {
