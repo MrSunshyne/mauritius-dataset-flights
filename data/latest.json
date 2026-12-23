@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-23T02:43:36.004Z",
+  "fetched": "2026-12-23T02:53:15.666Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -116,9 +116,9 @@
       ],
       "scheduled": "2026-12-23T06:35:00+04:00",
       "estimated": null,
-      "actual": "2026-12-23T06:31:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-23T06:38:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -293,7 +293,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "28",
+      "gate": "26",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
@@ -665,7 +665,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "28",
+      "gate": "26",
       "airport": {
         "iata": "CDG",
         "name": "Paris CDG",
