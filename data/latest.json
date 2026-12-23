@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-23T20:53:12.206Z",
+  "fetched": "2026-12-23T21:03:13.632Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -364,7 +364,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "20",
       "airport": {
         "iata": "RRG",
         "name": "Rodrigues",
@@ -1677,6 +1677,31 @@
       }
     },
     {
+      "id": "d-SS711-2026-12-24",
+      "kind": "departure",
+      "number": "SS711",
+      "codeshares": [],
+      "airline": "Corsair International",
+      "city": "St Denis Reunion",
+      "stops": [
+        "St Denis Reunion",
+        "Paris Orly"
+      ],
+      "scheduled": "2026-12-24T18:30:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": "15",
+      "airport": {
+        "iata": "RUN",
+        "name": "St Denis, Réunion",
+        "lat": -20.8901,
+        "lon": 55.5189
+      }
+    },
+    {
       "id": "d-MK853-2026-12-24",
       "kind": "departure",
       "number": "MK853",
@@ -1872,30 +1897,6 @@
         "name": "Antananarivo",
         "lat": -18.7969,
         "lon": 47.4788
-      }
-    },
-    {
-      "id": "d-SS959-2026-12-24",
-      "kind": "departure",
-      "number": "SS959",
-      "codeshares": [],
-      "airline": "Corsair International",
-      "city": "Paris Orly",
-      "stops": [
-        "Paris Orly"
-      ],
-      "scheduled": "2026-12-24T21:40:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "ORY",
-        "name": "Paris Orly",
-        "lat": 48.7295,
-        "lon": 2.359
       }
     },
     {
