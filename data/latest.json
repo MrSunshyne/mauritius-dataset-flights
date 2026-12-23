@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-23T02:53:15.666Z",
+  "fetched": "2026-12-23T03:03:16.139Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -615,9 +615,9 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
-      "gate": "26",
+      "gate": "28",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
@@ -1529,10 +1529,10 @@
         "Nairobi"
       ],
       "scheduled": "2026-12-23T17:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-23T18:55:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -1734,10 +1734,10 @@
         "Nairobi"
       ],
       "scheduled": "2026-12-23T18:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-23T19:45:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": null,
       "gate": "15",
       "airport": {
