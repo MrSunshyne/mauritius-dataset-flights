@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-23T13:13:14.352Z",
+  "fetched": "2026-12-23T13:23:16.776Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1283,7 +1283,7 @@
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
-      "belt": "02",
+      "belt": "04",
       "gate": null,
       "airport": {
         "iata": "RUN",
@@ -1329,10 +1329,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-23T16:20:00+04:00",
-      "estimated": "2026-12-23T17:15:00+04:00",
-      "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "estimated": null,
+      "actual": "2026-12-23T17:12:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1479,7 +1479,7 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-23T17:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-23T18:45:00+04:00",
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
@@ -1583,8 +1583,8 @@
       "scheduled": "2026-12-23T17:50:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "15",
       "airport": {
@@ -1885,7 +1885,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "28",
       "airport": {
