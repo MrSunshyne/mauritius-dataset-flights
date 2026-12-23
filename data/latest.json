@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-23T10:43:14.309Z",
+  "fetched": "2026-12-23T10:53:13.992Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -978,10 +978,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-23T13:15:00+04:00",
-      "estimated": "2026-12-23T14:40:00+04:00",
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "estimated": null,
+      "actual": "2026-12-23T14:50:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1079,10 +1079,10 @@
         "Antananarivo"
       ],
       "scheduled": "2026-12-23T14:20:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-23T14:49:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "26",
       "airport": {
