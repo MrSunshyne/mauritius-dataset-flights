@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-23T04:43:14.422Z",
+  "fetched": "2026-12-23T04:53:12.738Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -339,9 +339,9 @@
       ],
       "scheduled": "2026-12-23T08:30:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-23T08:47:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -463,10 +463,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-23T08:50:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-23T08:49:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "18",
       "airport": {
@@ -539,8 +539,8 @@
       "scheduled": "2026-12-23T09:20:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1181,7 +1181,7 @@
         "Jeddah"
       ],
       "scheduled": "2026-12-23T15:35:00+04:00",
-      "estimated": "2026-12-23T15:24:00+04:00",
+      "estimated": "2026-12-23T14:59:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
