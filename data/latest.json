@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-23T05:13:14.140Z",
+  "fetched": "2026-12-23T05:23:13.758Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -514,9 +514,9 @@
       ],
       "scheduled": "2026-12-23T09:10:00+04:00",
       "estimated": null,
-      "actual": "2026-12-23T09:04:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-23T09:16:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -585,7 +585,7 @@
         "Bangalore"
       ],
       "scheduled": "2026-12-23T09:30:00+04:00",
-      "estimated": "2026-12-23T09:11:00+04:00",
+      "estimated": "2026-12-23T09:17:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
