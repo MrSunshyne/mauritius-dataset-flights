@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-23T02:33:21.675Z",
+  "fetched": "2026-12-23T02:43:36.004Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -41,9 +41,9 @@
       ],
       "scheduled": "2026-12-23T05:15:00+04:00",
       "estimated": null,
-      "actual": "2026-12-23T06:28:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-23T06:32:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -641,7 +641,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "26",
+      "gate": "17",
       "airport": {
         "iata": "VIE",
         "name": "Vienna",
@@ -1739,7 +1739,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "26",
+      "gate": "15",
       "airport": {
         "iata": "NBO",
         "name": "Nairobi",
