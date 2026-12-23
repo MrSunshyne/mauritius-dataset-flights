@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-23T14:13:14.311Z",
+  "fetched": "2026-12-23T14:23:14.501Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1379,10 +1379,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-23T16:35:00+04:00",
-      "estimated": "2026-12-23T17:40:00+04:00",
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "estimated": null,
+      "actual": "2026-12-23T18:14:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1429,7 +1429,7 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-23T17:05:00+04:00",
-      "estimated": "2026-12-23T17:30:00+04:00",
+      "estimated": "2026-12-23T18:30:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Check-in",
@@ -1682,10 +1682,10 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-23T18:10:00+04:00",
-      "estimated": "2026-12-23T18:30:00+04:00",
+      "estimated": "2026-12-23T18:17:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "24",
       "airport": {
