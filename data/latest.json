@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-23T18:43:12.745Z",
+  "fetched": "2026-12-23T18:53:15.070Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1834,10 +1834,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-23T20:30:00+04:00",
-      "estimated": null,
-      "actual": "2026-12-23T22:05:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
+      "estimated": "2026-12-23T22:07:00+04:00",
+      "actual": null,
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -1984,7 +1984,7 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-23T21:50:00+04:00",
-      "estimated": "2026-12-24T00:20:00+04:00",
+      "estimated": "2026-12-24T00:29:00+04:00",
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
@@ -2036,10 +2036,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-23T22:30:00+04:00",
-      "estimated": "2026-12-23T22:18:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-23T22:39:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "22-23",
       "airport": {
