@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-23T21:13:12.674Z",
+  "fetched": "2026-12-23T21:23:14.318Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -793,30 +793,6 @@
       }
     },
     {
-      "id": "a-SS958-2026-12-24",
-      "kind": "arrival",
-      "number": "SS958",
-      "codeshares": [],
-      "airline": "Corsair International",
-      "city": "Paris Orly",
-      "stops": [
-        "Paris Orly"
-      ],
-      "scheduled": "2026-12-24T11:55:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "ORY",
-        "name": "Paris Orly",
-        "lat": 48.7295,
-        "lon": 2.359
-      }
-    },
-    {
       "id": "d-MK130-2026-12-24",
       "kind": "departure",
       "number": "MK130",
@@ -907,13 +883,37 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
         "lat": -20.8901,
         "lon": 55.5189
+      }
+    },
+    {
+      "id": "a-SS710-2026-12-24",
+      "kind": "arrival",
+      "number": "SS710",
+      "codeshares": [],
+      "airline": "Corsair International",
+      "city": "Paris Orly",
+      "stops": [
+        "Paris Orly"
+      ],
+      "scheduled": "2026-12-24T13:00:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": "06",
+      "gate": null,
+      "airport": {
+        "iata": "ORY",
+        "name": "Paris Orly",
+        "lat": 48.7295,
+        "lon": 2.359
       }
     },
     {
@@ -955,7 +955,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "04-05",
       "gate": null,
       "airport": {
         "iata": "DEL",
@@ -1005,7 +1005,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "02-03",
       "gate": null,
       "airport": {
         "iata": "DXB",
@@ -2118,7 +2118,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
