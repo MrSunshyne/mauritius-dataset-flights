@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-23T04:13:14.892Z",
+  "fetched": "2026-12-23T04:23:13.194Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -265,9 +265,9 @@
       ],
       "scheduled": "2026-12-23T07:55:00+04:00",
       "estimated": null,
-      "actual": "2026-12-23T08:00:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-23T08:11:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -313,9 +313,9 @@
       ],
       "scheduled": "2026-12-23T08:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-23T08:05:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-23T08:12:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -386,10 +386,10 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-23T08:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-23T08:18:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "22",
       "airport": {
@@ -1863,7 +1863,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "17",
+      "gate": "16",
       "airport": {
         "iata": "IST",
         "name": "Istanbul",
@@ -2095,7 +2095,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "16",
+      "gate": "17",
       "airport": {
         "iata": "KUL",
         "name": "Kuala Lumpur",
