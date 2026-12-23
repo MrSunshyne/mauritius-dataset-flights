@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-23T09:03:14.497Z",
+  "fetched": "2026-12-23T09:13:12.422Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -931,9 +931,9 @@
       ],
       "scheduled": "2026-12-23T12:55:00+04:00",
       "estimated": null,
-      "actual": "2026-12-23T12:56:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-23T13:04:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -954,10 +954,10 @@
         "Seychelles"
       ],
       "scheduled": "2026-12-23T13:05:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-23T13:09:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -1004,10 +1004,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-23T13:20:00+04:00",
-      "estimated": "2026-12-23T13:12:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-23T13:10:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -1306,7 +1306,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "26",
       "airport": {
