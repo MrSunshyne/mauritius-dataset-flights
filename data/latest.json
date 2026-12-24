@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-24T18:53:13.587Z",
+  "fetched": "2026-12-24T19:03:12.846Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1973,10 +1973,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-24T22:30:00+04:00",
-      "estimated": "2026-12-24T22:36:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-24T22:52:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "22-23",
       "airport": {
@@ -2027,10 +2027,10 @@
         "Kuala Lumpur"
       ],
       "scheduled": "2026-12-24T22:50:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-24T22:59:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -2053,10 +2053,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-24T23:05:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-24T23:00:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "24",
       "airport": {
