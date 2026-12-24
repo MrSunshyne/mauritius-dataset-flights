@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-24T04:13:15.520Z",
+  "fetched": "2026-12-24T04:23:13.204Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -240,7 +240,7 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-24T08:00:00+04:00",
-      "estimated": "2026-12-24T08:07:00+04:00",
+      "estimated": "2026-12-24T08:18:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -264,10 +264,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-24T08:15:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-24T08:19:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -289,9 +289,9 @@
       ],
       "scheduled": "2026-12-24T08:30:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-24T08:12:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -393,8 +393,8 @@
       "scheduled": "2026-12-24T08:40:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -445,8 +445,8 @@
       "scheduled": "2026-12-24T08:50:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -520,9 +520,9 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
-      "gate": "16",
+      "gate": "24",
       "airport": {
         "iata": "BLR",
         "name": "Bangalore",
