@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-24T06:23:15.478Z",
+  "fetched": "2026-12-24T06:33:14.359Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -620,7 +620,7 @@
         "Perth"
       ],
       "scheduled": "2026-12-24T10:25:00+04:00",
-      "estimated": "2026-12-24T10:12:00+04:00",
+      "estimated": "2026-12-24T10:23:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -821,7 +821,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
