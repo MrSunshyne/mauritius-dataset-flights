@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-24T02:03:13.209Z",
+  "fetched": "2026-12-24T02:13:29.516Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -121,7 +121,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "06",
+      "belt": "05",
       "gate": null,
       "airport": {
         "iata": "BOM",
@@ -520,7 +520,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -916,10 +916,10 @@
         "Paris Orly"
       ],
       "scheduled": "2026-12-24T13:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-24T13:20:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": "06",
       "gate": null,
       "airport": {
