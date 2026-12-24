@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-24T11:53:12.781Z",
+  "fetched": "2026-12-24T12:03:12.308Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1117,10 +1117,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-24T15:40:00+04:00",
-      "estimated": "2026-12-24T16:00:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-24T15:53:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1144,9 +1144,9 @@
       ],
       "scheduled": "2026-12-24T15:45:00+04:00",
       "estimated": null,
-      "actual": "2026-12-24T15:47:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-24T15:53:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -1399,7 +1399,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "17",
+      "gate": "18",
       "airport": {
         "iata": "SEZ",
         "name": "Mahé, Seychelles",
@@ -1567,7 +1567,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
