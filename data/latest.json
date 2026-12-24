@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-24T03:53:14.359Z",
+  "fetched": "2026-12-24T04:03:13.386Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -166,9 +166,9 @@
       ],
       "scheduled": "2026-12-24T07:40:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-24T07:53:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "02",
       "gate": null,
       "airport": {
@@ -189,10 +189,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-24T07:45:00+04:00",
-      "estimated": "2026-12-24T07:46:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-24T07:54:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -469,8 +469,8 @@
       "scheduled": "2026-12-24T09:00:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "15",
       "airport": {
