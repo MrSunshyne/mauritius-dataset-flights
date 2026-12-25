@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-25T05:33:15.166Z",
+  "fetched": "2026-12-25T05:43:13.676Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -570,10 +570,10 @@
         "Bangalore"
       ],
       "scheduled": "2026-12-25T09:30:00+04:00",
-      "estimated": "2026-12-25T09:25:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-25T09:36:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -594,10 +594,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-25T09:50:00+04:00",
-      "estimated": "2026-12-25T09:43:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-25T09:37:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
