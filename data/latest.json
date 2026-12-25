@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-25T08:23:14.502Z",
+  "fetched": "2026-12-25T08:33:14.559Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -793,7 +793,7 @@
       ],
       "scheduled": "2026-12-25T12:00:00+04:00",
       "estimated": null,
-      "actual": "2026-12-25T12:14:00+04:00",
+      "actual": "2026-12-25T12:12:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
       "belt": "03",
@@ -842,10 +842,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-25T12:30:00+04:00",
-      "estimated": "2026-12-25T12:27:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-25T12:29:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -870,7 +870,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "02",
+      "belt": "04-05",
       "gate": null,
       "airport": {
         "iata": "IST",
@@ -1091,7 +1091,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
