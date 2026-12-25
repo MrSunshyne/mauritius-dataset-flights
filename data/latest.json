@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-25T09:13:13.064Z",
+  "fetched": "2026-12-25T09:23:14.881Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -940,7 +940,7 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-25T13:15:00+04:00",
-      "estimated": "2026-12-25T13:02:00+04:00",
+      "estimated": "2026-12-25T13:17:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -1417,9 +1417,9 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
-      "gate": "17",
+      "gate": "18",
       "airport": {
         "iata": "JNB",
         "name": "Johannesburg",
@@ -1539,7 +1539,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -1941,7 +1941,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "24",
+      "gate": "19",
       "airport": {
         "iata": "IST",
         "name": "Istanbul",
@@ -2194,7 +2194,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "19",
+      "gate": "24",
       "airport": {
         "iata": "BOM",
         "name": "Mumbai",
