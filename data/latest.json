@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-25T14:33:14.539Z",
+  "fetched": "2026-12-25T14:43:12.156Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1662,10 +1662,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-25T17:55:00+04:00",
-      "estimated": "2026-12-25T18:20:00+04:00",
+      "estimated": "2026-12-25T18:40:00+04:00",
       "actual": null,
-      "status": "gate-closed",
-      "statusText": "Closed",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1762,10 +1762,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-25T18:30:00+04:00",
-      "estimated": "2026-12-25T18:27:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-25T18:35:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -1862,10 +1862,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-25T19:10:00+04:00",
-      "estimated": "2026-12-25T18:40:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-25T18:41:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -2139,7 +2139,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "22-23",
       "airport": {
