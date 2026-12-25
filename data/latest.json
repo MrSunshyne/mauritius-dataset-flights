@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-25T09:43:12.378Z",
+  "fetched": "2026-12-25T09:53:14.654Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1014,10 +1014,10 @@
         "Toulouse"
       ],
       "scheduled": "2026-12-25T14:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-25T14:24:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -1591,7 +1591,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "28",
       "airport": {
