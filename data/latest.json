@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-25T11:33:15.211Z",
+  "fetched": "2026-12-25T11:43:13.593Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1162,10 +1162,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-25T15:20:00+04:00",
-      "estimated": "2026-12-25T15:17:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-25T15:31:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "17",
       "airport": {
@@ -1186,7 +1186,7 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-25T15:35:00+04:00",
-      "estimated": "2026-12-25T15:24:00+04:00",
+      "estimated": "2026-12-25T15:35:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -1236,10 +1236,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-25T15:40:00+04:00",
-      "estimated": "2026-12-25T15:33:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-25T15:39:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1263,9 +1263,9 @@
       ],
       "scheduled": "2026-12-25T15:45:00+04:00",
       "estimated": null,
-      "actual": "2026-12-25T15:29:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-25T15:37:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -1366,8 +1366,8 @@
       "scheduled": "2026-12-25T16:25:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "22-23",
       "airport": {
@@ -1664,8 +1664,8 @@
       "scheduled": "2026-12-25T17:55:00+04:00",
       "estimated": "2026-12-25T18:25:00+04:00",
       "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "status": "estimated",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1793,7 +1793,7 @@
       "status": "delayed",
       "statusText": "Delayed",
       "belt": null,
-      "gate": "26",
+      "gate": "15",
       "airport": {
         "iata": "NBO",
         "name": "Nairobi",
