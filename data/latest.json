@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-25T17:03:16.070Z",
+  "fetched": "2026-12-25T17:13:17.214Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1788,10 +1788,10 @@
         "Nairobi"
       ],
       "scheduled": "2026-12-25T18:30:00+04:00",
-      "estimated": "2026-12-25T20:50:00+04:00",
+      "estimated": "2026-12-25T21:06:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -2010,10 +2010,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-25T21:15:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-25T21:11:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -2036,8 +2036,8 @@
       "scheduled": "2026-12-25T21:40:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "16",
       "airport": {
