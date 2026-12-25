@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-25T14:13:18.075Z",
+  "fetched": "2026-12-25T14:33:14.539Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1664,8 +1664,8 @@
       "scheduled": "2026-12-25T17:55:00+04:00",
       "estimated": "2026-12-25T18:20:00+04:00",
       "actual": null,
-      "status": "estimated",
-      "statusText": "Check-in",
+      "status": "gate-closed",
+      "statusText": "Closed",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1686,10 +1686,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-25T18:15:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-25T18:28:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -1737,9 +1737,9 @@
       ],
       "scheduled": "2026-12-25T18:20:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-25T18:27:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "18",
       "airport": {
@@ -1762,10 +1762,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-25T18:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-25T18:27:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -1816,7 +1816,7 @@
       "actual": "2026-12-25T18:11:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
-      "belt": "02",
+      "belt": "05",
       "gate": null,
       "airport": {
         "iata": "RUN",
@@ -2037,7 +2037,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "16",
       "airport": {
