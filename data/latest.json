@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-25T21:23:13.187Z",
+  "fetched": "2026-12-25T21:33:11.392Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -682,10 +682,10 @@
         "Rome"
       ],
       "scheduled": "2026-12-26T11:25:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-26T11:14:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "01",
       "gate": null,
       "airport": {
