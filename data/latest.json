@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-25T20:33:12.326Z",
+  "fetched": "2026-12-25T20:43:13.952Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -17,10 +17,10 @@
       ],
       "scheduled": "2026-12-26T01:10:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
+      "actual": "2026-12-26T00:38:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
+      "belt": "06",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -139,7 +139,7 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-26T06:55:00+04:00",
-      "estimated": "2026-12-26T06:43:00+04:00",
+      "estimated": "2026-12-26T06:33:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
