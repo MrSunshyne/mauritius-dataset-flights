@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-25T21:13:11.768Z",
+  "fetched": "2026-12-25T21:23:13.187Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -686,7 +686,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "FCO",
@@ -2086,7 +2086,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": null,
+      "gate": "26",
       "airport": {
         "iata": "FCO",
         "name": "Rome",
