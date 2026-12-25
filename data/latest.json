@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-25T08:43:33.985Z",
+  "fetched": "2026-12-25T08:53:14.358Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -866,10 +866,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-25T12:40:00+04:00",
-      "estimated": "2026-12-25T12:57:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-25T12:51:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -893,9 +893,9 @@
       ],
       "scheduled": "2026-12-25T12:55:00+04:00",
       "estimated": null,
-      "actual": "2026-12-25T12:39:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-25T12:43:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
