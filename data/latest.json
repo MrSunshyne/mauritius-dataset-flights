@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-25T09:53:14.654Z",
+  "fetched": "2026-12-25T10:03:13.483Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -966,10 +966,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-25T13:40:00+04:00",
-      "estimated": "2026-12-25T13:56:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-25T14:00:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -990,10 +990,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-25T14:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-25T14:22:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -1236,10 +1236,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-25T15:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-25T15:33:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1488,10 +1488,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-25T17:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-25T17:50:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": "06",
       "gate": null,
       "airport": {
