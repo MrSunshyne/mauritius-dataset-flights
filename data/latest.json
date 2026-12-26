@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-26T01:13:13.990Z",
+  "fetched": "2026-12-26T01:23:15.888Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -134,9 +134,9 @@
       "number": "4Y152",
       "codeshares": [],
       "airline": "Eurowings Discover",
-      "city": "Seychelles",
+      "city": "Frankfurt",
       "stops": [
-        "Seychelles"
+        "Frankfurt"
       ],
       "scheduled": "2026-12-26T06:45:00+04:00",
       "estimated": null,
@@ -146,10 +146,10 @@
       "belt": null,
       "gate": null,
       "airport": {
-        "iata": "SEZ",
-        "name": "Mahé, Seychelles",
-        "lat": -4.6743,
-        "lon": 55.5218
+        "iata": "FRA",
+        "name": "Frankfurt",
+        "lat": 50.0267,
+        "lon": 8.5584
       }
     },
     {
@@ -323,32 +323,6 @@
       }
     },
     {
-      "id": "a-AF470-2026-12-26",
-      "kind": "arrival",
-      "number": "AF470",
-      "codeshares": [
-        "MK933"
-      ],
-      "airline": "Air France",
-      "city": "Paris CDG",
-      "stops": [
-        "Paris CDG"
-      ],
-      "scheduled": "2026-12-26T08:20:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "CDG",
-        "name": "Paris CDG",
-        "lat": 49.009,
-        "lon": 2.5541
-      }
-    },
-    {
       "id": "d-4Y153-2026-12-26",
       "kind": "departure",
       "number": "4Y153",
@@ -394,6 +368,32 @@
         "name": "Bangalore",
         "lat": 13.1979,
         "lon": 77.7063
+      }
+    },
+    {
+      "id": "a-AF470-2026-12-26",
+      "kind": "arrival",
+      "number": "AF470",
+      "codeshares": [
+        "MK933"
+      ],
+      "airline": "Air France",
+      "city": "Paris CDG",
+      "stops": [
+        "Paris CDG"
+      ],
+      "scheduled": "2026-12-26T08:30:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "CDG",
+        "name": "Paris CDG",
+        "lat": 49.009,
+        "lon": 2.5541
       }
     },
     {
@@ -534,10 +534,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-26T09:10:00+04:00",
-      "estimated": "2026-12-26T08:49:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -730,10 +730,10 @@
         "Rome"
       ],
       "scheduled": "2026-12-26T11:25:00+04:00",
-      "estimated": "2026-12-26T11:14:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -826,10 +826,10 @@
         "Paris Orly"
       ],
       "scheduled": "2026-12-26T11:55:00+04:00",
-      "estimated": "2026-12-26T11:22:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -917,10 +917,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-26T12:35:00+04:00",
-      "estimated": "2026-12-26T12:19:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "02-03",
       "gate": null,
       "airport": {
