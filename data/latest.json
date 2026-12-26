@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-26T22:23:15.126Z",
+  "fetched": "2026-12-26T22:33:11.861Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -88,11 +88,11 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-27T06:25:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-27T09:32:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
+      "status": "delayed",
+      "statusText": "Delayed",
+      "belt": "04",
       "gate": null,
       "airport": {
         "iata": "FRA",
