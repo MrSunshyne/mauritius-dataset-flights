@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-26T17:13:13.852Z",
+  "fetched": "2026-12-26T17:33:13.423Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1687,10 +1687,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-26T17:35:00+04:00",
-      "estimated": "2026-12-26T21:18:00+04:00",
-      "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "estimated": null,
+      "actual": "2026-12-26T21:26:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1992,9 +1992,9 @@
       ],
       "scheduled": "2026-12-26T21:10:00+04:00",
       "estimated": null,
-      "actual": "2026-12-26T21:11:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-26T21:15:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -2071,7 +2071,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -2144,7 +2144,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -2170,7 +2170,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "17",
+      "gate": "18",
       "airport": {
         "iata": "LGW",
         "name": "London Gatwick",
@@ -2273,7 +2273,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
