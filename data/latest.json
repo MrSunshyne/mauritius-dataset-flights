@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-26T13:13:15.655Z",
+  "fetched": "2026-12-26T13:23:28.710Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1468,7 +1468,7 @@
       ],
       "scheduled": "2026-12-26T16:35:00+04:00",
       "estimated": null,
-      "actual": "2026-12-26T16:38:00+04:00",
+      "actual": "2026-12-26T16:42:00+04:00",
       "status": "departed",
       "statusText": "Take Off",
       "belt": null,
@@ -1517,10 +1517,10 @@
         "Seychelles"
       ],
       "scheduled": "2026-12-26T16:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-27T04:50:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -1543,10 +1543,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-26T17:10:00+04:00",
-      "estimated": "2026-12-26T17:14:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-26T17:14:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -1568,9 +1568,9 @@
       ],
       "scheduled": "2026-12-26T17:10:00+04:00",
       "estimated": null,
-      "actual": "2026-12-26T17:03:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-26T17:07:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1592,9 +1592,9 @@
       ],
       "scheduled": "2026-12-26T17:15:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-26T17:19:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "18",
       "airport": {
