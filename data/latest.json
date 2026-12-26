@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-26T10:33:15.177Z",
+  "fetched": "2026-12-26T10:43:17.886Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1052,9 +1052,9 @@
       ],
       "scheduled": "2026-12-26T14:15:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-26T14:36:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -1370,9 +1370,9 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
-      "gate": "19",
+      "gate": "18",
       "airport": {
         "iata": "JNB",
         "name": "Johannesburg",
@@ -1620,7 +1620,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "19",
+      "gate": "18",
       "airport": {
         "iata": "CPT",
         "name": "Cape Town",
