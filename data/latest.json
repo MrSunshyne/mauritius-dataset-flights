@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-26T09:53:13.418Z",
+  "fetched": "2026-12-26T10:03:16.432Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1046,7 +1046,7 @@
       "actual": "2026-12-26T13:44:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
-      "belt": "02-03",
+      "belt": "03-04",
       "gate": null,
       "airport": {
         "iata": "CDG",
@@ -1146,7 +1146,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "01",
+      "belt": "05",
       "gate": null,
       "airport": {
         "iata": "ZRH",
@@ -1319,10 +1319,10 @@
         "Seychelles"
       ],
       "scheduled": "2026-12-26T16:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-27T03:50:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -1517,9 +1517,9 @@
         "Seychelles"
       ],
       "scheduled": "2026-12-26T16:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-27T04:50:00+04:00",
       "actual": null,
-      "status": "scheduled",
+      "status": "estimated",
       "statusText": "Check-in",
       "belt": null,
       "gate": "16",
@@ -1642,7 +1642,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "28",
       "airport": {
