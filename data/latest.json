@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-26T10:13:14.781Z",
+  "fetched": "2026-12-26T10:19:16.762Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1072,7 +1072,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "04",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RUN",
@@ -1094,8 +1094,8 @@
       "scheduled": "2026-12-26T14:25:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "18",
       "airport": {
@@ -1118,10 +1118,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-26T14:40:00+04:00",
-      "estimated": "2026-12-26T14:04:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-26T14:17:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "02",
       "gate": null,
       "airport": {
@@ -1143,9 +1143,9 @@
       ],
       "scheduled": "2026-12-26T14:50:00+04:00",
       "estimated": null,
-      "actual": "2026-12-26T14:02:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-26T14:12:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -1166,10 +1166,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-26T15:15:00+04:00",
-      "estimated": "2026-12-26T17:15:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -1372,7 +1372,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "26",
+      "gate": "19",
       "airport": {
         "iata": "JNB",
         "name": "Johannesburg",
@@ -1618,9 +1618,9 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
-      "gate": "26",
+      "gate": "19",
       "airport": {
         "iata": "CPT",
         "name": "Cape Town",
