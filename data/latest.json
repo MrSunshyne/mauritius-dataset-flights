@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-25T23:53:12.980Z",
+  "fetched": "2026-12-26T00:03:13.689Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -17,9 +17,9 @@
       ],
       "scheduled": "2026-12-26T01:10:00+04:00",
       "estimated": null,
-      "actual": "2026-12-26T00:38:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -115,10 +115,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-26T06:40:00+04:00",
-      "estimated": "2026-12-26T06:27:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -572,6 +572,30 @@
       }
     },
     {
+      "id": "a-MK059-2026-12-26",
+      "kind": "arrival",
+      "number": "MK059",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "Geneva",
+      "stops": [
+        "Geneva"
+      ],
+      "scheduled": "2026-12-26T09:50:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "GVA",
+        "name": "Geneva",
+        "lat": 46.2381,
+        "lon": 6.109
+      }
+    },
+    {
       "id": "d-MK218-2026-12-26",
       "kind": "departure",
       "number": "MK218",
@@ -816,6 +840,23 @@
       }
     },
     {
+      "id": "a-HY3245-2026-12-26",
+      "kind": "arrival",
+      "number": "HY3245",
+      "codeshares": [],
+      "airline": "Uzbekistan Airways",
+      "city": "",
+      "stops": [],
+      "scheduled": "2026-12-26T12:00:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": null
+    },
+    {
       "id": "d-MK130-2026-12-26",
       "kind": "departure",
       "number": "MK130",
@@ -964,6 +1005,23 @@
         "lat": 19.0887,
         "lon": 72.8679
       }
+    },
+    {
+      "id": "d-HY3246-2026-12-26",
+      "kind": "departure",
+      "number": "HY3246",
+      "codeshares": [],
+      "airline": "Uzbekistan Airways",
+      "city": "",
+      "stops": [],
+      "scheduled": "2026-12-26T13:30:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": null
     },
     {
       "id": "a-AF418-2026-12-26",
