@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-26T04:03:14.094Z",
+  "fetched": "2026-12-26T04:13:14.011Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -311,10 +311,10 @@
       "scheduled": "2026-12-26T08:15:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "gate-closed",
-      "statusText": "Closed",
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
-      "gate": "28",
+      "gate": "18",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
@@ -333,10 +333,10 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-26T08:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-26T08:10:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -357,10 +357,10 @@
         "Bangalore"
       ],
       "scheduled": "2026-12-26T08:30:00+04:00",
-      "estimated": "2026-12-26T08:16:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-26T08:09:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -384,9 +384,9 @@
       ],
       "scheduled": "2026-12-26T08:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-26T07:57:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-26T08:05:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -411,8 +411,8 @@
       "scheduled": "2026-12-26T08:35:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -462,8 +462,8 @@
       "scheduled": "2026-12-26T08:40:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -512,8 +512,8 @@
       "scheduled": "2026-12-26T09:00:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -565,7 +565,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "18",
+      "gate": "26",
       "airport": {
         "iata": "BLR",
         "name": "Bangalore",
@@ -846,23 +846,6 @@
       }
     },
     {
-      "id": "a-HY3245-2026-12-26",
-      "kind": "arrival",
-      "number": "HY3245",
-      "codeshares": [],
-      "airline": "Uzbekistan Airways",
-      "city": "",
-      "stops": [],
-      "scheduled": "2026-12-26T12:00:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": "04",
-      "gate": null,
-      "airport": null
-    },
-    {
       "id": "a-UZ3245-2026-12-26",
       "kind": "arrival",
       "number": "UZ3245",
@@ -877,6 +860,23 @@
       "statusText": "",
       "belt": "04",
       "gate": null,
+      "airport": null
+    },
+    {
+      "id": "d-UZ3246-2026-12-26",
+      "kind": "departure",
+      "number": "UZ3246",
+      "codeshares": [],
+      "airline": "",
+      "city": "",
+      "stops": [],
+      "scheduled": "2026-12-26T12:00:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": "19",
       "airport": null
     },
     {
@@ -1028,23 +1028,6 @@
         "lat": 19.0887,
         "lon": 72.8679
       }
-    },
-    {
-      "id": "d-HY3246-2026-12-26",
-      "kind": "departure",
-      "number": "HY3246",
-      "codeshares": [],
-      "airline": "Uzbekistan Airways",
-      "city": "",
-      "stops": [],
-      "scheduled": "2026-12-26T13:30:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": "19",
-      "airport": null
     },
     {
       "id": "a-AF418-2026-12-26",
