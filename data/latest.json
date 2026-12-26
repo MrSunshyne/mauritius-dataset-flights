@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-26T07:03:14.982Z",
+  "fetched": "2026-12-26T07:13:14.094Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -662,8 +662,8 @@
       "scheduled": "2026-12-26T10:55:00+04:00",
       "estimated": "2026-12-26T13:25:00+04:00",
       "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "status": "cancelled",
+      "statusText": "Cancelled",
       "belt": "02",
       "gate": null,
       "airport": {
@@ -687,9 +687,9 @@
       ],
       "scheduled": "2026-12-26T11:00:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-26T10:57:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -736,10 +736,10 @@
         "Rome"
       ],
       "scheduled": "2026-12-26T11:25:00+04:00",
-      "estimated": "2026-12-26T11:14:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-26T11:08:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -786,8 +786,8 @@
       "scheduled": "2026-12-26T11:40:00+04:00",
       "estimated": "2026-12-26T14:10:00+04:00",
       "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "status": "cancelled",
+      "statusText": "Cancelled",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -1687,10 +1687,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-26T17:35:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-26T20:10:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1762,12 +1762,12 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-26T18:20:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-26T21:10:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": null,
-      "gate": "26",
+      "gate": "17",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
