@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-26T14:13:18.535Z",
+  "fetched": "2026-12-26T14:23:13.426Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1309,9 +1309,9 @@
       }
     },
     {
-      "id": "a-HM049-2026-12-26",
+      "id": "a-HM049D-2026-12-26",
       "kind": "arrival",
-      "number": "HM049",
+      "number": "HM049D",
       "codeshares": [],
       "airline": "Air Seychelles",
       "city": "Seychelles",
@@ -1739,9 +1739,9 @@
       ],
       "scheduled": "2026-12-26T18:15:00+04:00",
       "estimated": null,
-      "actual": "2026-12-26T18:09:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-26T18:16:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -1788,7 +1788,7 @@
         "Dubai"
       ],
       "scheduled": "2026-12-26T18:30:00+04:00",
-      "estimated": "2026-12-26T18:09:00+04:00",
+      "estimated": "2026-12-26T18:17:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -2120,7 +2120,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "16",
       "airport": {
