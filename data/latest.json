@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-26T02:13:13.239Z",
+  "fetched": "2026-12-26T02:23:12.445Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -115,10 +115,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-26T06:40:00+04:00",
-      "estimated": "2026-12-26T06:17:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-26T06:16:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -563,7 +563,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "18",
       "airport": {
