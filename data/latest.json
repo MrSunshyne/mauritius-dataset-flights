@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-26T10:23:17.413Z",
+  "fetched": "2026-12-26T10:33:15.177Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -863,23 +863,6 @@
       "airport": null
     },
     {
-      "id": "d-UZ3246-2026-12-26",
-      "kind": "departure",
-      "number": "UZ3246",
-      "codeshares": [],
-      "airline": "",
-      "city": "",
-      "stops": [],
-      "scheduled": "2026-12-26T12:00:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": "19",
-      "airport": null
-    },
-    {
       "id": "d-MK130-2026-12-26",
       "kind": "departure",
       "number": "MK130",
@@ -1106,6 +1089,23 @@
       }
     },
     {
+      "id": "d-UZ3246-2026-12-26",
+      "kind": "departure",
+      "number": "UZ3246",
+      "codeshares": [],
+      "airline": "",
+      "city": "",
+      "stops": [],
+      "scheduled": "2026-12-26T14:30:00+04:00",
+      "estimated": null,
+      "actual": "2026-12-26T14:14:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
+      "belt": null,
+      "gate": "19",
+      "airport": null
+    },
+    {
       "id": "a-EK709-2026-12-26",
       "kind": "arrival",
       "number": "EK709",
@@ -1295,7 +1295,7 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-26T15:45:00+04:00",
-      "estimated": "2026-12-26T15:54:00+04:00",
+      "estimated": "2026-12-26T15:35:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
@@ -1443,7 +1443,7 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-26T16:25:00+04:00",
-      "estimated": "2026-12-26T16:19:00+04:00",
+      "estimated": "2026-12-26T16:11:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
@@ -1870,7 +1870,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "17",
+      "gate": "19",
       "airport": {
         "iata": "SEZ",
         "name": "Mahé, Seychelles",
