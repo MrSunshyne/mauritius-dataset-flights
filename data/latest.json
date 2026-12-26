@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-26T03:53:16.745Z",
+  "fetched": "2026-12-26T04:03:14.094Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -311,8 +311,8 @@
       "scheduled": "2026-12-26T08:15:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "gate-closed",
+      "statusText": "Closed",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -383,10 +383,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-26T08:30:00+04:00",
-      "estimated": "2026-12-26T07:58:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-26T07:57:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -851,6 +851,23 @@
       "number": "HY3245",
       "codeshares": [],
       "airline": "Uzbekistan Airways",
+      "city": "",
+      "stops": [],
+      "scheduled": "2026-12-26T12:00:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": "04",
+      "gate": null,
+      "airport": null
+    },
+    {
+      "id": "a-UZ3245-2026-12-26",
+      "kind": "arrival",
+      "number": "UZ3245",
+      "codeshares": [],
+      "airline": "",
       "city": "",
       "stops": [],
       "scheduled": "2026-12-26T12:00:00+04:00",
