@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-26T07:23:17.814Z",
+  "fetched": "2026-12-26T07:33:13.910Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -833,9 +833,9 @@
       ],
       "scheduled": "2026-12-26T11:55:00+04:00",
       "estimated": null,
-      "actual": "2026-12-26T11:21:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-26T11:29:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "03-04",
       "gate": null,
       "airport": {
@@ -1443,10 +1443,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-26T16:25:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-26T16:19:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -1567,10 +1567,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-26T17:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-26T17:14:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "02-03",
       "gate": null,
       "airport": {
