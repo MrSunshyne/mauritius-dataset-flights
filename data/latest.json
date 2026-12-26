@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-26T20:13:15.589Z",
+  "fetched": "2026-12-26T20:15:40.577Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -51,6 +51,30 @@
         "name": "Nairobi",
         "lat": -1.3189,
         "lon": 36.9282
+      }
+    },
+    {
+      "id": "d-HM48D-2026-12-27",
+      "kind": "departure",
+      "number": "HM48D",
+      "codeshares": [],
+      "airline": "Air Seychelles",
+      "city": "Seychelles",
+      "stops": [
+        "Seychelles"
+      ],
+      "scheduled": "2026-12-27T04:50:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": "15",
+      "airport": {
+        "iata": "SEZ",
+        "name": "Mahé, Seychelles",
+        "lat": -4.6743,
+        "lon": 55.5218
       }
     },
     {
