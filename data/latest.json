@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-26T23:44:27.894Z",
+  "fetched": "2026-12-26T23:53:14.490Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -40,10 +40,10 @@
         "Nairobi"
       ],
       "scheduled": "2026-12-27T03:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-27T03:49:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "24",
       "airport": {
