@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-27T16:23:13.932Z",
+  "fetched": "2026-12-27T16:33:16.259Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1944,10 +1944,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-27T20:30:00+04:00",
-      "estimated": "2026-12-27T20:25:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-27T20:10:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1968,10 +1968,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-27T20:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-27T20:31:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -2068,10 +2068,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-27T21:50:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-27T22:05:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
