@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-27T04:53:13.667Z",
+  "fetched": "2026-12-27T05:03:14.494Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -436,10 +436,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-27T08:50:00+04:00",
-      "estimated": "2026-12-27T08:43:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-27T08:52:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "22",
       "airport": {
@@ -460,10 +460,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-27T09:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-27T08:53:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -487,9 +487,9 @@
       ],
       "scheduled": "2026-12-27T09:10:00+04:00",
       "estimated": null,
-      "actual": "2026-12-27T08:49:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-27T08:56:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -512,8 +512,8 @@
       "scheduled": "2026-12-27T09:30:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -782,7 +782,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "04",
+      "belt": "04-05",
       "gate": null,
       "airport": {
         "iata": "ORY",
