@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-27T02:23:13.448Z",
+  "fetched": "2026-12-27T02:33:18.641Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -116,9 +116,9 @@
       ],
       "scheduled": "2026-12-27T06:35:00+04:00",
       "estimated": null,
-      "actual": "2026-12-27T06:18:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-27T06:24:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -139,7 +139,7 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-27T06:55:00+04:00",
-      "estimated": "2026-12-27T06:47:00+04:00",
+      "estimated": "2026-12-27T06:51:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
@@ -187,7 +187,7 @@
         "London Gatwick"
       ],
       "scheduled": "2026-12-27T07:40:00+04:00",
-      "estimated": "2026-12-27T08:44:00+04:00",
+      "estimated": "2026-12-27T08:01:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
@@ -311,7 +311,7 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-27T08:30:00+04:00",
-      "estimated": "2026-12-27T07:59:00+04:00",
+      "estimated": "2026-12-27T08:07:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
