@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-27T04:03:17.541Z",
+  "fetched": "2026-12-27T04:13:14.025Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -188,9 +188,9 @@
       ],
       "scheduled": "2026-12-27T07:40:00+04:00",
       "estimated": null,
-      "actual": "2026-12-27T08:01:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-27T08:08:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -311,10 +311,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-27T08:30:00+04:00",
-      "estimated": "2026-12-27T08:07:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-27T08:08:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -388,8 +388,8 @@
       "scheduled": "2026-12-27T08:40:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -438,8 +438,8 @@
       "scheduled": "2026-12-27T08:50:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "22",
       "airport": {
