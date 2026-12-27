@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-27T01:03:14.600Z",
+  "fetched": "2026-12-27T01:13:13.158Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -17,9 +17,9 @@
       ],
       "scheduled": "2026-12-27T02:55:00+04:00",
       "estimated": null,
-      "actual": "2026-12-27T02:50:00+04:00",
-      "status": "arrived",
-      "statusText": "Arrived",
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -88,10 +88,10 @@
         "Frankfurt"
       ],
       "scheduled": "2026-12-27T06:25:00+04:00",
-      "estimated": "2026-12-27T09:32:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1274,10 +1274,10 @@
         "Seychelles"
       ],
       "scheduled": "2026-12-27T16:00:00+04:00",
-      "estimated": "2026-12-27T04:47:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "05",
       "gate": null,
       "airport": {
