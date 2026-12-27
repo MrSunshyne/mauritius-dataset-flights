@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-27T02:33:18.641Z",
+  "fetched": "2026-12-27T02:43:24.357Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -285,10 +285,10 @@
         "Bangalore"
       ],
       "scheduled": "2026-12-27T08:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-27T08:29:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -315,7 +315,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "04-05",
+      "belt": "04",
       "gate": null,
       "airport": {
         "iata": "CDG",
@@ -410,7 +410,7 @@
         "Vienna"
       ],
       "scheduled": "2026-12-27T08:40:00+04:00",
-      "estimated": "2026-12-27T08:20:00+04:00",
+      "estimated": "2026-12-27T08:29:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
@@ -486,7 +486,7 @@
         "Dubai"
       ],
       "scheduled": "2026-12-27T09:10:00+04:00",
-      "estimated": "2026-12-27T08:47:00+04:00",
+      "estimated": "2026-12-27T08:43:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
