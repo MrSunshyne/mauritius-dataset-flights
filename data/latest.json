@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-27T16:53:13.627Z",
+  "fetched": "2026-12-27T17:03:14.495Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -2018,11 +2018,11 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-27T21:00:00+04:00",
-      "estimated": "2026-12-27T20:59:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
-      "belt": "06",
+      "estimated": null,
+      "actual": "2026-12-27T20:56:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -2044,8 +2044,8 @@
       "scheduled": "2026-12-27T21:40:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "15",
       "airport": {
@@ -2072,7 +2072,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
@@ -2223,7 +2223,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "06",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "RRG",
