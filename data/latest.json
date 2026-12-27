@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-27T18:53:14.783Z",
+  "fetched": "2026-12-27T19:03:33.375Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -2171,10 +2171,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-27T22:35:00+04:00",
-      "estimated": "2026-12-27T22:42:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-27T22:58:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -2195,10 +2195,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-27T22:45:00+04:00",
-      "estimated": "2026-12-27T22:41:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-27T22:52:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "17",
       "airport": {
