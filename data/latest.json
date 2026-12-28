@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-28T07:24:01.547Z",
+  "fetched": "2026-12-28T07:33:21.846Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -616,10 +616,10 @@
         "Rome"
       ],
       "scheduled": "2026-12-28T11:25:00+04:00",
-      "estimated": "2026-12-28T11:40:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-28T11:27:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -690,8 +690,8 @@
       "scheduled": "2026-12-28T11:45:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1416,10 +1416,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-28T17:10:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-28T17:15:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -1970,10 +1970,10 @@
         "Warsaw"
       ],
       "scheduled": "2026-12-28T21:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-28T21:22:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "05",
       "gate": null,
       "airport": {
