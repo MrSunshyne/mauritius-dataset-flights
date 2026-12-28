@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-28T18:43:13.979Z",
+  "fetched": "2026-12-28T18:53:35.366Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -2020,10 +2020,10 @@
         "Rome"
       ],
       "scheduled": "2026-12-28T22:20:00+04:00",
-      "estimated": "2026-12-28T22:29:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-28T22:48:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "15",
       "airport": {
@@ -2074,10 +2074,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-28T22:30:00+04:00",
-      "estimated": "2026-12-28T22:42:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-28T22:42:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "22-23",
       "airport": {
@@ -2101,7 +2101,7 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-28T22:35:00+04:00",
-      "estimated": "2026-12-28T22:40:00+04:00",
+      "estimated": "2026-12-28T22:43:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -2128,10 +2128,10 @@
         "Kuala Lumpur"
       ],
       "scheduled": "2026-12-28T22:50:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-28T22:49:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -2154,10 +2154,10 @@
         "Chennai"
       ],
       "scheduled": "2026-12-28T23:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-28T22:52:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "24",
       "airport": {
