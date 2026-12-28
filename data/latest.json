@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-28T07:33:21.846Z",
+  "fetched": "2026-12-28T07:43:14.119Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -617,9 +617,9 @@
       ],
       "scheduled": "2026-12-28T11:25:00+04:00",
       "estimated": null,
-      "actual": "2026-12-28T11:27:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-28T11:34:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -664,10 +664,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-28T11:40:00+04:00",
-      "estimated": "2026-12-28T11:36:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-28T11:39:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -712,10 +712,10 @@
         "Paris Orly"
       ],
       "scheduled": "2026-12-28T11:55:00+04:00",
-      "estimated": "2026-12-28T11:33:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-28T11:40:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04-05",
       "gate": null,
       "airport": {
