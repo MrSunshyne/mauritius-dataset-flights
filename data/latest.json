@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-28T05:53:25.419Z",
+  "fetched": "2026-12-28T06:03:15.412Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -366,7 +366,7 @@
         "Vienna"
       ],
       "scheduled": "2026-12-28T08:40:00+04:00",
-      "estimated": "2026-12-28T08:21:00+04:00",
+      "estimated": "2026-12-28T13:20:00+04:00",
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
@@ -493,9 +493,9 @@
       ],
       "scheduled": "2026-12-28T10:00:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "actual": "2026-12-28T10:01:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -544,8 +544,8 @@
       "scheduled": "2026-12-28T10:35:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "28",
       "airport": {
