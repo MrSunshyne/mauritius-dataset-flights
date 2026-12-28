@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-28T17:13:17.406Z",
+  "fetched": "2026-12-28T17:23:26.776Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1970,10 +1970,10 @@
         "Warsaw"
       ],
       "scheduled": "2026-12-28T21:55:00+04:00",
-      "estimated": "2026-12-28T21:22:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-28T21:19:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -2022,8 +2022,8 @@
       "scheduled": "2026-12-28T22:20:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "15",
       "airport": {
