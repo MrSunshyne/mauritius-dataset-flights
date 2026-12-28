@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-28T19:13:32.718Z",
+  "fetched": "2026-12-28T19:23:13.909Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -2048,10 +2048,10 @@
         "Perth"
       ],
       "scheduled": "2026-12-28T22:20:00+04:00",
-      "estimated": "2026-12-28T23:04:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-28T23:18:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "18",
       "airport": {
@@ -2154,10 +2154,10 @@
         "Chennai"
       ],
       "scheduled": "2026-12-28T23:00:00+04:00",
-      "estimated": "2026-12-28T23:05:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-28T23:10:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "24",
       "airport": {
