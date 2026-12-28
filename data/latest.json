@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-28T10:03:17.960Z",
+  "fetched": "2026-12-28T10:13:14.568Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -916,7 +916,7 @@
       "actual": "2026-12-28T13:45:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
-      "belt": "01",
+      "belt": "06",
       "gate": null,
       "airport": {
         "iata": "RUN",
@@ -1017,8 +1017,8 @@
       "scheduled": "2026-12-28T14:45:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "24",
       "airport": {
