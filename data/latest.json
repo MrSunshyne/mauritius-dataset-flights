@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-28T14:43:14.313Z",
+  "fetched": "2026-12-28T14:53:13.266Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1490,10 +1490,10 @@
         "Nairobi"
       ],
       "scheduled": "2026-12-28T17:30:00+04:00",
-      "estimated": "2026-12-28T18:35:00+04:00",
-      "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "estimated": null,
+      "actual": "2026-12-28T18:50:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -2106,7 +2106,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "17",
+      "gate": "26",
       "airport": {
         "iata": "CDG",
         "name": "Paris CDG",
