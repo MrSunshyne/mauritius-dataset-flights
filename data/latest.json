@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-27T23:53:14.258Z",
+  "fetched": "2026-12-28T00:03:17.036Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -67,10 +67,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-28T06:40:00+04:00",
-      "estimated": "2026-12-28T06:25:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -550,6 +550,30 @@
       }
     },
     {
+      "id": "a-UU120-2026-12-28",
+      "kind": "arrival",
+      "number": "UU120",
+      "codeshares": [],
+      "airline": "Air Austral",
+      "city": "St Denis Reunion",
+      "stops": [
+        "St Denis Reunion"
+      ],
+      "scheduled": "2026-12-28T10:45:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "RUN",
+        "name": "St Denis, Réunion",
+        "lat": -20.8901,
+        "lon": 55.5189
+      }
+    },
+    {
       "id": "a-MK209-2026-12-28",
       "kind": "arrival",
       "number": "MK209",
@@ -597,6 +621,30 @@
         "name": "Rome",
         "lat": 41.8045,
         "lon": 12.252
+      }
+    },
+    {
+      "id": "d-UU121-2026-12-28",
+      "kind": "departure",
+      "number": "UU121",
+      "codeshares": [],
+      "airline": "Air Austral",
+      "city": "St Denis Reunion",
+      "stops": [
+        "St Denis Reunion"
+      ],
+      "scheduled": "2026-12-28T11:35:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "RUN",
+        "name": "St Denis, Réunion",
+        "lat": -20.8901,
+        "lon": 55.5189
       }
     },
     {
