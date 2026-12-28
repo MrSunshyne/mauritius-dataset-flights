@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-28T20:13:15.740Z",
+  "fetched": "2026-12-28T20:23:14.193Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -146,7 +146,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "BOM",
