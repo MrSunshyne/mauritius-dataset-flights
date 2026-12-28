@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-28T03:23:15.403Z",
+  "fetched": "2026-12-28T03:33:15.452Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -94,9 +94,9 @@
       ],
       "scheduled": "2026-12-28T06:55:00+04:00",
       "estimated": null,
-      "actual": "2026-12-28T07:13:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-28T07:24:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -117,10 +117,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-28T07:30:00+04:00",
-      "estimated": "2026-12-28T07:20:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-28T07:26:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -545,7 +545,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -862,10 +862,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-28T13:20:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-28T12:53:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "04-05",
       "gate": null,
       "airport": {
