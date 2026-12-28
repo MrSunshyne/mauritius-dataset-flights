@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-28T12:03:13.554Z",
+  "fetched": "2026-12-28T12:13:26.631Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1192,7 +1192,7 @@
         "Seychelles"
       ],
       "scheduled": "2026-12-28T16:00:00+04:00",
-      "estimated": "2026-12-28T17:55:00+04:00",
+      "estimated": "2026-12-28T18:00:00+04:00",
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
@@ -1216,10 +1216,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-28T16:00:00+04:00",
-      "estimated": "2026-12-28T16:08:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-28T16:08:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "02",
       "gate": null,
       "airport": {
@@ -1240,7 +1240,7 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-28T16:15:00+04:00",
-      "estimated": "2026-12-28T16:01:00+04:00",
+      "estimated": "2026-12-28T16:12:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -1318,8 +1318,8 @@
       "scheduled": "2026-12-28T16:35:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1344,8 +1344,8 @@
       "scheduled": "2026-12-28T16:35:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -1371,7 +1371,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "17",
+      "gate": "26",
       "airport": {
         "iata": "SEZ",
         "name": "Mahé, Seychelles",
@@ -1722,8 +1722,8 @@
       "scheduled": "2026-12-28T18:30:00+04:00",
       "estimated": "2026-12-28T19:35:00+04:00",
       "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "status": "estimated",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "24",
       "airport": {
