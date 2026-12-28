@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-28T09:13:15.128Z",
+  "fetched": "2026-12-28T09:23:16.458Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -366,10 +366,10 @@
         "Vienna"
       ],
       "scheduled": "2026-12-28T08:40:00+04:00",
-      "estimated": "2026-12-28T13:20:00+04:00",
-      "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "estimated": null,
+      "actual": "2026-12-28T13:18:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -889,9 +889,9 @@
       ],
       "scheduled": "2026-12-28T13:45:00+04:00",
       "estimated": null,
-      "actual": "2026-12-28T13:07:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-28T13:12:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -912,10 +912,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-28T14:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-28T13:42:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -1295,7 +1295,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "22-23",
       "airport": {
@@ -1467,7 +1467,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "26",
       "airport": {
