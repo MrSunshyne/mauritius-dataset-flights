@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-28T06:03:15.412Z",
+  "fetched": "2026-12-28T06:13:12.568Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -566,10 +566,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-28T10:45:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-28T10:20:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -664,10 +664,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-28T11:40:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-28T11:36:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1118,10 +1118,10 @@
         "Jeddah"
       ],
       "scheduled": "2026-12-28T15:35:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-28T16:21:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "04-05",
       "gate": null,
       "airport": {
