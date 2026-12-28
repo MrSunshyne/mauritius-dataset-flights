@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-28T13:53:14.453Z",
+  "fetched": "2026-12-28T14:03:12.741Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1192,10 +1192,10 @@
         "Seychelles"
       ],
       "scheduled": "2026-12-28T16:00:00+04:00",
-      "estimated": "2026-12-28T18:00:00+04:00",
-      "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "estimated": null,
+      "actual": "2026-12-28T17:58:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -1645,9 +1645,9 @@
       ],
       "scheduled": "2026-12-28T18:15:00+04:00",
       "estimated": null,
-      "actual": "2026-12-28T17:50:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-28T17:56:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -1670,8 +1670,8 @@
       "scheduled": "2026-12-28T18:20:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "24",
       "airport": {
