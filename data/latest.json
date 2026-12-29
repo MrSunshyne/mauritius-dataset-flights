@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-29T21:13:12.497Z",
+  "fetched": "2026-12-29T21:23:14.299Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1155,12 +1155,12 @@
       "stops": [
         "Seychelles"
       ],
-      "scheduled": "2026-12-30T14:40:00+04:00",
+      "scheduled": "2026-12-30T14:30:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": null,
+      "belt": "05",
       "gate": null,
       "airport": {
         "iata": "SEZ",
