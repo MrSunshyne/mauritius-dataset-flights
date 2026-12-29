@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-29T11:43:14.213Z",
+  "fetched": "2026-12-29T11:53:14.666Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1000,10 +1000,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-29T15:20:00+04:00",
-      "estimated": "2026-12-29T15:38:00+04:00",
+      "estimated": "2026-12-29T15:28:00+04:00",
       "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "status": "gate-closed",
+      "statusText": "Closed",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -1049,9 +1049,9 @@
       ],
       "scheduled": "2026-12-29T15:40:00+04:00",
       "estimated": null,
-      "actual": "2026-12-29T15:41:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-29T15:46:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1100,10 +1100,10 @@
         "Kuala Lumpur"
       ],
       "scheduled": "2026-12-29T16:00:00+04:00",
-      "estimated": "2026-12-29T15:48:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-29T15:47:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -1547,7 +1547,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "26",
+      "gate": "17",
       "airport": {
         "iata": "CPT",
         "name": "Cape Town",
@@ -1669,7 +1669,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "17",
+      "gate": "26",
       "airport": {
         "iata": "JNB",
         "name": "Johannesburg",
