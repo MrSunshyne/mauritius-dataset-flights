@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-29T04:33:15.876Z",
+  "fetched": "2026-12-29T04:53:16.463Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -139,10 +139,10 @@
         "London Gatwick"
       ],
       "scheduled": "2026-12-29T07:40:00+04:00",
-      "estimated": "2026-12-29T08:40:00+04:00",
-      "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "estimated": null,
+      "actual": "2026-12-29T08:45:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -213,10 +213,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-29T08:10:00+04:00",
-      "estimated": "2026-12-29T08:15:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-29T08:50:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -288,9 +288,9 @@
       ],
       "scheduled": "2026-12-29T08:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-29T08:28:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-29T08:31:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -312,9 +312,9 @@
       ],
       "scheduled": "2026-12-29T08:35:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "actual": "2026-12-29T08:40:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -339,9 +339,9 @@
       ],
       "scheduled": "2026-12-29T08:40:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "gate-closed",
-      "statusText": "Closed",
+      "actual": "2026-12-29T08:46:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -364,10 +364,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-29T08:50:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-29T08:45:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "22",
       "airport": {
@@ -414,10 +414,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-29T09:10:00+04:00",
-      "estimated": "2026-12-29T08:51:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-29T08:44:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -661,7 +661,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
