@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-29T07:33:13.887Z",
+  "fetched": "2026-12-29T07:43:27.257Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -610,10 +610,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-29T11:40:00+04:00",
-      "estimated": "2026-12-29T11:47:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-29T11:36:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -682,10 +682,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-29T12:00:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-29T12:00:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -952,10 +952,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-29T15:15:00+04:00",
-      "estimated": "2026-12-29T17:15:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1248,10 +1248,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-29T16:25:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-29T16:23:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "01",
       "gate": null,
       "airport": {
