@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-29T03:53:12.782Z",
+  "fetched": "2026-12-29T04:03:12.784Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -139,7 +139,7 @@
         "London Gatwick"
       ],
       "scheduled": "2026-12-29T07:40:00+04:00",
-      "estimated": "2026-12-29T09:40:00+04:00",
+      "estimated": "2026-12-29T08:40:00+04:00",
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
@@ -164,9 +164,9 @@
       ],
       "scheduled": "2026-12-29T07:45:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "actual": "2026-12-29T07:54:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -391,7 +391,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "19",
       "airport": {
