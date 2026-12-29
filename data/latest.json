@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-28T23:53:11.762Z",
+  "fetched": "2026-12-29T00:03:13.754Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -177,6 +177,30 @@
         "name": "St Denis, Réunion",
         "lat": -20.8901,
         "lon": 55.5189
+      }
+    },
+    {
+      "id": "a-MK053-2026-12-29",
+      "kind": "arrival",
+      "number": "MK053",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "London Gatwick",
+      "stops": [
+        "London Gatwick"
+      ],
+      "scheduled": "2026-12-29T07:40:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "LGW",
+        "name": "London Gatwick",
+        "lat": 51.1487,
+        "lon": -0.1857
       }
     },
     {
@@ -1141,6 +1165,30 @@
       }
     },
     {
+      "id": "a-UU108-2026-12-29",
+      "kind": "arrival",
+      "number": "UU108",
+      "codeshares": [],
+      "airline": "Air Austral",
+      "city": "St Denis Reunion",
+      "stops": [
+        "St Denis Reunion"
+      ],
+      "scheduled": "2026-12-29T16:00:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "RUN",
+        "name": "St Denis, Réunion",
+        "lat": -20.8901,
+        "lon": 55.5189
+      }
+    },
+    {
       "id": "a-UU122-2026-12-29",
       "kind": "arrival",
       "number": "UU122",
@@ -1509,9 +1557,9 @@
       }
     },
     {
-      "id": "d-UU123-2026-12-29",
+      "id": "d-UU109-2026-12-29",
       "kind": "departure",
-      "number": "UU123",
+      "number": "UU109",
       "codeshares": [],
       "airline": "Air Austral",
       "city": "St Denis Reunion",
@@ -1533,16 +1581,16 @@
       }
     },
     {
-      "id": "a-UU108-2026-12-29",
-      "kind": "arrival",
-      "number": "UU108",
+      "id": "d-UU123-2026-12-29",
+      "kind": "departure",
+      "number": "UU123",
       "codeshares": [],
       "airline": "Air Austral",
       "city": "St Denis Reunion",
       "stops": [
         "St Denis Reunion"
       ],
-      "scheduled": "2026-12-29T17:35:00+04:00",
+      "scheduled": "2026-12-29T17:15:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
@@ -1665,30 +1713,6 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-29T18:15:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "RUN",
-        "name": "St Denis, Réunion",
-        "lat": -20.8901,
-        "lon": 55.5189
-      }
-    },
-    {
-      "id": "d-UU109-2026-12-29",
-      "kind": "departure",
-      "number": "UU109",
-      "codeshares": [],
-      "airline": "Air Austral",
-      "city": "St Denis Reunion",
-      "stops": [
-        "St Denis Reunion"
-      ],
-      "scheduled": "2026-12-29T18:20:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
