@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-30T20:33:14.304Z",
+  "fetched": "2026-12-30T20:43:17.020Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -91,7 +91,7 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-31T06:55:00+04:00",
-      "estimated": "2026-12-31T06:39:00+04:00",
+      "estimated": "2026-12-31T06:38:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
