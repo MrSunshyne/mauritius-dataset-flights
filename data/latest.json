@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-30T08:03:13.975Z",
+  "fetched": "2026-12-30T08:13:12.909Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -719,10 +719,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-30T11:40:00+04:00",
-      "estimated": "2026-12-30T12:09:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-30T12:09:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -743,10 +743,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-30T12:00:00+04:00",
-      "estimated": "2026-12-30T11:58:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-30T12:03:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -793,9 +793,9 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-30T12:25:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-30T12:50:00+04:00",
       "actual": null,
-      "status": "scheduled",
+      "status": "estimated",
       "statusText": "Check-in",
       "belt": null,
       "gate": "20",
@@ -1389,10 +1389,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-30T16:20:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-30T18:50:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1465,10 +1465,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-30T17:05:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-30T17:15:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": null,
       "gate": "20",
       "airport": {
