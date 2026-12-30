@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-30T02:53:35.896Z",
+  "fetched": "2026-12-30T03:03:14.039Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -120,10 +120,10 @@
         "Mumbai"
       ],
       "scheduled": "2026-12-30T06:55:00+04:00",
-      "estimated": "2026-12-30T06:54:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-30T06:55:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -149,8 +149,8 @@
       "scheduled": "2026-12-30T07:30:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "21",
       "airport": {
