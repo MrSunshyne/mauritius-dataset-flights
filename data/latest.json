@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-30T00:03:13.609Z",
+  "fetched": "2026-12-30T00:13:11.389Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -142,10 +142,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-30T06:40:00+04:00",
-      "estimated": "2026-12-30T06:28:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -921,6 +921,30 @@
       }
     },
     {
+      "id": "a-UU104-2026-12-30",
+      "kind": "arrival",
+      "number": "UU104",
+      "codeshares": [],
+      "airline": "Air Austral",
+      "city": "St Denis Reunion",
+      "stops": [
+        "St Denis Reunion"
+      ],
+      "scheduled": "2026-12-30T12:35:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "RUN",
+        "name": "St Denis, Réunion",
+        "lat": -20.8901,
+        "lon": 55.5189
+      }
+    },
+    {
       "id": "a-TK176-2026-12-30",
       "kind": "arrival",
       "number": "TK176",
@@ -1069,6 +1093,30 @@
       }
     },
     {
+      "id": "d-UU105-2026-12-30",
+      "kind": "departure",
+      "number": "UU105",
+      "codeshares": [],
+      "airline": "Air Austral",
+      "city": "St Denis Reunion",
+      "stops": [
+        "St Denis Reunion"
+      ],
+      "scheduled": "2026-12-30T13:35:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "RUN",
+        "name": "St Denis, Réunion",
+        "lat": -20.8901,
+        "lon": 55.5189
+      }
+    },
+    {
       "id": "a-AF418-2026-12-30",
       "kind": "arrival",
       "number": "AF418",
@@ -1090,30 +1138,6 @@
         "name": "Paris CDG",
         "lat": 49.009,
         "lon": 2.5541
-      }
-    },
-    {
-      "id": "a-UU104-2026-12-30",
-      "kind": "arrival",
-      "number": "UU104",
-      "codeshares": [],
-      "airline": "Air Austral",
-      "city": "St Denis Reunion",
-      "stops": [
-        "St Denis Reunion"
-      ],
-      "scheduled": "2026-12-30T14:00:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "RUN",
-        "name": "St Denis, Réunion",
-        "lat": -20.8901,
-        "lon": 55.5189
       }
     },
     {
@@ -1217,30 +1241,6 @@
         "name": "Dubai",
         "lat": 25.2498,
         "lon": 55.371
-      }
-    },
-    {
-      "id": "d-UU105-2026-12-30",
-      "kind": "departure",
-      "number": "UU105",
-      "codeshares": [],
-      "airline": "Air Austral",
-      "city": "St Denis Reunion",
-      "stops": [
-        "St Denis Reunion"
-      ],
-      "scheduled": "2026-12-30T14:45:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "RUN",
-        "name": "St Denis, Réunion",
-        "lat": -20.8901,
-        "lon": 55.5189
       }
     },
     {
