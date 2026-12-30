@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-30T13:23:13.716Z",
+  "fetched": "2026-12-30T13:33:15.034Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1465,10 +1465,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-30T16:35:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-30T17:40:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "15",
       "airport": {
@@ -1563,7 +1563,7 @@
         "St Denis Reunion"
       ],
       "scheduled": "2026-12-30T17:15:00+04:00",
-      "estimated": "2026-12-30T17:15:00+04:00",
+      "estimated": "2026-12-30T17:31:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -1615,7 +1615,7 @@
         "Jeddah"
       ],
       "scheduled": "2026-12-30T17:35:00+04:00",
-      "estimated": "2026-12-30T17:18:00+04:00",
+      "estimated": "2026-12-30T17:22:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -1750,7 +1750,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "17",
       "airport": {
