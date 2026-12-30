@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-30T14:43:12.605Z",
+  "fetched": "2026-12-30T14:53:19.801Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1589,10 +1589,10 @@
         "Nairobi"
       ],
       "scheduled": "2026-12-30T17:30:00+04:00",
-      "estimated": "2026-12-30T18:30:00+04:00",
-      "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "estimated": null,
+      "actual": "2026-12-30T18:43:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -1747,10 +1747,10 @@
         "Dubai"
       ],
       "scheduled": "2026-12-30T18:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-30T18:46:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "17",
       "airport": {
