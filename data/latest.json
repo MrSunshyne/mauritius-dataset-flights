@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-30T09:13:12.951Z",
+  "fetched": "2026-12-30T09:23:15.630Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -915,10 +915,10 @@
         "Seychelles"
       ],
       "scheduled": "2026-12-30T13:05:00+04:00",
-      "estimated": "2026-12-30T12:59:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-30T13:15:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -964,9 +964,9 @@
       ],
       "scheduled": "2026-12-30T13:15:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "actual": "2026-12-30T13:18:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -990,9 +990,9 @@
       ],
       "scheduled": "2026-12-30T13:20:00+04:00",
       "estimated": null,
-      "actual": "2026-12-30T13:11:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-30T13:17:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -1038,9 +1038,9 @@
       ],
       "scheduled": "2026-12-30T13:45:00+04:00",
       "estimated": null,
-      "actual": "2026-12-30T13:02:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-30T13:10:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04-05",
       "gate": null,
       "airport": {
@@ -1291,7 +1291,7 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-30T15:45:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-30T16:40:00+04:00",
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
