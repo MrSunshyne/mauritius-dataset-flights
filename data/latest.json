@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-30T09:33:15.911Z",
+  "fetched": "2026-12-30T09:43:12.960Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1063,8 +1063,8 @@
       "scheduled": "2026-12-30T14:00:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1139,10 +1139,10 @@
       ],
       "scheduled": "2026-12-30T14:30:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": "05",
+      "actual": "2026-12-30T13:40:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
+      "belt": "01",
       "gate": null,
       "airport": {
         "iata": "SEZ",
@@ -1443,8 +1443,8 @@
       "scheduled": "2026-12-30T16:35:00+04:00",
       "estimated": "2026-12-30T17:15:00+04:00",
       "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "status": "estimated",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "15",
       "airport": {
@@ -1594,7 +1594,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "19",
       "airport": {
