@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-29T23:53:14.679Z",
+  "fetched": "2026-12-30T00:03:13.609Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -64,10 +64,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-30T05:15:00+04:00",
-      "estimated": "2026-12-30T05:02:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -1292,6 +1292,30 @@
         "name": "St Denis, Réunion",
         "lat": -20.8901,
         "lon": 55.5189
+      }
+    },
+    {
+      "id": "a-SV481-2026-12-30",
+      "kind": "arrival",
+      "number": "SV481",
+      "codeshares": [],
+      "airline": "Saudi Arabian Airline",
+      "city": "Jeddah",
+      "stops": [
+        "Jeddah"
+      ],
+      "scheduled": "2026-12-30T15:35:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "JED",
+        "name": "Jeddah",
+        "lat": 21.6802,
+        "lon": 39.1574
       }
     },
     {
