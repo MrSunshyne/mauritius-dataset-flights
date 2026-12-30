@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-30T15:43:13.912Z",
+  "fetched": "2026-12-30T15:53:14.850Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1773,7 +1773,7 @@
         "Nairobi"
       ],
       "scheduled": "2026-12-30T18:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-30T19:50:00+04:00",
       "actual": null,
       "status": "boarding",
       "statusText": "Boarding",
@@ -1874,10 +1874,10 @@
         "Antananarivo"
       ],
       "scheduled": "2026-12-30T19:50:00+04:00",
-      "estimated": "2026-12-30T19:48:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-30T19:47:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1974,8 +1974,8 @@
       "scheduled": "2026-12-30T20:45:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -2158,7 +2158,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "26",
+      "gate": "16",
       "airport": {
         "iata": "CDG",
         "name": "Paris CDG",
