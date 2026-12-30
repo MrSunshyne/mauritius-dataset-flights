@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-30T17:23:31.084Z",
+  "fetched": "2026-12-30T17:33:14.023Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -2022,10 +2022,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-30T21:00:00+04:00",
-      "estimated": "2026-12-30T21:34:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-30T21:31:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -2048,10 +2048,10 @@
         "Delhi"
       ],
       "scheduled": "2026-12-30T21:00:00+04:00",
-      "estimated": "2026-12-30T21:19:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-30T21:30:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "24",
       "airport": {
