@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-30T05:43:26.683Z",
+  "fetched": "2026-12-30T05:53:12.121Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -495,10 +495,10 @@
         "Geneva"
       ],
       "scheduled": "2026-12-30T09:20:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-30T09:43:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "17",
       "airport": {
@@ -521,10 +521,10 @@
         "Zurich"
       ],
       "scheduled": "2026-12-30T09:25:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-30T09:50:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -572,9 +572,9 @@
       ],
       "scheduled": "2026-12-30T09:50:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-30T09:48:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -599,8 +599,8 @@
       "scheduled": "2026-12-30T10:00:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "gate-closed",
+      "statusText": "Closed",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -796,7 +796,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -942,7 +942,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
