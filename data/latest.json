@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-30T00:13:11.389Z",
+  "fetched": "2026-12-30T00:23:13.228Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -651,6 +651,32 @@
       }
     },
     {
+      "id": "a-MK209-2026-12-30",
+      "kind": "arrival",
+      "number": "MK209",
+      "codeshares": [
+        "AF7952"
+      ],
+      "airline": "Air Mauritius",
+      "city": "St Denis Reunion",
+      "stops": [
+        "St Denis Reunion"
+      ],
+      "scheduled": "2026-12-30T09:50:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "RUN",
+        "name": "St Denis, Réunion",
+        "lat": -20.8901,
+        "lon": 55.5189
+      }
+    },
+    {
       "id": "d-MK218-2026-12-30",
       "kind": "departure",
       "number": "MK218",
@@ -722,32 +748,6 @@
         "name": "Paris CDG",
         "lat": 49.009,
         "lon": 2.5541
-      }
-    },
-    {
-      "id": "a-MK209-2026-12-30",
-      "kind": "arrival",
-      "number": "MK209",
-      "codeshares": [
-        "AF7952"
-      ],
-      "airline": "Air Mauritius",
-      "city": "St Denis Reunion",
-      "stops": [
-        "St Denis Reunion"
-      ],
-      "scheduled": "2026-12-30T11:00:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "RUN",
-        "name": "St Denis, Réunion",
-        "lat": -20.8901,
-        "lon": 55.5189
       }
     },
     {
