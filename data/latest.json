@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-30T16:43:14.581Z",
+  "fetched": "2026-12-30T16:53:30.176Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1925,9 +1925,9 @@
       ],
       "scheduled": "2026-12-30T20:30:00+04:00",
       "estimated": null,
-      "actual": "2026-12-30T20:39:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-30T20:43:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1972,10 +1972,10 @@
         "Paris CDG"
       ],
       "scheduled": "2026-12-30T20:45:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-30T20:42:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -1996,10 +1996,10 @@
         "London Gatwick"
       ],
       "scheduled": "2026-12-30T20:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-30T20:52:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "17",
       "airport": {
