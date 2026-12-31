@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-31T13:23:14.135Z",
+  "fetched": "2026-12-31T13:33:08.197Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1352,10 +1352,10 @@
         "Johannesburg"
       ],
       "scheduled": "2026-12-31T16:45:00+04:00",
-      "estimated": "2026-12-31T16:59:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2026-12-31T17:08:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -1474,10 +1474,10 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-31T17:15:00+04:00",
-      "estimated": "2026-12-31T16:59:00+04:00",
+      "estimated": "2026-12-31T17:26:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -1526,9 +1526,9 @@
       ],
       "scheduled": "2026-12-31T17:45:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2026-12-31T17:26:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1854,7 +1854,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "26",
+      "gate": "19",
       "airport": {
         "iata": "LGW",
         "name": "London Gatwick",
