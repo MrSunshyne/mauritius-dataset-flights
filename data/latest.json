@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-31T01:03:13.671Z",
+  "fetched": "2026-12-31T01:13:14.811Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -706,10 +706,10 @@
         "Rome"
       ],
       "scheduled": "2026-12-31T11:10:00+04:00",
-      "estimated": "2026-12-31T11:37:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -826,10 +826,10 @@
         "Paris Orly"
       ],
       "scheduled": "2026-12-31T11:55:00+04:00",
-      "estimated": "2026-12-31T11:27:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -900,10 +900,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-31T12:35:00+04:00",
-      "estimated": "2026-12-31T12:04:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "02-03",
       "gate": null,
       "airport": {
