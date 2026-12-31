@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-31T13:33:08.197Z",
+  "fetched": "2026-12-31T13:43:08.964Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1474,7 +1474,7 @@
         "Cape Town"
       ],
       "scheduled": "2026-12-31T17:15:00+04:00",
-      "estimated": "2026-12-31T17:26:00+04:00",
+      "estimated": "2026-12-31T17:31:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -1526,9 +1526,9 @@
       ],
       "scheduled": "2026-12-31T17:45:00+04:00",
       "estimated": null,
-      "actual": "2026-12-31T17:26:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-31T17:37:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1575,8 +1575,8 @@
       "scheduled": "2026-12-31T18:20:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "18",
       "airport": {
@@ -1907,7 +1907,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "28",
+      "gate": "26",
       "airport": {
         "iata": "CDG",
         "name": "Paris CDG",
@@ -1931,7 +1931,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "19",
+      "gate": "28",
       "airport": {
         "iata": "BOM",
         "name": "Mumbai",
