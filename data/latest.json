@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-31T13:13:13.726Z",
+  "fetched": "2026-12-31T13:23:14.135Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1401,9 +1401,9 @@
       ],
       "scheduled": "2026-12-31T17:05:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "actual": "2026-12-31T17:16:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1499,9 +1499,9 @@
       ],
       "scheduled": "2026-12-31T17:35:00+04:00",
       "estimated": null,
-      "actual": "2026-12-31T17:06:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2026-12-31T17:11:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -1551,8 +1551,8 @@
       "scheduled": "2026-12-31T17:55:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1578,7 +1578,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "17",
+      "gate": "18",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
