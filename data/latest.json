@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-31T07:23:15.314Z",
+  "fetched": "2026-12-31T07:33:25.401Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -706,10 +706,10 @@
         "Rome"
       ],
       "scheduled": "2026-12-31T11:10:00+04:00",
-      "estimated": "2026-12-31T11:37:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2026-12-31T11:29:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -804,8 +804,8 @@
       "scheduled": "2026-12-31T11:50:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -826,11 +826,11 @@
         "Paris Orly"
       ],
       "scheduled": "2026-12-31T11:55:00+04:00",
-      "estimated": "2026-12-31T11:27:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
-      "belt": "04",
+      "estimated": null,
+      "actual": "2026-12-31T11:30:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
+      "belt": "04-05",
       "gate": null,
       "airport": {
         "iata": "ORY",
@@ -1673,10 +1673,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-31T19:55:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-31T21:05:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -2001,10 +2001,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-31T23:50:00+04:00",
-      "estimated": null,
+      "estimated": "2027-01-01T00:40:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
