@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-31T16:13:16.102Z",
+  "fetched": "2026-12-31T16:23:14.032Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1723,10 +1723,10 @@
         "Istanbul"
       ],
       "scheduled": "2026-12-31T20:30:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-31T20:16:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -1776,7 +1776,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "15",
       "airport": {
@@ -1799,10 +1799,10 @@
         "Rodrigues"
       ],
       "scheduled": "2026-12-31T21:50:00+04:00",
-      "estimated": null,
+      "estimated": "2026-12-31T21:52:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -1982,7 +1982,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "17",
+      "gate": "16",
       "airport": {
         "iata": "FCO",
         "name": "Rome",
