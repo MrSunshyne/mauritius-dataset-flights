@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-01T14:43:09.623Z",
+  "fetched": "2027-01-01T14:53:10.050Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1596,10 +1596,10 @@
         "Cape Town"
       ],
       "scheduled": "2027-01-01T18:15:00+04:00",
-      "estimated": null,
+      "estimated": "2027-01-01T18:49:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -1672,10 +1672,10 @@
         "Dubai"
       ],
       "scheduled": "2027-01-01T18:30:00+04:00",
-      "estimated": "2027-01-01T18:38:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2027-01-01T18:47:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -1953,7 +1953,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "25",
       "airport": {
@@ -2030,7 +2030,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -2056,7 +2056,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "24",
       "airport": {
