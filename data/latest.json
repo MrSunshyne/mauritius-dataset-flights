@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-01T02:53:28.494Z",
+  "fetched": "2027-01-01T03:03:09.547Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -123,10 +123,10 @@
         "Paris CDG"
       ],
       "scheduled": "2027-01-01T06:35:00+04:00",
-      "estimated": "2027-01-01T13:56:00+04:00",
+      "estimated": "2027-01-01T13:28:00+04:00",
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": "02-03",
       "gate": null,
       "airport": {
@@ -247,7 +247,7 @@
         "Zurich"
       ],
       "scheduled": "2027-01-01T07:55:00+04:00",
-      "estimated": "2027-01-01T07:55:00+04:00",
+      "estimated": "2027-01-01T07:58:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
@@ -295,10 +295,10 @@
         "Bangalore"
       ],
       "scheduled": "2027-01-01T08:30:00+04:00",
-      "estimated": null,
+      "estimated": "2027-01-01T08:26:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -398,10 +398,10 @@
         "Vienna"
       ],
       "scheduled": "2027-01-01T08:40:00+04:00",
-      "estimated": "2027-01-01T09:27:00+04:00",
+      "estimated": "2027-01-01T09:28:00+04:00",
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -700,7 +700,7 @@
         "London Gatwick"
       ],
       "scheduled": "2027-01-01T11:35:00+04:00",
-      "estimated": "2027-01-01T11:40:00+04:00",
+      "estimated": "2027-01-01T11:35:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
@@ -1098,10 +1098,10 @@
         "Jeddah"
       ],
       "scheduled": "2027-01-01T15:35:00+04:00",
-      "estimated": null,
+      "estimated": "2027-01-01T16:00:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -2032,7 +2032,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "28",
+      "gate": "26",
       "airport": {
         "iata": "CDG",
         "name": "Paris CDG",
