@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-01T16:13:09.876Z",
+  "fetched": "2027-01-01T16:23:08.443Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1800,10 +1800,10 @@
         "Rodrigues"
       ],
       "scheduled": "2027-01-01T20:30:00+04:00",
-      "estimated": "2027-01-01T20:26:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2027-01-01T20:17:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -1901,7 +1901,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "Check-in",
+      "statusText": "",
       "belt": null,
       "gate": "28",
       "airport": {
