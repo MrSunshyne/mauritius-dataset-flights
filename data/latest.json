@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-01T08:03:09.729Z",
+  "fetched": "2027-01-01T08:13:09.247Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -822,10 +822,10 @@
         "Istanbul"
       ],
       "scheduled": "2027-01-01T12:40:00+04:00",
-      "estimated": "2027-01-01T12:03:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2027-01-01T12:10:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1075,7 +1075,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "26",
       "airport": {
@@ -1148,10 +1148,10 @@
         "Johannesburg"
       ],
       "scheduled": "2027-01-01T15:45:00+04:00",
-      "estimated": null,
+      "estimated": "2027-01-01T15:54:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "03",
       "gate": null,
       "airport": {
