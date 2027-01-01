@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-01T10:53:09.370Z",
+  "fetched": "2027-01-01T11:03:09.964Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1102,7 +1102,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "02",
+      "belt": "01-02",
       "gate": null,
       "airport": {
         "iata": "JED",
