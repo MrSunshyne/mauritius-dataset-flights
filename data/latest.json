@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-01T03:53:09.205Z",
+  "fetched": "2027-01-01T04:03:29.106Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -222,9 +222,9 @@
       ],
       "scheduled": "2027-01-01T07:50:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2027-01-01T07:51:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -247,10 +247,10 @@
         "Zurich"
       ],
       "scheduled": "2027-01-01T07:55:00+04:00",
-      "estimated": "2027-01-01T07:58:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2027-01-01T07:56:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "02",
       "gate": null,
       "airport": {
@@ -299,7 +299,7 @@
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
-      "belt": "03",
+      "belt": "04",
       "gate": null,
       "airport": {
         "iata": "BLR",
@@ -450,8 +450,8 @@
       "scheduled": "2027-01-01T09:00:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "16",
       "airport": {
