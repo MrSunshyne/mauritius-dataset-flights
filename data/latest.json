@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-01T03:43:13.046Z",
+  "fetched": "2027-01-01T03:53:09.205Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -398,7 +398,7 @@
         "Vienna"
       ],
       "scheduled": "2027-01-01T08:40:00+04:00",
-      "estimated": "2027-01-01T09:28:00+04:00",
+      "estimated": "2027-01-01T09:30:00+04:00",
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
@@ -598,9 +598,9 @@
         "Vienna"
       ],
       "scheduled": "2027-01-01T10:20:00+04:00",
-      "estimated": null,
+      "estimated": "2027-01-01T11:00:00+04:00",
       "actual": null,
-      "status": "scheduled",
+      "status": "estimated",
       "statusText": "Check-in",
       "belt": null,
       "gate": "17",
