@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-01T07:53:08.947Z",
+  "fetched": "2027-01-01T08:03:09.729Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -724,10 +724,10 @@
         "Rodrigues"
       ],
       "scheduled": "2027-01-01T11:40:00+04:00",
-      "estimated": "2027-01-01T12:05:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2027-01-01T11:55:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -748,10 +748,10 @@
         "Rodrigues"
       ],
       "scheduled": "2027-01-01T11:45:00+04:00",
-      "estimated": "2027-01-01T11:50:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2027-01-01T11:54:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1025,7 +1025,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1329,7 +1329,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "17",
+      "gate": "18",
       "airport": {
         "iata": "JNB",
         "name": "Johannesburg",
