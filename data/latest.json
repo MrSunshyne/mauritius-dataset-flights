@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-01T05:03:14.180Z",
+  "fetched": "2027-01-01T05:13:13.587Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -424,10 +424,10 @@
         "Johannesburg"
       ],
       "scheduled": "2027-01-01T08:50:00+04:00",
-      "estimated": null,
+      "estimated": "2027-01-01T09:50:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -448,10 +448,10 @@
         "Mumbai"
       ],
       "scheduled": "2027-01-01T09:00:00+04:00",
-      "estimated": "2027-01-01T08:54:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2027-01-01T09:08:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "16",
       "airport": {
