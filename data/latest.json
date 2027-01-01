@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-01T12:53:08.285Z",
+  "fetched": "2027-01-01T13:03:10.270Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1102,7 +1102,7 @@
       "actual": "2027-01-01T16:23:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
-      "belt": "01-02",
+      "belt": "02-03",
       "gate": null,
       "airport": {
         "iata": "JED",
@@ -1398,10 +1398,10 @@
         "Rodrigues"
       ],
       "scheduled": "2027-01-01T17:10:00+04:00",
-      "estimated": "2027-01-01T17:05:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2027-01-01T17:01:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1473,9 +1473,9 @@
       ],
       "scheduled": "2027-01-01T17:30:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2027-01-01T16:56:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1827,7 +1827,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "16",
       "airport": {
