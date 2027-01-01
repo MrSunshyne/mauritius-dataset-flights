@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-01T00:43:08.973Z",
+  "fetched": "2027-01-01T00:53:08.800Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1349,7 +1349,7 @@
       "stops": [
         "Johannesburg"
       ],
-      "scheduled": "2027-01-01T16:35:00+04:00",
+      "scheduled": "2027-01-01T16:45:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
@@ -1534,6 +1534,30 @@
       }
     },
     {
+      "id": "d-SV482-2027-01-01",
+      "kind": "departure",
+      "number": "SV482",
+      "codeshares": [],
+      "airline": "Saudi Arabian Airline",
+      "city": "Jeddah",
+      "stops": [
+        "Jeddah"
+      ],
+      "scheduled": "2027-01-01T17:35:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "JED",
+        "name": "Jeddah",
+        "lat": 21.6802,
+        "lon": 39.1574
+      }
+    },
+    {
       "id": "a-UU108-2027-01-01",
       "kind": "arrival",
       "number": "UU108",
@@ -1579,30 +1603,6 @@
         "name": "Johannesburg",
         "lat": -26.1401,
         "lon": 28.2468
-      }
-    },
-    {
-      "id": "d-SV482-2027-01-01",
-      "kind": "departure",
-      "number": "SV482",
-      "codeshares": [],
-      "airline": "Saudi Arabian Airline",
-      "city": "Jeddah",
-      "stops": [
-        "Jeddah"
-      ],
-      "scheduled": "2027-01-01T17:45:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "JED",
-        "name": "Jeddah",
-        "lat": 21.6802,
-        "lon": 39.1574
       }
     },
     {
@@ -1894,6 +1894,30 @@
       }
     },
     {
+      "id": "d-BA2064-2027-01-01",
+      "kind": "departure",
+      "number": "BA2064",
+      "codeshares": [],
+      "airline": "British Airways",
+      "city": "London Gatwick",
+      "stops": [
+        "London Gatwick"
+      ],
+      "scheduled": "2027-01-01T20:55:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "LGW",
+        "name": "London Gatwick",
+        "lat": 51.1487,
+        "lon": -0.1857
+      }
+    },
+    {
       "id": "a-MK141-2027-01-01",
       "kind": "arrival",
       "number": "MK141",
@@ -1915,30 +1939,6 @@
         "name": "Rodrigues",
         "lat": -19.7577,
         "lon": 63.361
-      }
-    },
-    {
-      "id": "d-BA2064-2027-01-01",
-      "kind": "departure",
-      "number": "BA2064",
-      "codeshares": [],
-      "airline": "British Airways",
-      "city": "London Gatwick",
-      "stops": [
-        "London Gatwick"
-      ],
-      "scheduled": "2027-01-01T21:15:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "LGW",
-        "name": "London Gatwick",
-        "lat": 51.1487,
-        "lon": -0.1857
       }
     },
     {
