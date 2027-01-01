@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-01T21:23:08.198Z",
+  "fetched": "2027-01-01T21:33:08.532Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -75,6 +75,30 @@
         "name": "Paris CDG",
         "lat": 49.009,
         "lon": 2.5541
+      }
+    },
+    {
+      "id": "a-MK844-2027-01-02",
+      "kind": "arrival",
+      "number": "MK844",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "Cape Town",
+      "stops": [
+        "Cape Town"
+      ],
+      "scheduled": "2027-01-02T06:40:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": "01",
+      "gate": null,
+      "airport": {
+        "iata": "CPT",
+        "name": "Cape Town",
+        "lat": -33.974,
+        "lon": 18.6043
       }
     },
     {
