@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-01T10:13:08.282Z",
+  "fetched": "2027-01-01T10:23:08.410Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -922,11 +922,11 @@
         "St Denis Reunion"
       ],
       "scheduled": "2027-01-01T14:00:00+04:00",
-      "estimated": "2027-01-01T14:17:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
-      "belt": "01",
+      "estimated": null,
+      "actual": "2027-01-01T14:19:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
+      "belt": "05",
       "gate": null,
       "airport": {
         "iata": "RUN",
@@ -947,9 +947,9 @@
       ],
       "scheduled": "2027-01-01T14:10:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2027-01-01T14:14:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1122,10 +1122,10 @@
         "Rodrigues"
       ],
       "scheduled": "2027-01-01T15:40:00+04:00",
-      "estimated": null,
+      "estimated": "2027-01-01T15:48:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1301,7 +1301,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
