@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-01T00:53:08.800Z",
+  "fetched": "2027-01-01T01:03:10.067Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -18,8 +18,8 @@
       "scheduled": "2027-01-01T04:35:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "cancelled",
-      "statusText": "Cancelled",
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
       "gate": null,
       "airport": {
@@ -664,6 +664,30 @@
       }
     },
     {
+      "id": "d-AF473-2027-01-01",
+      "kind": "departure",
+      "number": "AF473",
+      "codeshares": [],
+      "airline": "Air France",
+      "city": "Paris CDG",
+      "stops": [
+        "Paris CDG"
+      ],
+      "scheduled": "2027-01-01T10:35:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "CDG",
+        "name": "Paris CDG",
+        "lat": 49.009,
+        "lon": 2.5541
+      }
+    },
+    {
       "id": "d-MK218-2027-01-01",
       "kind": "departure",
       "number": "MK218",
@@ -685,30 +709,6 @@
         "name": "St Denis, Réunion",
         "lat": -20.8901,
         "lon": 55.5189
-      }
-    },
-    {
-      "id": "d-AF473-2027-01-01",
-      "kind": "departure",
-      "number": "AF473",
-      "codeshares": [],
-      "airline": "Air France",
-      "city": "Paris CDG",
-      "stops": [
-        "Paris CDG"
-      ],
-      "scheduled": "2027-01-01T10:40:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "CDG",
-        "name": "Paris CDG",
-        "lat": 49.009,
-        "lon": 2.5541
       }
     },
     {
