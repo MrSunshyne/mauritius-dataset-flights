@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-01T17:53:10.791Z",
+  "fetched": "2027-01-01T18:03:09.712Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1898,10 +1898,10 @@
         "Paris Orly"
       ],
       "scheduled": "2027-01-01T21:40:00+04:00",
-      "estimated": "2027-01-01T21:38:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2027-01-01T21:55:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -2002,8 +2002,8 @@
       "scheduled": "2027-01-01T22:30:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "22-23",
       "airport": {
