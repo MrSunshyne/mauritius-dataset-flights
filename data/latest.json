@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-01T05:23:08.781Z",
+  "fetched": "2027-01-01T05:28:34.319Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -398,10 +398,10 @@
         "Vienna"
       ],
       "scheduled": "2027-01-01T08:40:00+04:00",
-      "estimated": "2027-01-01T09:30:00+04:00",
-      "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "estimated": null,
+      "actual": "2027-01-01T09:26:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -524,7 +524,7 @@
         "Bangalore"
       ],
       "scheduled": "2027-01-01T09:30:00+04:00",
-      "estimated": "2027-01-01T09:21:00+04:00",
+      "estimated": "2027-01-01T09:25:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -777,7 +777,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
