@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-01T05:28:34.319Z",
+  "fetched": "2027-01-01T05:33:09.438Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -399,9 +399,9 @@
       ],
       "scheduled": "2027-01-01T08:40:00+04:00",
       "estimated": null,
-      "actual": "2027-01-01T09:26:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2027-01-01T09:31:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -500,10 +500,10 @@
         "Zurich"
       ],
       "scheduled": "2027-01-01T09:25:00+04:00",
-      "estimated": null,
+      "estimated": "2027-01-01T09:29:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "26",
       "airport": {
