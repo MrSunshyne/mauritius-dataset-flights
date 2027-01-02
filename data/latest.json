@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-02T08:33:19.258Z",
+  "fetched": "2027-01-02T08:43:08.998Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -692,7 +692,7 @@
       "actual": "2027-01-02T11:41:00+04:00",
       "status": "arrived",
       "statusText": "Arrived",
-      "belt": "05-06",
+      "belt": "04-05",
       "gate": null,
       "airport": {
         "iata": "FCO",
@@ -736,10 +736,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2027-01-02T11:40:00+04:00",
-      "estimated": "2027-01-02T12:17:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2027-01-02T12:32:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "24",
       "airport": {
@@ -836,10 +836,10 @@
         "Rodrigues"
       ],
       "scheduled": "2027-01-02T12:25:00+04:00",
-      "estimated": "2027-01-02T12:28:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2027-01-02T12:28:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -885,10 +885,10 @@
       ],
       "scheduled": "2027-01-02T12:35:00+04:00",
       "estimated": null,
-      "actual": "2027-01-02T12:30:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
-      "belt": "02",
+      "actual": "2027-01-02T12:38:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
+      "belt": "01-02",
       "gate": null,
       "airport": {
         "iata": "IST",
@@ -1239,10 +1239,10 @@
         "Seychelles"
       ],
       "scheduled": "2027-01-02T16:00:00+04:00",
-      "estimated": null,
+      "estimated": "2027-01-02T16:45:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": "02",
       "gate": null,
       "airport": {
@@ -1313,10 +1313,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2027-01-02T16:20:00+04:00",
-      "estimated": null,
+      "estimated": "2027-01-02T16:50:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1437,10 +1437,10 @@
         "Seychelles"
       ],
       "scheduled": "2027-01-02T16:55:00+04:00",
-      "estimated": null,
+      "estimated": "2027-01-02T17:45:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": null,
       "gate": "15",
       "airport": {
@@ -1559,10 +1559,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2027-01-02T17:35:00+04:00",
-      "estimated": null,
+      "estimated": "2027-01-02T18:00:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": null,
       "gate": "26",
       "airport": {
