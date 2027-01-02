@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-02T08:43:08.998Z",
+  "fetched": "2027-01-02T08:47:45.759Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -910,8 +910,8 @@
       "scheduled": "2027-01-02T13:15:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1540,7 +1540,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "17",
+      "gate": "18",
       "airport": {
         "iata": "CPT",
         "name": "Cape Town",
