@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-02T11:03:09.144Z",
+  "fetched": "2027-01-02T11:13:29.817Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1013,9 +1013,9 @@
       ],
       "scheduled": "2027-01-02T14:40:00+04:00",
       "estimated": null,
-      "actual": "2027-01-02T14:58:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2027-01-02T15:07:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "02",
       "gate": null,
       "airport": {
@@ -1088,9 +1088,9 @@
       ],
       "scheduled": "2027-01-02T15:15:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2027-01-02T15:11:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "03",
       "gate": null,
       "airport": {
