@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-02T02:53:22.189Z",
+  "fetched": "2027-01-02T03:03:34.836Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -68,9 +68,9 @@
       ],
       "scheduled": "2027-01-02T06:35:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2027-01-02T07:00:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -316,7 +316,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "16",
+      "gate": "17",
       "airport": {
         "iata": "FRA",
         "name": "Frankfurt",
