@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-02T07:23:10.484Z",
+  "fetched": "2027-01-02T07:33:09.750Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -613,9 +613,9 @@
       ],
       "scheduled": "2027-01-02T10:55:00+04:00",
       "estimated": null,
-      "actual": "2027-01-02T11:17:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2027-01-02T11:25:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -712,10 +712,10 @@
         "Rodrigues"
       ],
       "scheduled": "2027-01-02T11:40:00+04:00",
-      "estimated": "2027-01-02T11:35:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2027-01-02T11:30:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -791,7 +791,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "28",
+      "gate": "16",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
@@ -1268,7 +1268,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "28",
+      "gate": "16",
       "airport": {
         "iata": "JNB",
         "name": "Johannesburg",
