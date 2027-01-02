@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-02T07:33:09.750Z",
+  "fetched": "2027-01-02T07:43:09.851Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -688,10 +688,10 @@
         "Rome"
       ],
       "scheduled": "2027-01-02T11:25:00+04:00",
-      "estimated": "2027-01-02T11:35:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2027-01-02T11:41:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "05",
       "gate": null,
       "airport": {
@@ -762,8 +762,8 @@
       "scheduled": "2027-01-02T11:45:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -788,8 +788,8 @@
       "scheduled": "2027-01-02T11:55:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "16",
       "airport": {
