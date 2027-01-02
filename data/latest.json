@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-02T09:13:10.920Z",
+  "fetched": "2027-01-02T09:23:08.893Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -961,9 +961,9 @@
       ],
       "scheduled": "2027-01-02T13:45:00+04:00",
       "estimated": null,
-      "actual": "2027-01-02T13:08:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2027-01-02T13:18:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -1416,7 +1416,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -1662,7 +1662,7 @@
       "status": "scheduled",
       "statusText": "",
       "belt": null,
-      "gate": "17",
+      "gate": "18",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
