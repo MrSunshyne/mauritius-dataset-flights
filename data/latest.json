@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-02T12:33:08.992Z",
+  "fetched": "2027-01-02T12:43:12.654Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1239,10 +1239,10 @@
         "Seychelles"
       ],
       "scheduled": "2027-01-02T16:00:00+04:00",
-      "estimated": "2027-01-02T16:48:00+04:00",
-      "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "estimated": null,
+      "actual": "2027-01-02T16:40:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "02",
       "gate": null,
       "airport": {
@@ -1313,7 +1313,7 @@
         "St Denis Reunion"
       ],
       "scheduled": "2027-01-02T16:20:00+04:00",
-      "estimated": "2027-01-02T16:50:00+04:00",
+      "estimated": "2027-01-02T17:00:00+04:00",
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
@@ -1363,10 +1363,10 @@
         "Cape Town"
       ],
       "scheduled": "2027-01-02T16:25:00+04:00",
-      "estimated": "2027-01-02T16:39:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2027-01-02T16:41:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "01",
       "gate": null,
       "airport": {
@@ -1413,7 +1413,7 @@
         "Johannesburg"
       ],
       "scheduled": "2027-01-02T16:45:00+04:00",
-      "estimated": "2027-01-02T16:31:00+04:00",
+      "estimated": "2027-01-02T16:41:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -1437,10 +1437,10 @@
         "Seychelles"
       ],
       "scheduled": "2027-01-02T16:55:00+04:00",
-      "estimated": "2027-01-02T17:50:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Check-in",
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
       "gate": "15",
       "airport": {
@@ -1463,8 +1463,8 @@
       "scheduled": "2027-01-02T17:05:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1737,7 +1737,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -1761,7 +1761,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "20",
       "airport": {
