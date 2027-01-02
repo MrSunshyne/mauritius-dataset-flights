@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-02T00:53:09.260Z",
+  "fetched": "2027-01-02T01:03:09.721Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -443,6 +443,30 @@
       }
     },
     {
+      "id": "d-AI2242-2027-01-02",
+      "kind": "departure",
+      "number": "AI2242",
+      "codeshares": [],
+      "airline": "Air India",
+      "city": "Mumbai",
+      "stops": [
+        "Mumbai"
+      ],
+      "scheduled": "2027-01-02T09:00:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "BOM",
+        "name": "Mumbai",
+        "lat": 19.0887,
+        "lon": 72.8679
+      }
+    },
+    {
       "id": "a-EK701-2027-01-02",
       "kind": "arrival",
       "number": "EK701",
@@ -488,30 +512,6 @@
         "name": "Bangalore",
         "lat": 13.1979,
         "lon": 77.7063
-      }
-    },
-    {
-      "id": "d-AI2242-2027-01-02",
-      "kind": "departure",
-      "number": "AI2242",
-      "codeshares": [],
-      "airline": "Air India",
-      "city": "Mumbai",
-      "stops": [
-        "Mumbai"
-      ],
-      "scheduled": "2027-01-02T09:30:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "BOM",
-        "name": "Mumbai",
-        "lat": 19.0887,
-        "lon": 72.8679
       }
     },
     {
@@ -572,7 +572,7 @@
       "stops": [
         "Paris CDG"
       ],
-      "scheduled": "2027-01-02T10:40:00+04:00",
+      "scheduled": "2027-01-02T10:35:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
@@ -937,10 +937,10 @@
         "Paris CDG"
       ],
       "scheduled": "2027-01-02T13:45:00+04:00",
-      "estimated": "2027-01-02T13:03:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "scheduled",
+      "statusText": "",
       "belt": "03",
       "gate": null,
       "airport": {
@@ -1030,9 +1030,9 @@
       "number": "WK078",
       "codeshares": [],
       "airline": "Edelweiss Air",
-      "city": "Seychelles",
+      "city": "Zurich",
       "stops": [
-        "Seychelles"
+        "Zurich"
       ],
       "scheduled": "2027-01-02T14:50:00+04:00",
       "estimated": null,
@@ -1042,10 +1042,10 @@
       "belt": null,
       "gate": null,
       "airport": {
-        "iata": "SEZ",
-        "name": "Mahé, Seychelles",
-        "lat": -4.6743,
-        "lon": 55.5218
+        "iata": "ZRH",
+        "name": "Zurich",
+        "lat": 47.4581,
+        "lon": 8.5481
       }
     },
     {
