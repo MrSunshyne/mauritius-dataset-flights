@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-02T15:13:09.449Z",
+  "fetched": "2027-01-02T15:23:09.312Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1734,10 +1734,10 @@
         "Zurich"
       ],
       "scheduled": "2027-01-02T19:25:00+04:00",
-      "estimated": null,
+      "estimated": "2027-01-02T19:14:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "16",
       "airport": {
@@ -1810,10 +1810,10 @@
         "Rodrigues"
       ],
       "scheduled": "2027-01-02T20:30:00+04:00",
-      "estimated": null,
+      "estimated": "2027-01-02T20:53:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1976,6 +1976,30 @@
       }
     },
     {
+      "id": "d-MK042-2027-01-02",
+      "kind": "departure",
+      "number": "MK042",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "London Gatwick",
+      "stops": [
+        "London Gatwick"
+      ],
+      "scheduled": "2027-01-02T22:00:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "Check-in",
+      "belt": null,
+      "gate": "24",
+      "airport": {
+        "iata": "LGW",
+        "name": "London Gatwick",
+        "lat": 51.1487,
+        "lon": -0.1857
+      }
+    },
+    {
       "id": "d-MK248-2027-01-02",
       "kind": "departure",
       "number": "MK248",
@@ -2051,30 +2075,6 @@
         "name": "Rome",
         "lat": 41.8045,
         "lon": 12.252
-      }
-    },
-    {
-      "id": "d-MK042-2027-01-02",
-      "kind": "departure",
-      "number": "MK042",
-      "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "London Gatwick",
-      "stops": [
-        "London Gatwick"
-      ],
-      "scheduled": "2027-01-02T22:25:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
-      "belt": null,
-      "gate": "24",
-      "airport": {
-        "iata": "LGW",
-        "name": "London Gatwick",
-        "lat": 51.1487,
-        "lon": -0.1857
       }
     },
     {
