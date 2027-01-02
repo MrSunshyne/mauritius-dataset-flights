@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-02T13:03:10.386Z",
+  "fetched": "2027-01-02T13:13:10.174Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1314,9 +1314,9 @@
       ],
       "scheduled": "2027-01-02T16:20:00+04:00",
       "estimated": null,
-      "actual": "2027-01-02T17:01:00+04:00",
-      "status": "landed",
-      "statusText": "Landing",
+      "actual": "2027-01-02T17:07:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -1437,10 +1437,10 @@
         "Seychelles"
       ],
       "scheduled": "2027-01-02T16:55:00+04:00",
-      "estimated": null,
+      "estimated": "2027-01-02T17:50:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "15",
       "airport": {
@@ -1461,10 +1461,10 @@
         "Rodrigues"
       ],
       "scheduled": "2027-01-02T17:05:00+04:00",
-      "estimated": null,
+      "estimated": "2027-01-02T17:08:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1511,10 +1511,10 @@
         "Rodrigues"
       ],
       "scheduled": "2027-01-02T17:10:00+04:00",
-      "estimated": "2027-01-02T17:18:00+04:00",
-      "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "estimated": null,
+      "actual": "2027-01-02T17:10:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -1559,10 +1559,10 @@
         "St Denis Reunion"
       ],
       "scheduled": "2027-01-02T17:35:00+04:00",
-      "estimated": "2027-01-02T18:00:00+04:00",
+      "estimated": null,
       "actual": null,
-      "status": "estimated",
-      "statusText": "Check-in",
+      "status": "scheduled",
+      "statusText": "",
       "belt": null,
       "gate": "26",
       "airport": {
