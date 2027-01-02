@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-02T03:53:11.912Z",
+  "fetched": "2027-01-02T04:03:09.938Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -339,7 +339,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "05",
+      "belt": "04",
       "gate": null,
       "airport": {
         "iata": "BLR",
@@ -363,8 +363,8 @@
       "scheduled": "2027-01-02T08:30:00+04:00",
       "estimated": "2027-01-02T09:31:00+04:00",
       "actual": null,
-      "status": "estimated",
-      "statusText": "Expected",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": "04",
       "gate": null,
       "airport": {
@@ -413,8 +413,8 @@
       "scheduled": "2027-01-02T08:40:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "19",
       "airport": {
