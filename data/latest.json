@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-02T12:03:30.638Z",
+  "fetched": "2027-01-02T12:13:13.683Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1165,7 +1165,7 @@
         "Antananarivo"
       ],
       "scheduled": "2027-01-02T15:20:00+04:00",
-      "estimated": "2027-01-02T15:55:00+04:00",
+      "estimated": "2027-01-02T16:02:00+04:00",
       "actual": null,
       "status": "unknown",
       "statusText": "Taxiing",
@@ -1243,7 +1243,7 @@
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
-      "belt": "05",
+      "belt": "02",
       "gate": null,
       "airport": {
         "iata": "SEZ",
@@ -1363,7 +1363,7 @@
         "Cape Town"
       ],
       "scheduled": "2027-01-02T16:25:00+04:00",
-      "estimated": "2027-01-02T16:37:00+04:00",
+      "estimated": "2027-01-02T16:39:00+04:00",
       "actual": null,
       "status": "estimated",
       "statusText": "Expected",
@@ -1587,7 +1587,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "04",
+      "belt": "05",
       "gate": null,
       "airport": {
         "iata": "RUN",
@@ -1784,11 +1784,11 @@
         "Johannesburg"
       ],
       "scheduled": "2027-01-02T20:00:00+04:00",
-      "estimated": null,
+      "estimated": "2027-01-02T19:35:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": "01",
+      "status": "estimated",
+      "statusText": "Expected",
+      "belt": "04",
       "gate": null,
       "airport": {
         "iata": "JNB",
@@ -1864,7 +1864,7 @@
       "actual": null,
       "status": "scheduled",
       "statusText": "",
-      "belt": "03",
+      "belt": "05",
       "gate": null,
       "airport": {
         "iata": "TNR",
@@ -2143,10 +2143,10 @@
         "Kuala Lumpur"
       ],
       "scheduled": "2027-01-02T22:50:00+04:00",
-      "estimated": null,
+      "estimated": "2027-01-02T23:50:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "delayed",
+      "statusText": "Delayed",
       "belt": null,
       "gate": "17",
       "airport": {
