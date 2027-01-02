@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-02T00:13:24.628Z",
+  "fetched": "2027-01-02T00:23:09.600Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -563,32 +563,6 @@
       }
     },
     {
-      "id": "d-MK218-2027-01-02",
-      "kind": "departure",
-      "number": "MK218",
-      "codeshares": [
-        "AF7940"
-      ],
-      "airline": "Air Mauritius",
-      "city": "St Denis Reunion",
-      "stops": [
-        "St Denis Reunion"
-      ],
-      "scheduled": "2027-01-02T10:00:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "RUN",
-        "name": "St Denis, Réunion",
-        "lat": -20.8901,
-        "lon": 55.5189
-      }
-    },
-    {
       "id": "d-AF473-2027-01-02",
       "kind": "departure",
       "number": "AF473",
@@ -641,6 +615,32 @@
       "kind": "arrival",
       "number": "MK209",
       "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "St Denis Reunion",
+      "stops": [
+        "St Denis Reunion"
+      ],
+      "scheduled": "2027-01-02T11:00:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "RUN",
+        "name": "St Denis, Réunion",
+        "lat": -20.8901,
+        "lon": 55.5189
+      }
+    },
+    {
+      "id": "d-MK218-2027-01-02",
+      "kind": "departure",
+      "number": "MK218",
+      "codeshares": [
+        "AF7940"
+      ],
       "airline": "Air Mauritius",
       "city": "St Denis Reunion",
       "stops": [
@@ -877,30 +877,6 @@
       }
     },
     {
-      "id": "a-MK219-2027-01-02",
-      "kind": "arrival",
-      "number": "MK219",
-      "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "St Denis Reunion",
-      "stops": [
-        "St Denis Reunion"
-      ],
-      "scheduled": "2027-01-02T12:55:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "RUN",
-        "name": "St Denis, Réunion",
-        "lat": -20.8901,
-        "lon": 55.5189
-      }
-    },
-    {
       "id": "d-MK134-2027-01-02",
       "kind": "departure",
       "number": "MK134",
@@ -975,16 +951,16 @@
       }
     },
     {
-      "id": "d-MK288-2027-01-02",
-      "kind": "departure",
-      "number": "MK288",
+      "id": "a-MK219-2027-01-02",
+      "kind": "arrival",
+      "number": "MK219",
       "codeshares": [],
       "airline": "Air Mauritius",
-      "city": "Antananarivo",
+      "city": "St Denis Reunion",
       "stops": [
-        "Antananarivo"
+        "St Denis Reunion"
       ],
-      "scheduled": "2027-01-02T14:20:00+04:00",
+      "scheduled": "2027-01-02T13:55:00+04:00",
       "estimated": null,
       "actual": null,
       "status": "scheduled",
@@ -992,10 +968,10 @@
       "belt": null,
       "gate": null,
       "airport": {
-        "iata": "TNR",
-        "name": "Antananarivo",
-        "lat": -18.7969,
-        "lon": 47.4788
+        "iata": "RUN",
+        "name": "St Denis, Réunion",
+        "lat": -20.8901,
+        "lon": 55.5189
       }
     },
     {
@@ -1142,6 +1118,30 @@
         "name": "St Denis, Réunion",
         "lat": -20.8901,
         "lon": 55.5189
+      }
+    },
+    {
+      "id": "d-MK288-2027-01-02",
+      "kind": "departure",
+      "number": "MK288",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "Antananarivo",
+      "stops": [
+        "Antananarivo"
+      ],
+      "scheduled": "2027-01-02T15:20:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "TNR",
+        "name": "Antananarivo",
+        "lat": -18.7969,
+        "lon": 47.4788
       }
     },
     {
@@ -1748,30 +1748,6 @@
       }
     },
     {
-      "id": "a-MK289-2027-01-02",
-      "kind": "arrival",
-      "number": "MK289",
-      "codeshares": [],
-      "airline": "Air Mauritius",
-      "city": "Antananarivo",
-      "stops": [
-        "Antananarivo"
-      ],
-      "scheduled": "2027-01-02T19:50:00+04:00",
-      "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": null,
-      "gate": null,
-      "airport": {
-        "iata": "TNR",
-        "name": "Antananarivo",
-        "lat": -18.7969,
-        "lon": 47.4788
-      }
-    },
-    {
       "id": "d-MK150-2027-01-02",
       "kind": "departure",
       "number": "MK150",
@@ -1865,6 +1841,30 @@
         "name": "Istanbul",
         "lat": 41.2749,
         "lon": 28.7321
+      }
+    },
+    {
+      "id": "a-MK289-2027-01-02",
+      "kind": "arrival",
+      "number": "MK289",
+      "codeshares": [],
+      "airline": "Air Mauritius",
+      "city": "Antananarivo",
+      "stops": [
+        "Antananarivo"
+      ],
+      "scheduled": "2027-01-02T20:35:00+04:00",
+      "estimated": null,
+      "actual": null,
+      "status": "scheduled",
+      "statusText": "",
+      "belt": null,
+      "gate": null,
+      "airport": {
+        "iata": "TNR",
+        "name": "Antananarivo",
+        "lat": -18.7969,
+        "lon": 47.4788
       }
     },
     {
