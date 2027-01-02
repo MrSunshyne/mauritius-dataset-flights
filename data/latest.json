@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-02T10:43:11.013Z",
+  "fetched": "2027-01-02T10:53:08.619Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1040,10 +1040,10 @@
       ],
       "scheduled": "2027-01-02T14:50:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
-      "belt": "01",
+      "actual": "2027-01-02T14:50:00+04:00",
+      "status": "arrived",
+      "statusText": "Arrived",
+      "belt": "05",
       "gate": null,
       "airport": {
         "iata": "RUN",
@@ -1115,8 +1115,8 @@
       "scheduled": "2027-01-02T15:15:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1239,7 +1239,7 @@
         "Seychelles"
       ],
       "scheduled": "2027-01-02T16:00:00+04:00",
-      "estimated": "2027-01-02T16:45:00+04:00",
+      "estimated": "2027-01-02T16:48:00+04:00",
       "actual": null,
       "status": "delayed",
       "statusText": "Delayed",
@@ -1289,10 +1289,10 @@
         "Rodrigues"
       ],
       "scheduled": "2027-01-02T16:20:00+04:00",
-      "estimated": null,
+      "estimated": "2027-01-02T16:22:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "estimated",
+      "statusText": "Expected",
       "belt": "06",
       "gate": null,
       "airport": {
