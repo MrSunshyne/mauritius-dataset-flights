@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-02T13:53:31.442Z",
+  "fetched": "2027-01-02T14:03:10.311Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1437,10 +1437,10 @@
         "Seychelles"
       ],
       "scheduled": "2027-01-02T16:55:00+04:00",
-      "estimated": "2027-01-02T17:51:00+04:00",
-      "actual": null,
-      "status": "unknown",
-      "statusText": "Taxiing",
+      "estimated": null,
+      "actual": "2027-01-02T17:59:00+04:00",
+      "status": "departed",
+      "statusText": "Take Off",
       "belt": null,
       "gate": "15",
       "airport": {
@@ -1607,10 +1607,10 @@
         "Rodrigues"
       ],
       "scheduled": "2027-01-02T17:55:00+04:00",
-      "estimated": null,
+      "estimated": "2027-01-02T18:01:00+04:00",
       "actual": null,
-      "status": "boarding",
-      "statusText": "Boarding",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1939,7 +1939,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "15",
       "airport": {
