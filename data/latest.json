@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-02T03:23:09.018Z",
+  "fetched": "2027-01-02T03:33:08.585Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -216,9 +216,9 @@
       ],
       "scheduled": "2027-01-02T07:50:00+04:00",
       "estimated": null,
-      "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "actual": "2027-01-02T07:31:00+04:00",
+      "status": "landed",
+      "statusText": "Landing",
       "belt": "06",
       "gate": null,
       "airport": {
@@ -265,8 +265,8 @@
       "scheduled": "2027-01-02T08:10:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "22",
       "airport": {
@@ -591,7 +591,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "28",
       "airport": {
@@ -666,8 +666,8 @@
       "scheduled": "2027-01-02T11:00:00+04:00",
       "estimated": "2027-01-02T11:40:00+04:00",
       "actual": null,
-      "status": "delayed",
-      "statusText": "Delayed",
+      "status": "estimated",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "19",
       "airport": {
@@ -789,7 +789,7 @@
       "estimated": null,
       "actual": null,
       "status": "scheduled",
-      "statusText": "",
+      "statusText": "Check-in",
       "belt": null,
       "gate": "18",
       "airport": {
