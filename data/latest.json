@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-02T13:33:29.704Z",
+  "fetched": "2027-01-02T13:43:08.865Z",
   "source": [
     "https://mru.airport.aero/passengers/flights/flight-arrival-search",
     "https://mru.airport.aero/passengers/flights/flight-departure-search"
@@ -1535,10 +1535,10 @@
         "Cape Town"
       ],
       "scheduled": "2027-01-02T17:15:00+04:00",
-      "estimated": null,
+      "estimated": "2027-01-02T17:33:00+04:00",
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "unknown",
+      "statusText": "Taxiing",
       "belt": null,
       "gate": "18",
       "airport": {
@@ -1609,8 +1609,8 @@
       "scheduled": "2027-01-02T17:55:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "Check-in",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "20",
       "airport": {
@@ -1662,7 +1662,7 @@
       "status": "scheduled",
       "statusText": "Check-in",
       "belt": null,
-      "gate": "18",
+      "gate": "22",
       "airport": {
         "iata": "RUN",
         "name": "St Denis, Réunion",
@@ -1685,8 +1685,8 @@
       "scheduled": "2027-01-02T18:30:00+04:00",
       "estimated": null,
       "actual": null,
-      "status": "scheduled",
-      "statusText": "",
+      "status": "boarding",
+      "statusText": "Boarding",
       "belt": null,
       "gate": "24",
       "airport": {
